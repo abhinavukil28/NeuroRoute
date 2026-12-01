@@ -14,11 +14,12 @@ TIERS = {
         "in_price": 0.30,
         "out_price": 2.50,
     },
+    # Groq preview model. Chosen as large tier because prices rise at every tier. gemini-2.5-pro and gemini-3.1-pro are not available on free keys.
     "large": {
-        "provider": "gemini",
-        "model": "gemini-2.5-pro",
-        "in_price": 1.25,
-        "out_price": 10.00,
+        "provider": "groq",
+        "model": "qwen/qwen3.8-27b",
+        "in_price": 0.80,
+        "out_price": 4.00,
     },
 }
 
