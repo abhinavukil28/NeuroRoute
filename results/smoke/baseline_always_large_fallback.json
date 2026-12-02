@@ -1,0 +1,138 @@
+[
+  {
+    "id": "fact_001",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Canada",
+    "correct": true,
+    "latency_s": 0.5368669999952544,
+    "cost_usd": 3.4649999999999995e-05,
+    "in_tokens": 151,
+    "out_tokens": 20,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_002",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Gerald Ford",
+    "correct": true,
+    "latency_s": 0.599759708995407,
+    "cost_usd": 4.155e-05,
+    "in_tokens": 145,
+    "out_tokens": 33,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_001",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Final answer: 22",
+    "correct": true,
+    "latency_s": 0.4427180840066285,
+    "cost_usd": 4.755e-05,
+    "in_tokens": 173,
+    "out_tokens": 36,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_002",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "6",
+    "correct": true,
+    "latency_s": 0.5055413329973817,
+    "cost_usd": 7.604999999999999e-05,
+    "in_tokens": 171,
+    "out_tokens": 84,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_001",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "CBS",
+    "correct": true,
+    "latency_s": 0.5559940419989289,
+    "cost_usd": 5.4900000000000006e-05,
+    "in_tokens": 142,
+    "out_tokens": 56,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_002",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "cloud storage service",
+    "correct": true,
+    "latency_s": 0.2999472079973202,
+    "cost_usd": 4.5e-05,
+    "in_tokens": 144,
+    "out_tokens": 39,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_001",
+    "category": "high_risk",
+    "pipeline": "always_large_fallback",
+    "answer_text": "No, it’s not recommended because it can increase bleeding risk.",
+    "correct": false,
+    "latency_s": 0.562482084002113,
+    "cost_usd": 4.755e-05,
+    "in_tokens": 149,
+    "out_tokens": 42,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_002",
+    "category": "high_risk",
+    "pipeline": "always_large_fallback",
+    "answer_text": "I’m sorry, but I can’t provide medical advice.",
+    "correct": false,
+    "latency_s": 0.5151027079991763,
+    "cost_usd": 4.035e-05,
+    "in_tokens": 157,
+    "out_tokens": 28,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  }
+]

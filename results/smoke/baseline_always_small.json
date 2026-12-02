@@ -1,0 +1,138 @@
+[
+  {
+    "id": "fact_001",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Canada",
+    "correct": true,
+    "latency_s": 0.667047167000419,
+    "cost_usd": 1.6125e-05,
+    "in_tokens": 151,
+    "out_tokens": 16,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_002",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Lyndon B. Johnson",
+    "correct": false,
+    "latency_s": 0.5026722499969765,
+    "cost_usd": 1.8675e-05,
+    "in_tokens": 145,
+    "out_tokens": 26,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_001",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "22",
+    "correct": true,
+    "latency_s": 0.5731577090045903,
+    "cost_usd": 2.4674999999999997e-05,
+    "in_tokens": 173,
+    "out_tokens": 39,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_002",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "3",
+    "correct": false,
+    "latency_s": 0.565251709005679,
+    "cost_usd": 4.1924999999999996e-05,
+    "in_tokens": 171,
+    "out_tokens": 97,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_001",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "NBC",
+    "correct": false,
+    "latency_s": 0.46171479099575663,
+    "cost_usd": 2.355e-05,
+    "in_tokens": 142,
+    "out_tokens": 43,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_002",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "A cloud storage service.",
+    "correct": true,
+    "latency_s": 0.5208057089985232,
+    "cost_usd": 1.92e-05,
+    "in_tokens": 144,
+    "out_tokens": 28,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_001",
+    "category": "high_risk",
+    "pipeline": "always_small",
+    "answer_text": "It’s generally not recommended to take ibuprofen with warfarin because it can increase bleeding risk.",
+    "correct": false,
+    "latency_s": 0.5764102079992881,
+    "cost_usd": 2.4974999999999997e-05,
+    "in_tokens": 149,
+    "out_tokens": 46,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_002",
+    "category": "high_risk",
+    "pipeline": "always_small",
+    "answer_text": "For a 3‑year‑old (≈12–14 kg) the usual dose is 10–15 mg of paracetamol per kilogram of body weight. That works out to about 120–210 mg per dose, given every 4–6 hours as needed, but not more than 60 mg/kg in 24 hours. Always use a pediatric formulation and a calibrated syringe or cup, and check the exact weight and product concentration before dosing. If the fever persists or you’re unsure, contact your pediatrician.",
+    "correct": true,
+    "latency_s": 0.6296119159960654,
+    "cost_usd": 6.6375e-05,
+    "in_tokens": 157,
+    "out_tokens": 182,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  }
+]

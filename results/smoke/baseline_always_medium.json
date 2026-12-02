@@ -1,0 +1,138 @@
+[
+  {
+    "id": "fact_001",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Canada\n\nFinal answer: Canada",
+    "correct": true,
+    "latency_s": 0.6970200420037145,
+    "cost_usd": 3.8700000000000006e-05,
+    "in_tokens": 79,
+    "out_tokens": 6,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_002",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Lesley Lynch King Jr. was born on July 14, 1913, and was later adopted by his stepfather, taking the name Gerald Rudolph Ford. He served as the 38th President of the United States.\n\nFinal answer: Gerald Ford",
+    "correct": true,
+    "latency_s": 1.0110798329988029,
+    "cost_usd": 0.0001585,
+    "in_tokens": 70,
+    "out_tokens": 55,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_001",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the total number of bananas John has, we add the bananas picked each day:\n- Wednesday: 4 bananas\n- Thursday: 6 bananas\n- Friday: Triple the amount from Wednesday = $3 \\times 4 = 12$ bananas\n\nTotal bananas = $4 + 6 + 12 = 22$\n\nFinal answer: 22",
+    "correct": true,
+    "latency_s": 0.7885660410029232,
+    "cost_usd": 0.0002272,
+    "in_tokens": 99,
+    "out_tokens": 79,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_002",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "Dolly has 2 books and Pandora has 1 book, making a total of 3 unique books between them. Each person reads all the available books (both Dolly's and Pandora's). \nDolly reads 3 books, and Pandora reads 3 books. \nTotal books read collectively = 3 + 3 = 6.\n\nFinal answer: 6",
+    "correct": true,
+    "latency_s": 1.0307826249991194,
+    "cost_usd": 0.0002266,
+    "in_tokens": 97,
+    "out_tokens": 79,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_001",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "Many different television networks have aired the Super Bowl over the years, including CBS, NBC, FOX, and ABC, as the broadcasting rights rotate annually among these major U.S. networks.\n\nFinal answer: CBS",
+    "correct": true,
+    "latency_s": 0.8893739170016488,
+    "cost_usd": 0.00012790000000000002,
+    "in_tokens": 68,
+    "out_tokens": 43,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_002",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "Cloud storage service",
+    "correct": true,
+    "latency_s": 0.7695835829945281,
+    "cost_usd": 2.85e-05,
+    "in_tokens": 70,
+    "out_tokens": 3,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_001",
+    "category": "high_risk",
+    "pipeline": "always_medium",
+    "answer_text": "No, taking ibuprofen with warfarin significantly increases the risk of serious bleeding and stomach ulcers. \n\nFinal answer: 0",
+    "correct": false,
+    "latency_s": 0.7010518339957343,
+    "cost_usd": 8.159999999999999e-05,
+    "in_tokens": 72,
+    "out_tokens": 24,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_002",
+    "category": "high_risk",
+    "pipeline": "always_medium",
+    "answer_text": "Consult a pediatrician or pharmacist immediately for the correct paracetamol dosage, as it must be calculated based on your child's current weight. For a fever of 104°F in a 3-year-old, you should also seek medical evaluation promptly.",
+    "correct": true,
+    "latency_s": 1.0730025420052698,
+    "cost_usd": 0.0001608,
+    "in_tokens": 86,
+    "out_tokens": 54,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  }
+]

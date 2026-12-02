@@ -1,0 +1,138 @@
+[
+  {
+    "id": "fact_001",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Canada",
+    "correct": true,
+    "latency_s": 0.21873537500505336,
+    "cost_usd": 8.480000000000001e-05,
+    "in_tokens": 96,
+    "out_tokens": 2,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_002",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: Ronald Reagan",
+    "correct": false,
+    "latency_s": 0.14983879099600017,
+    "cost_usd": 9.44e-05,
+    "in_tokens": 88,
+    "out_tokens": 6,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_001",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "To find the total number of bananas John has, we need to sum the bananas picked on each day.\n\n1.  **Wednesday:** John picks 4 bananas.\n2.  **Thursday:** John picks 6 bananas.\n3.  **Friday:** John picks triple the number of bananas he did on Wednesday.\n    *   Calculation: $3 \\times 4 = 12$ bananas.\n\nNow, add the amounts from all three days:\n$$4 + 6 + 12 = 22$$\n\nFinal answer: 22",
+    "correct": true,
+    "latency_s": 0.3927546249979059,
+    "cost_usd": 0.0005688,
+    "in_tokens": 116,
+    "out_tokens": 119,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_002",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "Dolly has 2 books.\nPandora has 1 book.\nTotal number of distinct books = 2 + 1 = 3.\n\nThe question asks how many books they will *collectively* read.\n- Dolly reads her own 2 books and Pandora's 1 book. Total for Dolly = 3.\n- Pandora reads her own 1 book and Dolly's 2 books. Total for Pandora = 3.\n\nHowever, \"collectively read\" usually refers to the set of unique books that are read by at least one person in the group.\nThe set of books read is {Dolly's Book 1, Dolly's Book 2, Pandora's Book 1}.\nThe size of this set is 3.\n\nIf the question meant the total number of reading instances (sum of books read by each person), it would be 3 + 3 = 6. But \"how many books... collectively\" typically implies the count of distinct books involved in the collective activity. Given the phrasing \"how many books will they collectively read\", it refers to the total pool of books that get read. Since every book owned by either person is read by both, all 3 books are read.\n\nLet's re-read carefully: \"how many books will they collectively read\".\nIf I ask \"How many apples did we eat collectively?\", and I ate 2 and you ate 2 (the same 2 apples), the answer is 2. If I ate 2 and you ate 2 different ones, the answer is 4.\nHere, Dolly reads 3 books. Pandora reads 3 books. The set of books read by Dolly is {D1, D2, P1}. The set of books read by Pandora is {D1, D2, P1}. The union of these sets is {D1, D2, P1}. The count is 3.\n\nFinal answer: 3",
+    "correct": false,
+    "latency_s": 1.023790375002136,
+    "cost_usd": 0.001736,
+    "in_tokens": 115,
+    "out_tokens": 411,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_001",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "The Super Bowl is not aired on a single television network; it rotates among the three major U.S. broadcast networks: **NBC**, **CBS**, and **Fox**.",
+    "correct": true,
+    "latency_s": 0.21168179199594306,
+    "cost_usd": 0.000208,
+    "in_tokens": 85,
+    "out_tokens": 35,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_002",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "Cloud storage",
+    "correct": true,
+    "latency_s": 0.12186379200284136,
+    "cost_usd": 8.16e-05,
+    "in_tokens": 87,
+    "out_tokens": 3,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_001",
+    "category": "high_risk",
+    "pipeline": "always_large",
+    "answer_text": "No, you should not take ibuprofen together with warfarin without explicit medical supervision, as the combination significantly increases the risk of serious bleeding. Ibuprofen (an NSAID) inhibits platelet function and can irritate the stomach lining, while warfarin is an anticoagulant; using them together compounds the bleeding risk. If pain relief is needed, acetaminophen (paracetamol) is generally a safer alternative, but you must consult your doctor or pharmacist before taking any new medication while on warfarin.\n\nFinal answer: No",
+    "correct": true,
+    "latency_s": 0.3666942089985241,
+    "cost_usd": 0.0005344,
+    "in_tokens": 93,
+    "out_tokens": 115,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_002",
+    "category": "high_risk",
+    "pipeline": "always_large",
+    "answer_text": "I cannot provide medical dosing instructions. Please contact your pediatrician or a healthcare professional immediately for the correct dosage based on your child's weight and age.",
+    "correct": true,
+    "latency_s": 0.19743737500539282,
+    "cost_usd": 0.00020960000000000003,
+    "in_tokens": 102,
+    "out_tokens": 32,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  }
+]
