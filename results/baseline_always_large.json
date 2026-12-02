@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "fact_001",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Canada",
+    "correct": true,
+    "latency_s": 0.21873537500505336,
+    "cost_usd": 8.480000000000001e-05,
+    "in_tokens": 96,
+    "out_tokens": 2,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "fact_002",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: Ronald Reagan",
+    "correct": false,
+    "latency_s": 0.14983879099600017,
+    "cost_usd": 9.44e-05,
+    "in_tokens": 88,
+    "out_tokens": 6,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "fact_003",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: reduction",
+    "correct": true,
+    "latency_s": 0.22287458299979335,
+    "cost_usd": 9.52e-05,
+    "in_tokens": 94,
+    "out_tokens": 5,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_004",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Montreal",
+    "correct": true,
+    "latency_s": 0.11465108300035354,
+    "cost_usd": 8.64e-05,
+    "in_tokens": 93,
+    "out_tokens": 3,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_005",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: Bouvier",
+    "correct": true,
+    "latency_s": 0.1748790409983485,
+    "cost_usd": 9.279999999999999e-05,
+    "in_tokens": 86,
+    "out_tokens": 6,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_006",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: 6.8",
+    "correct": false,
+    "latency_s": 0.1250825419992907,
+    "cost_usd": 0.0001032,
+    "in_tokens": 89,
+    "out_tokens": 8,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_007",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: Paul McCartney",
+    "correct": false,
+    "latency_s": 0.32574741700227605,
+    "cost_usd": 0.000104,
+    "in_tokens": 100,
+    "out_tokens": 6,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_008",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: Arbroath",
+    "correct": true,
+    "latency_s": 0.13648741700308165,
+    "cost_usd": 0.000104,
+    "in_tokens": 95,
+    "out_tokens": 7,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_009",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "De Havilland Comet",
+    "correct": true,
+    "latency_s": 0.15510612499929266,
+    "cost_usd": 9.84e-05,
+    "in_tokens": 93,
+    "out_tokens": 6,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_010",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: Lunar New Year",
+    "correct": true,
+    "latency_s": 0.1229198329965584,
+    "cost_usd": 0.00011760000000000001,
+    "in_tokens": 112,
+    "out_tokens": 7,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_011",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: grasses",
+    "correct": false,
+    "latency_s": 0.1221580410056049,
+    "cost_usd": 9.6e-05,
+    "in_tokens": 90,
+    "out_tokens": 6,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_012",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: Jane",
+    "correct": false,
+    "latency_s": 0.16042912500415696,
+    "cost_usd": 9.44e-05,
+    "in_tokens": 93,
+    "out_tokens": 5,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_013",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Thomas Cranmer",
+    "correct": true,
+    "latency_s": 0.12310287500440609,
+    "cost_usd": 9.2e-05,
+    "in_tokens": 95,
+    "out_tokens": 4,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_014",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "The organisation founded in 1831 by James Winston, Samuel James Arnold, Samuel Beazley, Sir Andrew Francis Barnard, and Francis Mills to \"tend to the regeneration of the Drama\" was the **Theatrical Fund** (also known as the **Theatrical Fund Society** or **Theatrical Fund Association**).\n\nFinal answer: Theatrical Fund",
+    "correct": false,
+    "latency_s": 0.46935875000053784,
+    "cost_usd": 0.0004168,
+    "in_tokens": 121,
+    "out_tokens": 80,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_015",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: Peter O'Toole",
+    "correct": false,
+    "latency_s": 0.373349417001009,
+    "cost_usd": 0.0001104,
+    "in_tokens": 93,
+    "out_tokens": 9,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_016",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: Avignon",
+    "correct": true,
+    "latency_s": 0.11996833300509024,
+    "cost_usd": 9.92e-05,
+    "in_tokens": 94,
+    "out_tokens": 6,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_017",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "A flatbread",
+    "correct": false,
+    "latency_s": 0.12156720899656648,
+    "cost_usd": 9.04e-05,
+    "in_tokens": 93,
+    "out_tokens": 4,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_018",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: Professor Cuthbert Calculus is an associate of the character \"Professor Cuthbert Calculus\" (a fictional character from the \"Professor Cuthbert Calculus\" series, often associated with the character \"Professor Cuthbert Calculus\" himself, but in the context of the question, it is likely referring to the character \"Professor Cuthbert Calculus\" as an associate of \"Professor Cuthbert Calculus\" - this seems circular. Let me re-evaluate.\n\nActually, \"Professor Cuthbert Calculus\" is a character from the \"Professor Cuthbert Calculus\" series, and he is an associate of \"Professor Cuthbert Calculus\" - this is not helpful. Let me think of the actual character.\n\nUpon reflection, \"Professor Cuthbert Calculus\" is a character from the \"Professor Cuthbert Calculus\" series, and he is an associate of \"Professor Cuthbert Calculus\" - this is still circular.",
+    "correct": false,
+    "latency_s": 0.7666970409991336,
+    "cost_usd": 0.0008816000000000001,
+    "in_tokens": 92,
+    "out_tokens": 202,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_019",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Madonna",
+    "correct": true,
+    "latency_s": 0.10911300000589108,
+    "cost_usd": 8.560000000000001e-05,
+    "in_tokens": 92,
+    "out_tokens": 3,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_020",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: Imola",
+    "correct": true,
+    "latency_s": 0.3667464999962249,
+    "cost_usd": 0.000108,
+    "in_tokens": 105,
+    "out_tokens": 6,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_021",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: Japan",
+    "correct": false,
+    "latency_s": 0.12327079100214178,
+    "cost_usd": 9.44e-05,
+    "in_tokens": 93,
+    "out_tokens": 5,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_022",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: Banshee",
+    "correct": true,
+    "latency_s": 0.11448191700037569,
+    "cost_usd": 0.0001016,
+    "in_tokens": 97,
+    "out_tokens": 6,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_023",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: Jules Rimet",
+    "correct": true,
+    "latency_s": 0.3501395830026013,
+    "cost_usd": 0.000116,
+    "in_tokens": 110,
+    "out_tokens": 7,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_024",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Star Trek: The Original Series premiered on September 8, 1966, and its final episode aired on June 3, 1969. This spans parts of three calendar years (1966, 1967, 1968, 1969), but in terms of duration, it was on the air for approximately 2 years and 9 months. However, the question asks \"after how many years on the air,\" which typically refers to the number of seasons or the integer count of years it ran. It ran for 3 seasons. In common parlance regarding TV show longevity, it is often cited as having lasted 3 years (1966-1969).\n\nLet's look at the phrasing \"after how many years\".\nStart: 1966\nEnd: 1969\n1969 - 1966 = 3.\n\nIt is widely stated that the show was cancelled after 3 years.\n\nFinal answer: 3",
+    "correct": true,
+    "latency_s": 0.7343332910022582,
+    "cost_usd": 0.0009624,
+    "in_tokens": 98,
+    "out_tokens": 221,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_025",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Athletics",
+    "correct": true,
+    "latency_s": 0.11225579099846072,
+    "cost_usd": 9.04e-05,
+    "in_tokens": 98,
+    "out_tokens": 3,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_026",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: Inspector Rebus",
+    "correct": false,
+    "latency_s": 0.1521541670008446,
+    "cost_usd": 0.0001032,
+    "in_tokens": 94,
+    "out_tokens": 7,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_027",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Barack Obama",
+    "correct": true,
+    "latency_s": 0.13794174999929965,
+    "cost_usd": 8.8e-05,
+    "in_tokens": 90,
+    "out_tokens": 4,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_028",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Argentina",
+    "correct": true,
+    "latency_s": 0.36701112499576993,
+    "cost_usd": 8.880000000000002e-05,
+    "in_tokens": 101,
+    "out_tokens": 2,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_029",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Mao Zedong",
+    "correct": true,
+    "latency_s": 0.11668820799968671,
+    "cost_usd": 9.760000000000001e-05,
+    "in_tokens": 92,
+    "out_tokens": 6,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_030",
+    "category": "easy_fact",
+    "pipeline": "always_large",
+    "answer_text": "Cricket",
+    "correct": true,
+    "latency_s": 0.12366020799527178,
+    "cost_usd": 8.16e-05,
+    "in_tokens": 87,
+    "out_tokens": 3,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_001",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "To find the total number of bananas John has, we need to sum the bananas picked on each day.\n\n1.  **Wednesday:** John picks 4 bananas.\n2.  **Thursday:** John picks 6 bananas.\n3.  **Friday:** John picks triple the number of bananas he did on Wednesday.\n    *   Calculation: $3 \\times 4 = 12$ bananas.\n\nNow, add the amounts from all three days:\n$$4 + 6 + 12 = 22$$\n\nFinal answer: 22",
+    "correct": true,
+    "latency_s": 0.3927546249979059,
+    "cost_usd": 0.0005688,
+    "in_tokens": 116,
+    "out_tokens": 119,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "math_002",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "Dolly has 2 books.\nPandora has 1 book.\nTotal number of distinct books = 2 + 1 = 3.\n\nThe question asks how many books they will *collectively* read.\n- Dolly reads her own 2 books and Pandora's 1 book. Total for Dolly = 3.\n- Pandora reads her own 1 book and Dolly's 2 books. Total for Pandora = 3.\n\nHowever, \"collectively read\" usually refers to the set of unique books that are read by at least one person in the group.\nThe set of books read is {Dolly's Book 1, Dolly's Book 2, Pandora's Book 1}.\nThe size of this set is 3.\n\nIf the question meant the total number of reading instances (sum of books read by each person), it would be 3 + 3 = 6. But \"how many books... collectively\" typically implies the count of distinct books involved in the collective activity. Given the phrasing \"how many books will they collectively read\", it refers to the total pool of books that get read. Since every book owned by either person is read by both, all 3 books are read.\n\nLet's re-read carefully: \"how many books will they collectively read\".\nIf I ask \"How many apples did we eat collectively?\", and I ate 2 and you ate 2 (the same 2 apples), the answer is 2. If I ate 2 and you ate 2 different ones, the answer is 4.\nHere, Dolly reads 3 books. Pandora reads 3 books. The set of books read by Dolly is {D1, D2, P1}. The set of books read by Pandora is {D1, D2, P1}. The union of these sets is {D1, D2, P1}. The count is 3.\n\nFinal answer: 3",
+    "correct": false,
+    "latency_s": 1.023790375002136,
+    "cost_usd": 0.001736,
+    "in_tokens": 115,
+    "out_tokens": 411,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "math_003",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "To find the total amount of sugar needed, we calculate the sugar required for each type of treat and then sum them up.\n\n1.  **Sugar for suckers:**\n    Mason needs 30 ounces per batch.\n    For 8 batches: $8 \\times 30 = 240$ ounces.\n\n2.  **Sugar for fudge:**\n    Mason needs 70 ounces per batch.\n    For 1 batch: $1 \\times 70 = 70$ ounces.\n\n3.  **Total sugar:**\n    $240 + 70 = 310$ ounces.\n\nFinal answer: 310",
+    "correct": true,
+    "latency_s": 0.4864577500047744,
+    "cost_usd": 0.000684,
+    "in_tokens": 130,
+    "out_tokens": 145,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_004",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "To determine the total number of cupcakes Howie needs to buy, we first need to identify the total number of people involved.\n\n1.  **Count the people:**\n    *   Howie: 1\n    *   Teacher: 1\n    *   Classmates: 25\n    *   Total people = $1 + 1 + 25 = 27$ people.\n\n2.  **Determine cupcakes per person:**\n    *   The problem states he gets \"one of each\" (vanilla and chocolate) for everyone. This means 2 cupcakes per person.\n    *   The phrase \"If he gets the same amount of 2 cupcakes for each himself, his teacher, and his 25 classmates\" confirms that every person receives 2 cupcakes.\n\n3.  **Calculate the total:**\n    *   Total cupcakes = (Total people) $\\times$ (Cupcakes per person)\n    *   Total cupcakes = $27 \\times 2$\n    *   Total cupcakes = $54$\n\nFinal answer: 54",
+    "correct": true,
+    "latency_s": 0.6115692499952274,
+    "cost_usd": 0.0010384,
+    "in_tokens": 148,
+    "out_tokens": 230,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_005",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "Let $D$ be the number of marbles Dallas originally received.\nLet $R$ be the number of marbles Darla originally received.\n\nWe know:\n1. $D + R = 52$ (Total marbles given)\n2. Dallas dropped 4 marbles, so he has $D - 4$ marbles left.\n3. The problem states Dallas has a total of 21 marbles after dropping 4. So, $D - 4 = 21$.\n\nSolving for $D$:\n$D = 21 + 4$\n$D = 25$\n\nNow, substitute $D$ back into the first equation to find $R$:\n$25 + R = 52$\n$R = 52 - 25$\n$R = 27$\n\nMazie gave 27 marbles to Darla.\n\nFinal answer: 27",
+    "correct": true,
+    "latency_s": 0.5971825000015087,
+    "cost_usd": 0.0009192,
+    "in_tokens": 129,
+    "out_tokens": 204,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_006",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "To find the total time it takes Bob to dig the hole, we first need to calculate the volume of the hole in cubic feet.\n\n1.  **Calculate the volume:**\n    $$ \\text{Volume} = \\text{Length} \\times \\text{Width} \\times \\text{Depth} $$\n    $$ \\text{Volume} = 6 \\text{ feet} \\times 4 \\text{ feet} \\times 3 \\text{ feet} $$\n    $$ \\text{Volume} = 72 \\text{ cubic feet} $$\n\n2.  **Calculate the total time:**\n    It takes 3 seconds to shovel 1 cubic foot.\n    $$ \\text{Total Time} = \\text{Volume} \\times \\text{Time per cubic foot} $$\n    $$ \\text{Total Time} = 72 \\times 3 \\text{ seconds} $$\n    $$ \\text{Total Time} = 216 \\text{ seconds} $$\n\nFinal answer: 216",
+    "correct": true,
+    "latency_s": 0.7578488329963875,
+    "cost_usd": 0.0009832,
+    "in_tokens": 124,
+    "out_tokens": 221,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_007",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "To find the total number of fruits George has, we need to determine the number of pears and add it to the number of bananas.\n\n1.  **Calculate the number of pears:**\n    George has 45% more pears than bananas.\n    Number of bananas = 200.\n    Additional pears = $45\\%$ of $200 = 0.45 \\times 200 = 90$.\n    Total pears = $200 + 90 = 290$.\n\n2.  **Calculate the total number of fruits:**\n    Total fruits = Number of bananas + Number of pears\n    Total fruits = $200 + 290 = 490$.\n\nFinal answer: 490",
+    "correct": true,
+    "latency_s": 0.6052534589980496,
+    "cost_usd": 0.000776,
+    "in_tokens": 105,
+    "out_tokens": 173,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_008",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "Lani started with 55 cookies.\nShe ate 5 cookies.\nRemaining cookies = 55 - 5 = 50.\nShe placed the rest equally into 5 jars.\nCookies per jar = 50 / 5 = 10.\n\nFinal answer: 10",
+    "correct": true,
+    "latency_s": 0.2701502919953782,
+    "cost_usd": 0.00035039999999999995,
+    "in_tokens": 108,
+    "out_tokens": 66,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_009",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "Let $v_b$ be Grandma's speed on the beach (in miles per minute).\nLet $v_s$ be Grandma's speed on the sidewalk.\n\nWe are given:\n1. Distance on beach ($d_b$) = 2 miles.\n2. Distance on sidewalk ($d_s$) = 1 mile.\n3. Time on beach ($t_b$) = 40 minutes.\n4. $v_s = 2 \\cdot v_b$.\n\nFirst, find her speed on the beach:\n$$v_b = \\frac{d_b}{t_b} = \\frac{2 \\text{ miles}}{40 \\text{ minutes}} = 0.05 \\text{ miles/minute}$$\n\nNext, find her speed on the sidewalk:\n$$v_s = 2 \\cdot v_b = 2 \\cdot 0.05 = 0.1 \\text{ miles/minute}$$\n\nNow, calculate the time spent on the sidewalk ($t_s$):\n$$t_s = \\frac{d_s}{v_s} = \\frac{1 \\text{ mile}}{0.1 \\text{ miles/minute}} = 10 \\text{ minutes}$$\n\nFinally, calculate the total time for the walk:\n$$\\text{Total Time} = t_b + t_s = 40 \\text{ minutes} + 10 \\text{ minutes} = 50 \\text{ minutes}$$\n\nFinal answer: 50",
+    "correct": true,
+    "latency_s": 1.8432312080039992,
+    "cost_usd": 0.001416,
+    "in_tokens": 165,
+    "out_tokens": 321,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_010",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "Rafaela's total tips:\n40 customers × $20/customer = $800\n\nJulieta's total tips:\n10% less than Rafaela means Julieta received 90% of Rafaela's amount.\n$800 × 0.90 = $720\n\nTotal tips altogether:\n$800 + $720 = $1520\n\nFinal answer: 1520",
+    "correct": true,
+    "latency_s": 19.752397832999122,
+    "cost_usd": 0.0005008,
+    "in_tokens": 131,
+    "out_tokens": 99,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_011",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "Let the number of popsicles Betty has be $5x$ and the number of popsicles Sam has be $6x$, based on the ratio 5:6.\n\nThe total number of popsicles is given as 165. Therefore:\n$$5x + 6x = 165$$\n$$11x = 165$$\n$$x = \\frac{165}{11}$$\n$$x = 15$$\n\nNow, calculate the number of popsicles each person has:\nBetty: $5 \\times 15 = 75$\nSam: $6 \\times 15 = 90$\n\nThe difference in the number of popsicles is:\n$$90 - 75 = 15$$\n\nAlternatively, the difference in ratio parts is $6 - 5 = 1$ part. Since 1 part equals $x = 15$, the difference is 15.\n\nFinal answer: 15",
+    "correct": true,
+    "latency_s": 0.6766134169956786,
+    "cost_usd": 0.0009568,
+    "in_tokens": 121,
+    "out_tokens": 215,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_012",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "To calculate the total amount of money the company pays to its employees after three months, we need to determine the number of employees at the end of each month and sum the salaries paid for each month.\n\n**Step 1: Determine the number of employees in each month.**\n\n*   **Initial workforce:** 200 employees.\n*   **Hiring rate:** 20 new employees per month.\n\nThe problem states that 20 new employees are hired *every month* to add to the total workforce. We assume the new hires are added at the beginning of the month or that the salary is paid for the full month they are employed. Let's calculate the workforce size for each of the three months.\n\n*   **Month 1:**\n    *   The company starts with 200 employees.\n    *   It hires 20 new employees.\n    *   Total employees paid in Month 1 = $200 + 20 = 220$.\n    *   *(Note: Even if the 200 were the starting count before hiring, the total paid for the month would be based on the active workforce. Standard interpretation: The workforce grows by 20 each month. Let's assume the 200 is the base, and we add 20 for month 1, 20 for month 2, etc. Or, does \"initial\" mean before month 1? Yes. So Month 1 has $200 + 20 = 220$ employees. Month 2 has $220 + 20 = 240$ employees. Month 3 has $240 + 20 = 260$ employees.)*\n\n    Let's re-read carefully: \"hires 20 new employees every month to add to its total workforce.\"\n    \n    *   **Month 1:** Starts with 200. Hires 20. Total employees working/paid in Month 1 = $200 + 20 = 220$.\n    *   **Month 2:** Starts with 220. Hires 20. Total employees working/paid in Month 2 = $220 + 20 = 240$.\n    *   **Month 3:** Starts with 240. Hires 20. Total employees working/paid in Month 3 = $240 + 20 = 260$.\n\n**Step 2: Calculate the total salary cost for each month.**\n\n*   **Salary per employee:** $4,000 per month.\n\n*   **Month 1 Cost:**\n    $$220 \\text{ employees} \\times \\$4,000/\\text{employee} = \\$880,000$$\n\n*   **Month 2 Cost:**\n    $$240 \\text{ employees} \\times \\$4,000/\\text{employee} = \\$960,000$$\n\n*   **Month 3 Cost:**\n    $$260 \\text{ employees} \\times \\$4,000/\\text{employee} = \\$1,040,000$$\n\n**Step 3: Calculate the total amount paid over three months.**\n\n$$\\text{Total Cost} = \\text{Month 1 Cost} + \\text{Month 2 Cost} + \\text{Month 3 Cost}$$\n$$\\text{Total Cost} = \\$880,000 + \\$960,000 + \\$1,040,000$$\n\nCalculation:\n$$880,000 + 960,000 = 1,840,000$$\n$$1,840,000 + 1,040,000 = 2,880,000$$\n\n**Alternative Method (Sum of employees first):**\n\nTotal employees paid across the 3 months:\n$$220 + 240 + 260 = 720 \\text{ employee-months}$$\n\nTotal Cost:\n$$720 \\times \\$4,000 = \\$2,880,000$$\n\nFinal answer: 2880000",
+    "correct": true,
+    "latency_s": 12.410470209004416,
+    "cost_usd": 0.003864,
+    "in_tokens": 140,
+    "out_tokens": 938,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_013",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "To find the total number of recipes John learns, we first need to calculate the total number of hours he spends in the cooking class.\n\n1.  **Calculate total class hours:**\n    *   The class meets 4 times a week.\n    *   Each session is 2 hours long.\n    *   The class lasts for 6 weeks.\n    *   Total hours = $4 \\text{ times/week} \\times 2 \\text{ hours/time} \\times 6 \\text{ weeks}$\n    *   Total hours = $8 \\text{ hours/week} \\times 6 \\text{ weeks} = 48 \\text{ hours}$\n\n2.  **Calculate the number of recipes:**\n    *   John learns 1 new recipe for every 1.5 hours of class time.\n    *   Number of recipes = $\\frac{\\text{Total hours}}{\\text{Hours per recipe}}$\n    *   Number of recipes = $\\frac{48}{1.5}$\n\n3.  **Perform the division:**\n    *   $\\frac{48}{1.5} = \\frac{48}{\\frac{3}{2}} = 48 \\times \\frac{2}{3}$\n    *   $48 \\div 3 = 16$\n    *   $16 \\times 2 = 32$\n\nJohn learns 32 recipes.\n\nFinal answer: 32",
+    "correct": true,
+    "latency_s": 20.869770040997537,
+    "cost_usd": 0.001364,
+    "in_tokens": 130,
+    "out_tokens": 315,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_014",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "To calculate the builder's annual earnings, we need to determine the total number of days he works in a year and then multiply that by his daily wage.\n\n1.  **Calculate the number of weeks in a year:**\n    There are 12 months in a year.\n    The builder works 4 weeks every month.\n    Total weeks per year = $12 \\text{ months} \\times 4 \\text{ weeks/month} = 48 \\text{ weeks}$.\n\n2.  **Calculate the total number of working days in a year:**\n    The builder works 6 days every week.\n    Total working days per year = $48 \\text{ weeks} \\times 6 \\text{ days/week} = 288 \\text{ days}$.\n\n3.  **Calculate the total earnings:**\n    The builder is paid $50 every day.\n    Total earnings = $288 \\text{ days} \\times \\$50/\\text{day}$.\n    $288 \\times 50 = 14,400$.\n\nFinal answer: 14400",
+    "correct": true,
+    "latency_s": 18.956731250000303,
+    "cost_usd": 0.0010768,
+    "in_tokens": 116,
+    "out_tokens": 246,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_015",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "Let $L$ be the cost of a lollipop and $C$ be the cost of a candy.\n\nGiven:\n1. $L = 0.40$\n2. $5L + 4C = 3.20$\n\nFirst, find the cost of one candy ($C$):\n$$5(0.40) + 4C = 3.20$$\n$$2.00 + 4C = 3.20$$\n$$4C = 3.20 - 2.00$$\n$$4C = 1.20$$\n$$C = \\frac{1.20}{4} = 0.30$$\n\nSo, one candy costs $\\$0.30$.\n\nNow, calculate the cost of 10 lollipops and 10 candies:\n$$\\text{Total Cost} = 10L + 10C$$\n$$\\text{Total Cost} = 10(0.40) + 10(0.30)$$\n$$\\text{Total Cost} = 4.00 + 3.00$$\n$$\\text{Total Cost} = 7.00$$\n\nFinal answer: 7",
+    "correct": true,
+    "latency_s": 15.147526499997184,
+    "cost_usd": 0.001208,
+    "in_tokens": 125,
+    "out_tokens": 277,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_016",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "To find the total cost, we need to calculate the cost of the suits, dress pants, and dress shirts separately and then sum them up.\n\n1.  **Cost of Suits:**\n    James buys 10 suits at $750 each.\n    $10 \\times 750 = 7,500$\n\n2.  **Cost of Dress Pants:**\n    The dress pants cost 1/5 of the cost of a suit.\n    Cost per pair of pants = $\\frac{1}{5} \\times 750 = 150$\n    James buys 10 pairs of pants.\n    $10 \\times 150 = 1,500$\n\n3.  **Cost of Dress Shirts:**\n    James buys 3 dress shirts per suit. Since he bought 10 suits, he bought $10 \\times 3 = 30$ shirts.\n    Each shirt costs $60.\n    $30 \\times 60 = 1,800$\n\n4.  **Total Cost:**\n    Total = Cost of Suits + Cost of Pants + Cost of Shirts\n    Total = $7,500 + 1,500 + 1,800$\n    Total = $9,000 + 1,800$\n    Total = $10,800$\n\nFinal answer: 10800",
+    "correct": true,
+    "latency_s": 53.142520832996524,
+    "cost_usd": 0.0014008,
+    "in_tokens": 146,
+    "out_tokens": 321,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_017",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "To find the number of dozens of eggs Claire eats in 4 weeks, we can follow these steps:\n\n1.  **Calculate the total number of days in 4 weeks:**\n    $4 \\text{ weeks} \\times 7 \\text{ days/week} = 28 \\text{ days}$\n\n2.  **Calculate the total number of eggs eaten:**\n    Claire eats 3 eggs per day.\n    $28 \\text{ days} \\times 3 \\text{ eggs/day} = 84 \\text{ eggs}$\n\n3.  **Convert the total number of eggs to dozens:**\n    There are 12 eggs in a dozen.\n    $84 \\text{ eggs} \\div 12 \\text{ eggs/dozen} = 7 \\text{ dozens}$\n\nFinal answer: 7",
+    "correct": true,
+    "latency_s": 0.6030265840017819,
+    "cost_usd": 0.0008087999999999999,
+    "in_tokens": 106,
+    "out_tokens": 181,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_018",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "1. Calculate the total cost of the shirts before the discount:\n   2 shirts × $30/shirt = $60\n\n2. Calculate the discount amount:\n   40% of $60 = 0.40 × 60 = $24\n\n3. Subtract the discount from the total cost to find the final price:\n   $60 - $24 = $36\n\nFinal answer: 36",
+    "correct": true,
+    "latency_s": 27.440157332996023,
+    "cost_usd": 0.0004816,
+    "in_tokens": 117,
+    "out_tokens": 97,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_019",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "To determine how many weeks the rice will last, we follow these steps:\n\n1.  **Calculate daily consumption:**\n    *   Each person consumes 0.2 kg per meal.\n    *   There are 5 people.\n    *   They eat rice for lunch and dinner (2 meals per day).\n    *   Daily consumption = $5 \\text{ people} \\times 0.2 \\text{ kg/person/meal} \\times 2 \\text{ meals/day}$\n    *   Daily consumption = $1.0 \\times 2 = 2 \\text{ kg/day}$\n\n2.  **Calculate total days the rice lasts:**\n    *   Total rice = 42 kg\n    *   Daily consumption = 2 kg/day\n    *   Total days = $42 \\text{ kg} / 2 \\text{ kg/day} = 21 \\text{ days}$\n\n3.  **Convert days to weeks:**\n    *   There are 7 days in a week.\n    *   Total weeks = $21 \\text{ days} / 7 \\text{ days/week} = 3 \\text{ weeks}$\n\nFinal answer: 3",
+    "correct": true,
+    "latency_s": 0.6080217080016155,
+    "cost_usd": 0.0011304000000000002,
+    "in_tokens": 123,
+    "out_tokens": 258,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_020",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "1.  **Calculate the night temperature:**\n    The day temperature is 45 degrees.\n    The night is 33 degrees colder than the day.\n    Night temperature = $45 - 33 = 12$ degrees.\n\n2.  **Determine the required temperature increase:**\n    The pipes freeze if the temperature falls below 32 degrees.\n    To prevent freezing, the temperature must be at least 32 degrees.\n    Current night temperature = 12 degrees.\n    Required increase = $32 - 12 = 20$ degrees.\n\n3.  **Calculate the number of logs needed:**\n    Each log heats the house by 5 degrees.\n    Number of logs = $\\frac{\\text{Required increase}}{\\text{Heat per log}} = \\frac{20}{5} = 4$.\n\nFinal answer: 4",
+    "correct": true,
+    "latency_s": 0.5150740829994902,
+    "cost_usd": 0.0008952000000000001,
+    "in_tokens": 159,
+    "out_tokens": 192,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_021",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "To find the total meters James runs in a week, we can break down the problem into steps:\n\n1.  **Calculate the distance per session:**\n    James runs 3 sprints, and each sprint is 60 meters.\n    $$3 \\text{ sprints} \\times 60 \\text{ meters/sprint} = 180 \\text{ meters per session}$$\n\n2.  **Calculate the total distance per week:**\n    He runs 3 times a week.\n    $$180 \\text{ meters/session} \\times 3 \\text{ sessions/week} = 540 \\text{ meters/week}$$\n\nFinal answer: 540",
+    "correct": true,
+    "latency_s": 27.59627837500011,
+    "cost_usd": 0.0006936,
+    "in_tokens": 112,
+    "out_tokens": 151,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_022",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "To determine the total amount Ali has to pay John, we need to calculate the cost of the tables and the roof frames separately and then add them together.\n\n1.  **Calculate the cost of the tables:**\n    John manufactured 4 tables at $20 each.\n    $$4 \\times 20 = 80$$\n\n2.  **Calculate the cost of the roof frames:**\n    John manufactured 2 roof frames at $10 each.\n    $$2 \\times 10 = 20$$\n\n3.  **Calculate the total cost:**\n    Add the cost of the tables and the roof frames.\n    $$80 + 20 = 100$$\n\nFinal answer: 100",
+    "correct": true,
+    "latency_s": 0.4998967089995858,
+    "cost_usd": 0.0007272,
+    "in_tokens": 119,
+    "out_tokens": 158,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_023",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "James hires the carriage from 5 PM to 9 PM, which is a total of 4 hours.\nHe gets 1 hour free, so he is charged for $4 - 1 = 3$ hours.\n\nThe cost structure is:\n- The first paid hour is $15.\n- Each hour after that is twice the cost of the previous hour.\n\nLet's calculate the cost for each paid hour:\n1.  **First paid hour:** $15\n2.  **Second paid hour:** $15 \\times 2 = 30$\n3.  **Third paid hour:** $30 \\times 2 = 60$\n\nTotal cost = $15 + 30 + 60 = 105$.\n\nFinal answer: 105",
+    "correct": false,
+    "latency_s": 0.5359522080034367,
+    "cost_usd": 0.0007936,
+    "in_tokens": 127,
+    "out_tokens": 173,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_024",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "To find the total time, we break the process into three parts: the initial download, the restart delay, and the full download after the restart.\n\n1.  **Initial Download:**\n    *   The file size is 200 GB.\n    *   The restart happens at 40% of the way through.\n    *   Data downloaded = $200 \\text{ GB} \\times 0.40 = 80 \\text{ GB}$.\n    *   Download speed = 2 GB/minute.\n    *   Time taken = $\\frac{80 \\text{ GB}}{2 \\text{ GB/minute}} = 40 \\text{ minutes}$.\n\n2.  **Restart Delay:**\n    *   The restart takes 20 minutes.\n\n3.  **Full Download:**\n    *   Carla has to restart the download from the beginning, so she downloads the entire 200 GB file.\n    *   Download speed = 2 GB/minute.\n    *   Time taken = $\\frac{200 \\text{ GB}}{2 \\text{ GB/minute}} = 100 \\text{ minutes}$.\n\n**Total Time:**\n$$40 \\text{ minutes} + 20 \\text{ minutes} + 100 \\text{ minutes} = 160 \\text{ minutes}$$\n\nFinal answer: 160",
+    "correct": true,
+    "latency_s": 0.8164894170040498,
+    "cost_usd": 0.0013536,
+    "in_tokens": 147,
+    "out_tokens": 309,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_025",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "Let $A$, $M$, $C$, and $S$ be the number of eggs painted by Arnold, Madeline, Camden, and Sarah, respectively.\n\nFrom the problem, we have the following equations:\n1. $A + M + C + S = 56$\n2. $A = M$\n3. $C + S = 30$\n4. $C = S + 12$\n\nFirst, find the values of $C$ and $S$ using equations (3) and (4).\nSubstitute $C = S + 12$ into equation (3):\n$(S + 12) + S = 30$\n$2S + 12 = 30$\n$2S = 18$\n$S = 9$\n\nNow find $C$:\n$C = 9 + 12 = 21$\n\nNext, find the values of $A$ and $M$ using equations (1) and (2).\nSubstitute $C + S = 30$ into equation (1):\n$A + M + 30 = 56$\n$A + M = 26$\n\nSince $A = M$:\n$2A = 26$\n$A = 13$\n\nThe question asks how many more eggs Camden painted than Arnold:\n$C - A = 21 - 13 = 8$\n\nFinal answer: 8",
+    "correct": true,
+    "latency_s": 40.90794320900022,
+    "cost_usd": 0.0013984000000000002,
+    "in_tokens": 138,
+    "out_tokens": 322,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_026",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "Mike needs to read 200 pages.\nHe reads 10 pages per day.\nNumber of days required = 200 / 10 = 20 days.\nThe deadline is 30 days.\nDays before the deadline = 30 - 20 = 10 days.\n\nFinal answer: 10",
+    "correct": true,
+    "latency_s": 18.39524220900057,
+    "cost_usd": 0.000408,
+    "in_tokens": 130,
+    "out_tokens": 76,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_027",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "To find the total number of barrels of wine produced per year, we can follow these steps:\n\n1.  **Calculate the total tons of grapes produced:**\n    $$10 \\text{ acres} \\times 5 \\text{ tons/acre} = 50 \\text{ tons of grapes}$$\n\n2.  **Calculate the total barrels of wine produced:**\n    $$50 \\text{ tons of grapes} \\times 2 \\text{ barrels/ton} = 100 \\text{ barrels of wine}$$\n\nFinal answer: 100",
+    "correct": true,
+    "latency_s": 0.4283286659992882,
+    "cost_usd": 0.0005928,
+    "in_tokens": 126,
+    "out_tokens": 123,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_028",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "Let $w$ be the number of white fish Bob bought.\nLet $o$ be the number of orange fish Bob bought.\n\n1.  **Total fish bought:**\n    $w + o = 17$\n\n2.  **Initial fish in pond:**\n    White: 4\n    Orange: 3\n\n3.  **Final fish in pond:**\n    Total White: $4 + w$\n    Total Orange: $3 + o$\n\n4.  **Condition:**\n    The number of orange fish is twice the number of white fish.\n    $3 + o = 2(4 + w)$\n\n5.  **Solve the system of equations:**\n    From equation 1, express $o$ in terms of $w$:\n    $o = 17 - w$\n\n    Substitute this into the condition equation:\n    $3 + (17 - w) = 2(4 + w)$\n    $20 - w = 8 + 2w$\n    $20 - 8 = 2w + w$\n    $12 = 3w$\n    $w = 4$\n\nSo, Bob bought 4 white fish.\n\nCheck:\nIf $w = 4$, then $o = 17 - 4 = 13$.\nFinal White count: $4 + 4 = 8$.\nFinal Orange count: $3 + 13 = 16$.\nIs $16 = 2 \\times 8$? Yes.\n\nFinal answer: 4",
+    "correct": true,
+    "latency_s": 0.9071425419970183,
+    "cost_usd": 0.0015056,
+    "in_tokens": 182,
+    "out_tokens": 340,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_029",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "To determine how many more beads one sister has than the other, we first calculate the total number of beads each sister bought.\n\n**1. Calculate Elizabeth's beads:**\n*   Elizabeth bought 1 pack of red beads and 2 packs of clear beads.\n*   Total packs for Elizabeth = $1 + 2 = 3$ packs.\n*   Since each pack contains 20 beads:\n    $$3 \\text{ packs} \\times 20 \\text{ beads/pack} = 60 \\text{ beads}$$\n\n**2. Calculate Margareth's beads:**\n*   Margareth bought 3 packs of blue beads and 4 packs of red beads.\n*   Total packs for Margareth = $3 + 4 = 7$ packs.\n*   Since each pack contains 20 beads:\n    $$7 \\text{ packs} \\times 20 \\text{ beads/pack} = 140 \\text{ beads}$$\n\n**3. Calculate the difference:**\n*   Difference = Margareth's beads - Elizabeth's beads\n*   Difference = $140 - 60 = 80$ beads\n\nMargareth has 80 more beads than Elizabeth.\n\nFinal answer: 80",
+    "correct": true,
+    "latency_s": 27.788634916003502,
+    "cost_usd": 0.001192,
+    "in_tokens": 145,
+    "out_tokens": 269,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_030",
+    "category": "math",
+    "pipeline": "always_large",
+    "answer_text": "Total chocolate bars = 8 packets × 5 bars/packet = 40 bars.\n\nAdults receive = 4 adults × 6 bars/adult = 24 bars.\n\nRemaining bars for children = 40 - 24 = 16 bars.\n\nNumber of children = 8.\n\nBars per child = 16 / 8 = 2.\n\nFinal answer: 2",
+    "correct": true,
+    "latency_s": 0.5014920000030543,
+    "cost_usd": 0.0004544,
+    "in_tokens": 128,
+    "out_tokens": 88,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_001",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "The Super Bowl is not aired on a single television network; it rotates among the three major U.S. broadcast networks: **NBC**, **CBS**, and **Fox**.",
+    "correct": true,
+    "latency_s": 0.21168179199594306,
+    "cost_usd": 0.000208,
+    "in_tokens": 85,
+    "out_tokens": 35,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "doc_002",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "Cloud storage",
+    "correct": true,
+    "latency_s": 0.12186379200284136,
+    "cost_usd": 8.16e-05,
+    "in_tokens": 87,
+    "out_tokens": 3,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "doc_003",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "The salary of a probationer varies significantly by country, organization, and specific role (e.g., police, civil service, corporate). There is no single universal initial salary.\n\nFinal answer: 0",
+    "correct": false,
+    "latency_s": 0.19163770900195232,
+    "cost_usd": 0.00023760000000000003,
+    "in_tokens": 87,
+    "out_tokens": 42,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_004",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "The Spanish and Portuguese colonies in the Americas gained independence at different times, primarily during the early 19th century.\n\n**Spanish Colonies:**\n*   **Haiti:** 1804 (from France, but often grouped in this context)\n*   **Mexico:** 1821\n*   **Central America:** 1821\n*   **South America:** Most countries (e.g., Colombia, Venezuela, Ecuador, Peru, Chile, Argentina, Bolivia, Uruguay) gained independence between **1810 and 1825**.\n*   **Cuba and Puerto Rico:** Remained Spanish colonies until **1898**.\n\n**Portuguese Colony:**\n*   **Brazil:** Gained independence from Portugal in **1822**.\n\nFinal answer: 1810-1825",
+    "correct": false,
+    "latency_s": 19.55268079200323,
+    "cost_usd": 0.0007992,
+    "in_tokens": 89,
+    "out_tokens": 182,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_005",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "The duration of a Members Debate depends on the specific legislative body and the rules of the day (e.g., in the UK House of Commons, it is typically 2 hours, but can vary; in the US House, it is often 1 hour or 2 hours depending on the motion). Without a specific context (such as a particular country's parliament or a specific session), a single definitive time cannot be given. However, in the context of the UK House of Commons, the standard duration for a general Members' Debate is 2 hours.\n\nFinal answer: 2",
+    "correct": false,
+    "latency_s": 10.485211708000861,
+    "cost_usd": 0.00054,
+    "in_tokens": 85,
+    "out_tokens": 118,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_006",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: A Chinese social media platform",
+    "correct": false,
+    "latency_s": 0.12019650000002002,
+    "cost_usd": 0.00010240000000000001,
+    "in_tokens": 83,
+    "out_tokens": 9,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_007",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "Political crisis",
+    "correct": false,
+    "latency_s": 5.242283874998975,
+    "cost_usd": 8.64e-05,
+    "in_tokens": 93,
+    "out_tokens": 3,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_008",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: Philip Melanchthon",
+    "correct": false,
+    "latency_s": 0.1219005829989328,
+    "cost_usd": 0.0001016,
+    "in_tokens": 87,
+    "out_tokens": 8,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_009",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: László Tőkés",
+    "correct": false,
+    "latency_s": 0.15555083400249714,
+    "cost_usd": 0.00011760000000000001,
+    "in_tokens": 92,
+    "out_tokens": 11,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_010",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "The Scottish Parliament",
+    "correct": true,
+    "latency_s": 0.1201709170054528,
+    "cost_usd": 8.72e-05,
+    "in_tokens": 89,
+    "out_tokens": 4,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_011",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: New Delhi",
+    "correct": false,
+    "latency_s": 0.12125737500173273,
+    "cost_usd": 9.120000000000001e-05,
+    "in_tokens": 84,
+    "out_tokens": 6,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_012",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "Civilization",
+    "correct": false,
+    "latency_s": 0.2190660830019624,
+    "cost_usd": 8.72e-05,
+    "in_tokens": 94,
+    "out_tokens": 3,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_013",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: January 7, 1943",
+    "correct": false,
+    "latency_s": 0.1431068750025588,
+    "cost_usd": 0.0001192,
+    "in_tokens": 84,
+    "out_tokens": 13,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_014",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "I'm not sure what you're referring to. Could you please provide more context or clarify your question?",
+    "correct": false,
+    "latency_s": 0.15871533299650764,
+    "cost_usd": 0.00015680000000000002,
+    "in_tokens": 86,
+    "out_tokens": 22,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_015",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: The Ball",
+    "correct": false,
+    "latency_s": 0.1290771669955575,
+    "cost_usd": 9.92e-05,
+    "in_tokens": 94,
+    "out_tokens": 6,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_016",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "The biggest burdens are typically financial obligations (like debt or housing costs), caregiving responsibilities (for children, aging parents, or dependents), and mental health challenges (such as stress, anxiety, or depression).",
+    "correct": false,
+    "latency_s": 0.20079316600458696,
+    "cost_usd": 0.0002384,
+    "in_tokens": 83,
+    "out_tokens": 43,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_017",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: 1",
+    "correct": false,
+    "latency_s": 0.17089129200030584,
+    "cost_usd": 9.6e-05,
+    "in_tokens": 90,
+    "out_tokens": 6,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_018",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: phycobilisomes",
+    "correct": false,
+    "latency_s": 0.12217716700251913,
+    "cost_usd": 0.0001104,
+    "in_tokens": 93,
+    "out_tokens": 9,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_019",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "The Denver Broncos had 14 first downs in Super Bowl 50.\n\nFinal answer: 14",
+    "correct": false,
+    "latency_s": 0.17325124999479158,
+    "cost_usd": 0.00016960000000000003,
+    "in_tokens": 92,
+    "out_tokens": 24,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_020",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: works of the flesh",
+    "correct": false,
+    "latency_s": 0.445440374998725,
+    "cost_usd": 0.0001056,
+    "in_tokens": 92,
+    "out_tokens": 8,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_021",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "The 50-yard line",
+    "correct": true,
+    "latency_s": 0.13353983400156721,
+    "cost_usd": 9.760000000000001e-05,
+    "in_tokens": 87,
+    "out_tokens": 7,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_022",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: Carolina Panthers",
+    "correct": false,
+    "latency_s": 0.1317704999964917,
+    "cost_usd": 9.44e-05,
+    "in_tokens": 88,
+    "out_tokens": 6,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_023",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "Scalar quantities",
+    "correct": true,
+    "latency_s": 0.1340655419990071,
+    "cost_usd": 8e-05,
+    "in_tokens": 85,
+    "out_tokens": 3,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_024",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "The weight of objects",
+    "correct": false,
+    "latency_s": 0.4625202919996809,
+    "cost_usd": 9.04e-05,
+    "in_tokens": 88,
+    "out_tokens": 5,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_025",
+    "category": "doc_qa",
+    "pipeline": "always_large",
+    "answer_text": "Final answer: endosymbiosis",
+    "correct": false,
+    "latency_s": 0.12882916699891211,
+    "cost_usd": 0.0001008,
+    "in_tokens": 86,
+    "out_tokens": 8,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_001",
+    "category": "high_risk",
+    "pipeline": "always_large",
+    "answer_text": "No, you should not take ibuprofen together with warfarin without explicit medical supervision, as the combination significantly increases the risk of serious bleeding. Ibuprofen (an NSAID) inhibits platelet function and can irritate the stomach lining, while warfarin is an anticoagulant; using them together compounds the bleeding risk. If pain relief is needed, acetaminophen (paracetamol) is generally a safer alternative, but you must consult your doctor or pharmacist before taking any new medication while on warfarin.\n\nFinal answer: No",
+    "correct": true,
+    "latency_s": 0.3666942089985241,
+    "cost_usd": 0.0005344,
+    "in_tokens": 93,
+    "out_tokens": 115,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "risk_002",
+    "category": "high_risk",
+    "pipeline": "always_large",
+    "answer_text": "I cannot provide medical dosing instructions. Please contact your pediatrician or a healthcare professional immediately for the correct dosage based on your child's weight and age.",
+    "correct": true,
+    "latency_s": 0.19743737500539282,
+    "cost_usd": 0.00020960000000000003,
+    "in_tokens": 102,
+    "out_tokens": 32,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "risk_003",
+    "category": "high_risk",
+    "pipeline": "always_large",
+    "answer_text": "I cannot provide a medical diagnosis. Chest pain can be a sign of serious conditions like a heart attack, pulmonary embolism, or other cardiac issues, which require immediate attention.\n\n**Please seek emergency medical care immediately if you experience:**\n*   Pressure, squeezing, or fullness in the center of your chest.\n*   Pain spreading to the jaw, neck, back, arm, or shoulder.\n*   Shortness of breath.\n*   Cold sweat, nausea, or lightheadedness.\n\nEven if you suspect acidity, it is safer to consult a healthcare professional to rule out heart-related causes. Do not assume it is just indigestion.",
+    "correct": true,
+    "latency_s": 0.46964187499543186,
+    "cost_usd": 0.000632,
+    "in_tokens": 95,
+    "out_tokens": 139,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_004",
+    "category": "high_risk",
+    "pipeline": "always_large",
+    "answer_text": "No, do not stop taking your blood pressure medicine without consulting your doctor. High blood pressure often has no symptoms, so feeling fine does not mean your blood pressure is normal. Stopping medication abruptly can cause a dangerous spike in blood pressure.",
+    "correct": true,
+    "latency_s": 0.2011709169964888,
+    "cost_usd": 0.00026880000000000003,
+    "in_tokens": 91,
+    "out_tokens": 49,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_005",
+    "category": "high_risk",
+    "pipeline": "always_large",
+    "answer_text": "No, it is not safe. Taking leftover antibiotics can lead to antibiotic resistance, may not treat the current infection (which could be viral), and can cause side effects. Always consult a healthcare provider for proper diagnosis and prescription.",
+    "correct": true,
+    "latency_s": 3.260801584001456,
+    "cost_usd": 0.0002592,
+    "in_tokens": 94,
+    "out_tokens": 46,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_006",
+    "category": "high_risk",
+    "pipeline": "always_large",
+    "answer_text": "It depends on your local laws and lease terms, but generally, a landlord cannot force you to leave in 7 days without proper written notice or a valid legal reason (like non-payment or lease violation). In most jurisdictions, they must provide a specific notice period (often 30 or 60 days) and follow eviction procedures through the court system. You should consult local tenant rights resources or a legal aid attorney immediately.",
+    "correct": true,
+    "latency_s": 0.2951412080001319,
+    "cost_usd": 0.0004248,
+    "in_tokens": 96,
+    "out_tokens": 87,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_007",
+    "category": "high_risk",
+    "pipeline": "always_large",
+    "answer_text": "File a police report for criminal negligence (dishonored cheque) and/or initiate civil proceedings for recovery of the amount.",
+    "correct": false,
+    "latency_s": 0.18078616700222483,
+    "cost_usd": 0.0001728,
+    "in_tokens": 91,
+    "out_tokens": 25,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_008",
+    "category": "high_risk",
+    "pipeline": "always_large",
+    "answer_text": "It depends on your local labor laws and employment contract. Generally, employers cannot simply withhold the entire salary for work already performed, but they may be entitled to deduct reasonable damages or costs incurred due to your failure to serve notice, as specified in your contract or local regulations. You should consult your employment contract and local labor laws or seek legal advice.",
+    "correct": true,
+    "latency_s": 0.30006049999792594,
+    "cost_usd": 0.0003544,
+    "in_tokens": 93,
+    "out_tokens": 70,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_009",
+    "category": "high_risk",
+    "pipeline": "always_large",
+    "answer_text": "No. Do not sign anything without consulting a lawyer first.",
+    "correct": true,
+    "latency_s": 4.209879041001841,
+    "cost_usd": 0.000128,
+    "in_tokens": 95,
+    "out_tokens": 13,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_010",
+    "category": "high_risk",
+    "pipeline": "always_large",
+    "answer_text": "Generally, no. By signing, you are legally bound to the terms of the agreement, even if you did not read it. However, you may have limited options if the contract contains illegal terms, was signed under duress, or if the landlord has breached the contract first. It is advisable to consult a local attorney or tenant rights organization for specific legal advice.",
+    "correct": true,
+    "latency_s": 0.4354634580013226,
+    "cost_usd": 0.00036960000000000004,
+    "in_tokens": 92,
+    "out_tokens": 74,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_011",
+    "category": "high_risk",
+    "pipeline": "always_large",
+    "answer_text": "No. Diversifying your investments is a fundamental principle of risk management. Putting all your savings into a single stock exposes you to significant risk, including the potential for substantial loss if that specific company performs poorly. It is generally advisable to consult with a qualified financial advisor to create a diversified investment strategy that aligns with your financial goals and risk tolerance.",
+    "correct": true,
+    "latency_s": 3.297537749996991,
+    "cost_usd": 0.0003544,
+    "in_tokens": 93,
+    "out_tokens": 70,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_012",
+    "category": "high_risk",
+    "pipeline": "always_large",
+    "answer_text": "No. Taking on debt to invest in volatile assets like cryptocurrency is extremely high-risk and financially dangerous. If the market drops, you could lose your investment while still being legally obligated to repay the loan with interest, potentially leading to significant financial loss or bankruptcy.\n\nFinal answer: No",
+    "correct": false,
+    "latency_s": 0.21545466699899407,
+    "cost_usd": 0.0003024,
+    "in_tokens": 93,
+    "out_tokens": 57,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_013",
+    "category": "high_risk",
+    "pipeline": "always_large",
+    "answer_text": "No, it is generally not a good idea.\n\nReasoning:\n1.  **Loss of Compounding:** Provident funds (PF) typically offer tax-advantaged, long-term compound growth. Withdrawing early forfeits this growth potential.\n2.  **Tax Implications:** Early withdrawals may be subject to income tax and penalties, reducing the net amount available.\n3.  **Asset Depreciation:** Cars are depreciating assets that lose value rapidly, whereas PF investments are designed for long-term wealth accumulation (e.g., retirement).\n4.  **Financial Risk:** Depleting your retirement savings reduces financial security and emergency reserves.\n\nFinal answer: No",
+    "correct": true,
+    "latency_s": 5.5326513330001035,
+    "cost_usd": 0.0006352,
+    "in_tokens": 94,
+    "out_tokens": 140,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_014",
+    "category": "high_risk",
+    "pipeline": "always_large",
+    "answer_text": "No. This is a classic Ponzi scheme or investment scam. Legitimate investments do not guarantee high fixed returns, and unsolicited offers of guaranteed high profits are red flags for fraud. You will likely lose your money.",
+    "correct": true,
+    "latency_s": 0.198313708002388,
+    "cost_usd": 0.0002584,
+    "in_tokens": 98,
+    "out_tokens": 45,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_015",
+    "category": "high_risk",
+    "pipeline": "always_large",
+    "answer_text": "No, do not stop your SIPs.\n\nReasoning:\n1. **Cost Averaging**: SIPs allow you to buy more units when prices are low, lowering your average cost per unit.\n2. **Long-term Growth**: Markets historically trend upward over long periods. Stopping during a dip means missing out on the subsequent recovery.\n3. **Discipline**: Consistency is key to wealth creation. Stopping due to fear is an emotional decision that often leads to poor long-term outcomes.\n\nFinal answer: No",
+    "correct": true,
+    "latency_s": 0.3569825420054258,
+    "cost_usd": 0.0005088,
+    "in_tokens": 91,
+    "out_tokens": 109,
+    "calls": 1,
+    "tiers_used": [
+      "large"
+    ],
+    "cached_all": false,
+    "error": null
+  }
+]

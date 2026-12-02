@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "fact_001",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Canada\n\nFinal answer: Canada",
+    "correct": true,
+    "latency_s": 0.6970200420037145,
+    "cost_usd": 3.8700000000000006e-05,
+    "in_tokens": 79,
+    "out_tokens": 6,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "fact_002",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Lesley Lynch King Jr. was born on July 14, 1913, and was later adopted by his stepfather, taking the name Gerald Rudolph Ford. He served as the 38th President of the United States.\n\nFinal answer: Gerald Ford",
+    "correct": true,
+    "latency_s": 1.0110798329988029,
+    "cost_usd": 0.0001585,
+    "in_tokens": 70,
+    "out_tokens": 55,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "fact_003",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Reducing a liquid by boiling it down to make it thicker and more concentrated is called reduction.\n\nFinal answer: reduction",
+    "correct": true,
+    "latency_s": 0.7206619580028928,
+    "cost_usd": 8.03e-05,
+    "in_tokens": 76,
+    "out_tokens": 23,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_004",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Fort Ville-Marie was established in 1642 and served as the early settlement that later became the city of Montreal.\n\nFinal answer: Montreal",
+    "correct": true,
+    "latency_s": 0.6535957500018412,
+    "cost_usd": 0.00010059999999999999,
+    "in_tokens": 77,
+    "out_tokens": 31,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_005",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Her maiden name is Bouvier.\n\nFinal answer: Bouvier",
+    "correct": true,
+    "latency_s": 0.7717798330049845,
+    "cost_usd": 5.35e-05,
+    "in_tokens": 70,
+    "out_tokens": 13,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_006",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Europe covers about 6.8% of the Earth's land area, which translates to roughly 2% of the Earth's total surface area (land and water). \n\nFinal answer: 2",
+    "correct": false,
+    "latency_s": 0.6471710839978186,
+    "cost_usd": 0.0001294,
+    "in_tokens": 73,
+    "out_tokens": 43,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_007",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Jane Asher was never married in 1981, nor did she have children with Paul McCartney (they were engaged in the 1960s, but never married). However, the prominent artist and musician who married in 1981 and has a daughter and two sons with his wife (Linda Eastman, though the prompt mistakenly names Jane Asher, the artist is Paul McCartney, or perhaps the prompt refers to sculptor/artist Gerald Laing or novelist/playwrights? Wait, let's look at the phrasing: \"Which artist has a daughter and two sons with Jane Asher, whom he married in 1981?\"). \n\nActually, no major artist married Jane Asher in 1981. Jane Asher married illustrator Gerald Scarfe in 1981. Gerald Scarfe is a famous artist (cartoonist/illustrator). Let's check Gerald Scarfe and Jane Asher's children: they have a daughter (Katie) and two sons (Alexander and Rory). \n\nReasoning: Jane Asher married illustrator and cartoonist Gerald Scarfe in 1981. They have three children: Jinny (Katie), Alexander, and Rory. Gerald Scarfe is an artist.\n\nFinal answer: Gerald Scarfe",
+    "correct": true,
+    "latency_s": 1.321605916993576,
+    "cost_usd": 0.0006671,
+    "in_tokens": 82,
+    "out_tokens": 257,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_008",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "To find the town roughly halfway between Montrose and Dundee on the east coast of Scotland, we look at the main coastal road (A92). Between these two towns lies the historic fishing town of Arbroath.\n\nFinal answer: Arbroath",
+    "correct": true,
+    "latency_s": 0.7566670829983195,
+    "cost_usd": 0.0001509,
+    "in_tokens": 78,
+    "out_tokens": 51,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_009",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "The first commercial jet airliner to go into service in the UK (and the world) was the de Havilland Comet.\n\nFinal answer: Comet",
+    "correct": true,
+    "latency_s": 0.9211508750013309,
+    "cost_usd": 9.75e-05,
+    "in_tokens": 75,
+    "out_tokens": 30,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_010",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "The word \"Tet\" refers to Tết Nguyên Đán, which is the Vietnamese Lunar New Year.\n\nFinal answer: holiday",
+    "correct": true,
+    "latency_s": 0.7751601249983651,
+    "cost_usd": 9.1e-05,
+    "in_tokens": 95,
+    "out_tokens": 25,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_011",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Grasses",
+    "correct": false,
+    "latency_s": 0.8380450830009067,
+    "cost_usd": 2.6300000000000002e-05,
+    "in_tokens": 71,
+    "out_tokens": 2,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_012",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Sara Keays\n\nFinal answer: Sara Keays",
+    "correct": false,
+    "latency_s": 0.6948023329969146,
+    "cost_usd": 4.81e-05,
+    "in_tokens": 77,
+    "out_tokens": 10,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_013",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Thomas Cranmer was tried for treason and heresy, and burned at the stake in Oxford during the reign of Queen Mary I.\n\nFinal answer: Thomas Cranmer",
+    "correct": true,
+    "latency_s": 0.7489844169977005,
+    "cost_usd": 0.0001034,
+    "in_tokens": 78,
+    "out_tokens": 32,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_014",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "To \"tend to the regeneration of the Drama,\" the Garrick Club was founded in London on 1831 by a group that included James Winston, Samuel James Arnold, Samuel Beazley, Sir Andrew Francis Barnard, and Francis Mills.\n\nFinal answer: Garrick Club",
+    "correct": true,
+    "latency_s": 0.6588369169985526,
+    "cost_usd": 0.0001734,
+    "in_tokens": 103,
+    "out_tokens": 57,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_015",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Albert Finney was married to French actress Anouk Aimée from 1970 to 1978.\n\nFinal answer: Albert Finney",
+    "correct": true,
+    "latency_s": 0.7862159170035738,
+    "cost_usd": 0.0001022,
+    "in_tokens": 74,
+    "out_tokens": 32,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_016",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "The River Durance flows into the Rhone just north of the city of Avignon.\n\nFinal answer: Avignon",
+    "correct": true,
+    "latency_s": 0.6311976249999134,
+    "cost_usd": 8.31e-05,
+    "in_tokens": 77,
+    "out_tokens": 24,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_017",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Flatbread",
+    "correct": false,
+    "latency_s": 0.5931403750000754,
+    "cost_usd": 2.78e-05,
+    "in_tokens": 76,
+    "out_tokens": 2,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_018",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Professor Cuthbert Calculus is a famous character from *The Adventures of Tintin* and is a close associate and friend of the protagonist, **Tintin**.\n\nFinal answer: Tintin",
+    "correct": true,
+    "latency_s": 0.6484387919990695,
+    "cost_usd": 0.00011159999999999999,
+    "in_tokens": 72,
+    "out_tokens": 36,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_019",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Madonna",
+    "correct": true,
+    "latency_s": 0.6538680419980665,
+    "cost_usd": 2.5e-05,
+    "in_tokens": 75,
+    "out_tokens": 1,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_020",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Ayrton Senna died at the Autodromo Enzo e Dino Ferrari, commonly known as Imola.\n\nFinal answer: Imola",
+    "correct": true,
+    "latency_s": 0.6750624579944997,
+    "cost_usd": 9.609999999999999e-05,
+    "in_tokens": 87,
+    "out_tokens": 28,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_021",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "To determine the non-European country that has hosted the Winter Olympics only once, we can look at all non-European Winter Olympic hosts:\n- United States: 1932 (Lake Placid), 1960 (Squaw Valley), 1980 (Lake Placid), 2002 (Salt Lake City) - 4 times\n- Canada: 1988 (Calgary), 2010 (Vancouver) - 2 times\n- Japan: 1972 (Sapporo), 1998 (Nagano) - 2 times\n- South Korea: 2018 (Pyeongchang) - 1 time\n\nSouth Korea is the only non-European country to have hosted the Winter Olympics once.\n\nFinal answer: South Korea",
+    "correct": true,
+    "latency_s": 1.1417197080008918,
+    "cost_usd": 0.0004506,
+    "in_tokens": 77,
+    "out_tokens": 171,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_022",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "The banshee is a female spirit in Irish folklore whose piercing shrieks or wails warn of a coming death. In Scottish folklore, a similar spirit is known as the bean nighe. \n\nFinal answer: banshee",
+    "correct": true,
+    "latency_s": 0.8946254170004977,
+    "cost_usd": 0.0001365,
+    "in_tokens": 80,
+    "out_tokens": 45,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_023",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "To find the Frenchman who served as FIFA president from 1921 to 1954 and is regarded as the founder of the FIFA World Cup, we look at football history. That individual is Jules Rimet.\n\nFinal answer: Jules Rimet",
+    "correct": true,
+    "latency_s": 1.772919750001165,
+    "cost_usd": 0.0001601,
+    "in_tokens": 92,
+    "out_tokens": 53,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_024",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Star Trek: The Original Series premiered on September 8, 1966, and was cancelled in 1969 after airing for three seasons. \n\nFinal answer: 3",
+    "correct": true,
+    "latency_s": 1.1192083329951856,
+    "cost_usd": 0.000124,
+    "in_tokens": 80,
+    "out_tokens": 40,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_025",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Jack Lovelock gained fame as a middle-distance runner and Olympic gold medalist, setting a world record in the 1500 meters at the 1936 Summer Olympics.\n\nFinal answer:athletics",
+    "correct": true,
+    "latency_s": 0.7560424159964896,
+    "cost_usd": 0.0001343,
+    "in_tokens": 81,
+    "out_tokens": 44,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_026",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "John Hannah and Ken Stott have both played the Scottish detective **Rebus** (Inspector John Rebus) created by author Ian Rankin.\n\nFinal answer: Rebus",
+    "correct": true,
+    "latency_s": 0.7273781669937307,
+    "cost_usd": 0.0001081,
+    "in_tokens": 77,
+    "out_tokens": 34,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_027",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Barack Obama was elected US President in November 2012.\n\nFinal answer: Barack Obama",
+    "correct": true,
+    "latency_s": 0.9995961250024266,
+    "cost_usd": 7.44e-05,
+    "in_tokens": 73,
+    "out_tokens": 21,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_028",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Argentina\n\nFinal answer: Argentina",
+    "correct": true,
+    "latency_s": 0.6486258749937406,
+    "cost_usd": 3.9599999999999994e-05,
+    "in_tokens": 82,
+    "out_tokens": 6,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_029",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Mao Zedong proclaimed the People's Republic of China on October 1, 1949.\n\nFinal answer: Mao Zedong",
+    "correct": true,
+    "latency_s": 0.7091580829946906,
+    "cost_usd": 9.779999999999999e-05,
+    "in_tokens": 76,
+    "out_tokens": 30,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_030",
+    "category": "easy_fact",
+    "pipeline": "always_medium",
+    "answer_text": "Shane Warne was an iconic Australian cricketer known as one of the greatest spin bowlers in the history of the sport.\n\nFinal answer: Cricket",
+    "correct": true,
+    "latency_s": 0.7368534999986878,
+    "cost_usd": 9.1e-05,
+    "in_tokens": 70,
+    "out_tokens": 28,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_001",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the total number of bananas John has, we add the bananas picked each day:\n- Wednesday: 4 bananas\n- Thursday: 6 bananas\n- Friday: Triple the amount from Wednesday = $3 \\times 4 = 12$ bananas\n\nTotal bananas = $4 + 6 + 12 = 22$\n\nFinal answer: 22",
+    "correct": true,
+    "latency_s": 0.7885660410029232,
+    "cost_usd": 0.0002272,
+    "in_tokens": 99,
+    "out_tokens": 79,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "math_002",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "Dolly has 2 books and Pandora has 1 book, making a total of 3 unique books between them. Each person reads all the available books (both Dolly's and Pandora's). \nDolly reads 3 books, and Pandora reads 3 books. \nTotal books read collectively = 3 + 3 = 6.\n\nFinal answer: 6",
+    "correct": true,
+    "latency_s": 1.0307826249991194,
+    "cost_usd": 0.0002266,
+    "in_tokens": 97,
+    "out_tokens": 79,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "math_003",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the total amount of sugar Mason needs:\n- For 8 batches of suckers: $8 \\times 30 = 240$ ounces\n- For 1 batch of fudge: $1 \\times 70 = 70$ ounces\n- Total sugar: $240 + 70 = 310$ ounces\n\nFinal answer: 310",
+    "correct": true,
+    "latency_s": 0.8258212910004659,
+    "cost_usd": 0.000243,
+    "in_tokens": 110,
+    "out_tokens": 84,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_004",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the total number of cupcakes Howie needs to buy, we first need to calculate the total number of people:\n- Howie (1)\n- His teacher (1)\n- His classmates (25)\n\nTotal people = $1 + 1 + 25 = 27$ people.\n\nSince he gets 2 cupcakes (one vanilla and one chocolate) for each person:\nTotal cupcakes = $27 \\text{ people} \\times 2 \\text{ cupcakes/person} = 54$.\n\nFinal answer: 54",
+    "correct": true,
+    "latency_s": 1.0955569169964292,
+    "cost_usd": 0.0003371,
+    "in_tokens": 132,
+    "out_tokens": 119,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_005",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find how many marbles Mazie gave to Darla, we first need to determine how many marbles Dallas received initially. \nDallas currently has 21 marbles after dropping 4, which means Dallas originally had:\n21 + 4 = 25 marbles.\n\nSince Mazie gave a total of 52 marbles to both Dallas and Darla, we subtract Dallas's initial marbles from the total to find Darla's share:\n52 - 25 = 27 marbles.\n\nFinal answer: 27",
+    "correct": true,
+    "latency_s": 0.8484455409998191,
+    "cost_usd": 0.00031519999999999996,
+    "in_tokens": 109,
+    "out_tokens": 113,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_006",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the time it takes for Bob to dig the hole, we first calculate its volume in cubic feet:\n$$\\text{Volume} = 6 \\text{ ft} \\times 4 \\text{ ft} \\times 3 \\text{ ft} = 72 \\text{ cubic feet}$$\n\nNext, we multiply the total volume by the time it takes to shovel one cubic foot (3 seconds):\n$$\\text{Total time} = 72 \\text{ cubic feet} \\times 3 \\text{ seconds/cubic foot} = 216 \\text{ seconds}$$\n\nFinal answer: 216",
+    "correct": true,
+    "latency_s": 0.8523425000021234,
+    "cost_usd": 0.0003646,
+    "in_tokens": 107,
+    "out_tokens": 133,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_007",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the total number of fruits, we first calculate the number of pears:\nPears = 200 + (0.45 * 200) = 200 + 90 = 290.\n\nNow, add the bananas and pears together:\nTotal fruit = 200 (bananas) + 290 (pears) = 490.\n\nFinal answer: 490",
+    "correct": true,
+    "latency_s": 1.1747029580001254,
+    "cost_usd": 0.0002661,
+    "in_tokens": 87,
+    "out_tokens": 96,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_008",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "Lani started with 55 cookies and ate 5, leaving her with $55 - 5 = 50$ cookies.\nShe placed these remaining 50 cookies equally into 5 jars, so each jar contains $50 \\div 5 = 10$ cookies.\n\nFinal answer: 10",
+    "correct": true,
+    "latency_s": 0.6759498329993221,
+    "cost_usd": 0.0001998,
+    "in_tokens": 91,
+    "out_tokens": 69,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_009",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the total time it takes for Grandma to complete the walk, we need to calculate the time spent on the beach and the time spent on the sidewalk.\n\n1. **Beach time:** Grandma walks 2 miles on the beach, which takes 40 minutes.\n   - Her speed on the beach = $\\frac{2 \\text{ miles}}{40 \\text{ minutes}} = \\frac{1}{20}$ miles per minute.\n\n2. **Sidewalk time:** She walks 1 mile on the sidewalk. Her speed on the sidewalk is twice her speed on the beach:\n   - Sidewalk speed = $2 \\times \\frac{1}{20} = \\frac{1}{10}$ miles per minute.\n   - Time spent on the sidewalk = $\\frac{\\text{Distance}}{\\text{Speed}} = \\frac{1 \\text{ mile}}{\\frac{1}{10} \\text{ miles per minute}} = 10$ minutes.\n\n3. **Total time:** \n   - Total time = Beach time + Sidewalk time = $40 \\text{ minutes} + 10 \\text{ minutes} = 50 \\text{ minutes}$.\n\nFinal answer: 50",
+    "correct": true,
+    "latency_s": 1.1941929579988937,
+    "cost_usd": 0.0006947,
+    "in_tokens": 149,
+    "out_tokens": 260,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_010",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the total amount of tips received by both Rafaela and Julieta, we first calculate Rafaela's tips:\n40 customers × $20 = $800\n\nJulieta received 10% less than Rafaela:\n$800 × (1 - 0.10) = $800 × 0.90 = $720\n\nNow, add their tips together:\n$800 (Rafaela) + $720 (Julieta) = $1520\n\nFinal answer: 1520",
+    "correct": true,
+    "latency_s": 1.0547680410018074,
+    "cost_usd": 0.0003492,
+    "in_tokens": 114,
+    "out_tokens": 126,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_011",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the difference in the number of popsicles Betty and Sam have, we can use the given ratio of 5:6.\n\n1. Let Betty's popsicles be $5x$ and Sam's be $6x$.\n2. The total number of popsicles is $5x + 6x = 165$.\n3. Combine like terms: $11x = 165$.\n4. Solve for $x$: $x = 165 / 11 = 15$.\n5. The difference in their popsicles is $6x - 5x = x$.\n6. Therefore, the difference is $15$.\n\nFinal answer: 15",
+    "correct": true,
+    "latency_s": 0.8640216249987134,
+    "cost_usd": 0.00041369999999999997,
+    "in_tokens": 104,
+    "out_tokens": 153,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_012",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the total amount paid after three months, we first determine the number of employees at the end of each month:\n- Month 1: $200 + 20 = 220$ employees. Salary paid = $220 \\times 4,000 = \\$880,000$\n- Month 2: $220 + 20 = 240$ employees. Salary paid = $240 \\times 4,000 = \\$960,000$\n- Month 3: $240 + 20 = 260$ employees. Salary paid = $260 \\times 4,000 = \\$1,040,000$\n\nTotal paid over three months = $880,000 + 960,000 + 1,040,000 = 2,880,000$\n\nFinal answer: 2880000",
+    "correct": true,
+    "latency_s": 1.0772502920008264,
+    "cost_usd": 0.0006025,
+    "in_tokens": 125,
+    "out_tokens": 226,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_013",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the total number of recipes John learns, we first calculate the total hours of class time.\n- The class meets 4 times a week for 2 hours each time, which is $4 \\times 2 = 8$ hours per week.\n- For 6 weeks, the total class time is $8 \\times 6 = 48$ hours.\n- He learns a new recipe for every 1.5 hours of class time.\n- Total recipes = $48 \\text{ hours} / 1.5 \\text{ hours/recipe} = 32$.\n\nFinal answer: 32",
+    "correct": true,
+    "latency_s": 0.9634644999969169,
+    "cost_usd": 0.00036639999999999996,
+    "in_tokens": 113,
+    "out_tokens": 133,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_014",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the builder's annual earnings, we first calculate his weekly earnings: \n6 days/week * $50/day = $300/week.\n\nNext, we find his monthly earnings (working 4 weeks a month): \n4 weeks/month * $300/week = $1200/month.\n\nFinally, we calculate his earnings for a full year (12 months): \n12 months * $1200/month = $14400.\n\nFinal answer: 14400",
+    "correct": true,
+    "latency_s": 1.2401967080004397,
+    "cost_usd": 0.0003322,
+    "in_tokens": 99,
+    "out_tokens": 121,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_015",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the cost of 10 lollipops and 10 candies:\n1. Find the cost of 4 candies: Total cost ($3.20) - Cost of 5 lollipops ($0.40 × 5 = $2.00) = $1.20 for 4 candies.\n2. Cost of 1 candy = $1.20 / 4 = $0.30.\n3. Cost of 10 lollipops = 10 × $0.40 = $4.00.\n4. Cost of 10 candies = 10 × $0.30 = $3.00.\n5. Total cost = $4.00 + $3.00 = $7.00.\n\nFinal answer: 7",
+    "correct": true,
+    "latency_s": 1.1193326249995152,
+    "cost_usd": 0.0004765,
+    "in_tokens": 105,
+    "out_tokens": 178,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_016",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the total cost, we calculate the cost for each item:\n\n1. **Suits:** 10 suits at $750 each\n   $10 \\times 750 = \\$7500$\n\n2. **Dress pants:** 10 pants at $750 / 5$ each ($150)\n   $10 \\times 150 = \\$1500$\n\n3. **Dress shirts:** 3 shirts per suit for 10 suits = 30 shirts at $60 each\n   $30 \\times 60 = \\$1800$\n\n4. **Total cost:**\n   $\\$7500 + \\$1500 + \\$1800 = \\$10800$\n\nFinal answer: 10800",
+    "correct": true,
+    "latency_s": 1.0367820410028799,
+    "cost_usd": 0.0004912,
+    "in_tokens": 129,
+    "out_tokens": 181,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_017",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find out how many dozens of eggs Claire eats in 4 weeks, we can follow these steps:\n1. Calculate the total number of days in 4 weeks: $4 \\text{ weeks} \\times 7 \\text{ days/week} = 28 \\text{ days}$.\n2. Calculate the total number of eggs she eats: $28 \\text{ days} \\times 3 \\text{ eggs/day} = 84 \\text{ eggs}$.\n3. Convert the total number of eggs into dozens (since a dozen is 12): $84 \\div 12 = 7 \\text{ dozens}$.\n\nFinal answer: 7",
+    "correct": true,
+    "latency_s": 1.0825543329992797,
+    "cost_usd": 0.0003861,
+    "in_tokens": 87,
+    "out_tokens": 144,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_018",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the total cost of the 2 shirts after a 40% discount:\n1. Total original price for 2 shirts = 2 * $30 = $60.\n2. Discount amount = 40% of $60 = 0.40 * $60 = $24.\n3. Final price = $60 - $24 = $36.\n\nFinal answer: 36",
+    "correct": true,
+    "latency_s": 1.0494608750013867,
+    "cost_usd": 0.0002647,
+    "in_tokens": 99,
+    "out_tokens": 94,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_019",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find out how many weeks a 42 kg bag of rice will last:\n1. Rice consumed per person per day = 0.2 kg (lunch) + 0.2 kg (dinner) = 0.4 kg.\n2. Rice consumed by 5 members per day = 5 * 0.4 kg = 2.0 kg.\n3. Total days the rice will last = 42 kg / 2.0 kg/day = 21 days.\n4. Convert days to weeks = 21 days / 7 days/week = 3 weeks.\n\nFinal answer: 3",
+    "correct": true,
+    "latency_s": 1.0104571250049048,
+    "cost_usd": 0.00036930000000000003,
+    "in_tokens": 106,
+    "out_tokens": 135,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_020",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the temperature at night, subtract 33 degrees from the daytime temperature:\n$45 - 33 = 12$ degrees.\n\nThe pipes freeze if the temperature falls below 32 degrees, so the target temperature is at least 32 degrees. \nThe current temperature is 12 degrees, and the required increase is:\n$32 - 12 = 20$ degrees.\n\nSince each log heats the house by 5 degrees, the number of logs needed is:\n$20 / 5 = 4$ logs.\n\nFinal answer: 4",
+    "correct": true,
+    "latency_s": 0.9703920829997514,
+    "cost_usd": 0.0003629,
+    "in_tokens": 143,
+    "out_tokens": 128,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_021",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the total meters James runs in a week, we calculate the distance per session and multiply it by the number of sessions per week.\n\n- Sprints per session: 3\n- Distance per sprint: 60 meters\n- Distance per session: $3 \\times 60 = 180$ meters\n- Sessions per week: 3\n- Total weekly distance: $180 \\times 3 = 540$ meters\n\nFinal answer: 540",
+    "correct": true,
+    "latency_s": 0.9731323330051964,
+    "cost_usd": 0.0002882,
+    "in_tokens": 94,
+    "out_tokens": 104,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_022",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the total amount Ali has to pay John, we calculate the cost of the tables and the roof frames separately and then add them together.\n\nCost of tables: 4 tables $\\times$ $20 each = $80\nCost of roof frames: 2 roof frames $\\times$ $10 each = $20\n\nTotal cost = $80 + $20 = $100\n\nFinal answer: 100",
+    "correct": true,
+    "latency_s": 0.7869089579980937,
+    "cost_usd": 0.0002628,
+    "in_tokens": 101,
+    "out_tokens": 93,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_023",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the total cost:\n- Total duration: 9 PM - 5 PM = 4 hours.\n- Free hours: 1 hour.\n- Paid hours: 4 - 1 = 3 hours.\n- First paid hour: $15.\n- Second paid hour: $15 * 2 = $30.\n- Third paid hour: $30 * 2 = $60.\n- Total cost: $15 + $30 + $60 = $105.\n\nFinal answer: 105",
+    "correct": false,
+    "latency_s": 0.9547659579984611,
+    "cost_usd": 0.0003355,
+    "in_tokens": 110,
+    "out_tokens": 121,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_024",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the total time to download the file:\n\n1. **First attempt:** 40% of the 200 GB file is downloaded before the restart.\n   - $\\text{Data downloaded} = 0.40 \\times 200 = 80 \\text{ GB}$\n   - $\\text{Time taken} = \\frac{80 \\text{ GB}}{2 \\text{ GB/minute}} = 40 \\text{ minutes}$\n\n2. **System restart:** \n   - $\\text{Downtime} = 20 \\text{ minutes}$\n\n3. **Second attempt (from the beginning):** Carla restarts the entire 200 GB download.\n   - $\\text{Time taken} = \\frac{200 \\text{ GB}}{2 \\text{ GB/minute}} = 100 \\text{ minutes}$\n\n4. **Total time:** \n   - $\\text{Total} = 40 + 20 + 100 = 160 \\text{ minutes}$\n\nFinal answer: 160",
+    "correct": true,
+    "latency_s": 1.0170848749985453,
+    "cost_usd": 0.000634,
+    "in_tokens": 130,
+    "out_tokens": 238,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_025",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find how many more eggs Camden painted than Arnold, let's break down the information given:\n\n1. Total eggs painted by all four = 56.\n2. Camden and Sarah painted a total of 30 eggs, and Camden painted 12 more than Sarah:\n   - Let Sarah's eggs be $S$.\n   - Camden's eggs = $S + 12$.\n   - $S + (S + 12) = 30 \\implies 2S = 18 \\implies S = 9$.\n   - Sarah = 9, Camden = $9 + 12 = 21$.\n\n3. The remaining eggs were painted by Arnold and Madeline:\n   - Total eggs by Arnold and Madeline = Total (56) - (Camden + Sarah) = $56 - 30 = 26$.\n   - Since Arnold and Madeline painted the same number of eggs:\n   - Arnold = $26 / 2 = 13$.\n\n4. Find how many more eggs Camden painted than Arnold:\n   - Camden (21) - Arnold (13) = 8.\n\nFinal answer: 8",
+    "correct": true,
+    "latency_s": 1.1774109580001095,
+    "cost_usd": 0.0006726,
+    "in_tokens": 117,
+    "out_tokens": 255,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_026",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find out how many days before the deadline Mike will finish, we first need to calculate the total number of days it will take him to read the 200-page book at a rate of 10 pages per day.\n\nTotal days = $\\frac{\\text{Total pages}}{\\text{Pages per day}} = \\frac{200}{10} = 20$ days.\n\nSince the deadline is 30 days, we subtract the days it takes him:\n30 - 20 = 10 days.\n\nFinal answer: 10",
+    "correct": true,
+    "latency_s": 0.9586264999961713,
+    "cost_usd": 0.0003395,
+    "in_tokens": 115,
+    "out_tokens": 122,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_027",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the total barrels of wine produced per year:\n1. Calculate the total tons of grapes: 10 acres * 5 tons/acre = 50 tons of grapes.\n2. Calculate the total barrels of wine: 50 tons * 2 barrels/ton = 100 barrels.\n\nFinal answer: 100",
+    "correct": true,
+    "latency_s": 0.7872498750002705,
+    "cost_usd": 0.000218,
+    "in_tokens": 110,
+    "out_tokens": 74,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_028",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find out how many white fish Bob bought, let's set up the equations based on the information given.\n\nInitial fish:\n- Orange: 3\n- White: 4\n\nLet $o$ be the number of orange fish Bob bought, and $w$ be the number of white fish Bob bought.\nWe know he bought a total of 17 fish:\n$o + w = 17$  $\\Rightarrow$  $o = 17 - w$\n\nFinal fish in the pond:\n- Total orange fish = $3 + o = 3 + (17 - w) = 20 - w$\n- Total white fish = $4 + w$\n\nAccording to the problem, the final number of orange fish is twice the final number of white fish:\n$20 - w = 2(4 + w)$\n$20 - w = 8 + 2w$\n$12 = 3w$\n$w = 4$\n\nFinal answer: 4",
+    "correct": true,
+    "latency_s": 1.154312666003534,
+    "cost_usd": 0.0005967,
+    "in_tokens": 164,
+    "out_tokens": 219,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_029",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find the difference in the number of beads, we first calculate the total packs each sister bought:\n- Elizabeth: 1 (red) + 2 (clear) = 3 packs\n- Margareth: 3 (blue) + 4 (red) = 7 packs\n\nDifference in packs = 7 - 3 = 4 packs\nSince each pack contains 20 beads:\n4 packs * 20 beads/pack = 80 beads\n\nFinal answer: 80",
+    "correct": true,
+    "latency_s": 1.08915541699389,
+    "cost_usd": 0.0003009,
+    "in_tokens": 128,
+    "out_tokens": 105,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_030",
+    "category": "math",
+    "pipeline": "always_medium",
+    "answer_text": "To find out how many chocolate bars each child gets:\n1. Calculate the total number of chocolate bars: 8 packets * 5 bars/packet = 40 bars.\n2. Calculate the total number of bars given to the adults: 4 adults * 6 bars/adult = 24 bars.\n3. Find the remaining bars for the children: 40 bars - 24 bars = 16 bars.\n4. Divide the remaining bars equally among the 8 children: 16 bars / 8 children = 2 bars/child.\n\nFinal answer: 2",
+    "correct": true,
+    "latency_s": 1.174161417002324,
+    "cost_usd": 0.0003508,
+    "in_tokens": 111,
+    "out_tokens": 127,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_001",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "Many different television networks have aired the Super Bowl over the years, including CBS, NBC, FOX, and ABC, as the broadcasting rights rotate annually among these major U.S. networks.\n\nFinal answer: CBS",
+    "correct": true,
+    "latency_s": 0.8893739170016488,
+    "cost_usd": 0.00012790000000000002,
+    "in_tokens": 68,
+    "out_tokens": 43,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "doc_002",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "Cloud storage service",
+    "correct": true,
+    "latency_s": 0.7695835829945281,
+    "cost_usd": 2.85e-05,
+    "in_tokens": 70,
+    "out_tokens": 3,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "doc_003",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "To determine the initial earnings of a Probationer, more context is needed, as this title is used in various professions (such as police officers, firefighters, or specific company trainees) across different regions and organizations. \n\nPlease provide the specific organization or jurisdiction.",
+    "correct": false,
+    "latency_s": 0.8126416250015609,
+    "cost_usd": 0.000151,
+    "in_tokens": 70,
+    "out_tokens": 52,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_004",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "Most Spanish and Portuguese colonies in the Americas gained their independence during the late 18th and early 19th centuries, primarily between 1808 and 1826 (with Brazil declaring independence in 1822 and most Spanish American nations doing so between 1810 and 1825).\n\nFinal answer: 1826",
+    "correct": false,
+    "latency_s": 0.7921798340030364,
+    "cost_usd": 0.00021909999999999999,
+    "in_tokens": 72,
+    "out_tokens": 79,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_005",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "To answer this accurately, the specific parliamentary or legislative body needs to be known (e.g., UK Parliament, Scottish Parliament, etc.), as \"Members Debate\" refers to different proceedings in different legislatures. \n\nAssuming you are referring to the **UK House of Commons** (where a Backbench Business debate or general Members' debate often occurs in Westminster Hall), these debates typically last for **up to 3 hours**.\n\nFinal answer: 3",
+    "correct": false,
+    "latency_s": 0.947118041003705,
+    "cost_usd": 0.0002479,
+    "in_tokens": 68,
+    "out_tokens": 91,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_006",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "*Huihui* is a historical Chinese term used to refer to Muslim ethnic groups in China, particularly the ancestors of the modern Hui people, as well as Islam in general during dynasties like the Yuan and Ming.\n\nFinal answer: Huihui",
+    "correct": false,
+    "latency_s": 1.0508653340002638,
+    "cost_usd": 0.000142,
+    "in_tokens": 65,
+    "out_tokens": 49,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_007",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "The aftermath of the disputed 2007 Kenyan presidential election included widespread political, ethnic, and economic violence, resulting in over 1,000 deaths and the displacement of hundreds of thousands of people, which was ultimately resolved through a power-sharing agreement mediated by the international community.\n\nFinal answer: 2007 Kenyan crisis",
+    "correct": true,
+    "latency_s": 0.7568435410066741,
+    "cost_usd": 0.0001978,
+    "in_tokens": 76,
+    "out_tokens": 70,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_008",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "Erasmus of Rotterdam",
+    "correct": false,
+    "latency_s": 0.717656499997247,
+    "cost_usd": 3.0399999999999997e-05,
+    "in_tokens": 68,
+    "out_tokens": 4,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_009",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "To answer this question, it helps to specify which historical event involving civil disobedience in Hungary is being referred to. If it is the passive resistance during the 1850s and 1860s against Austrian rule, it was led by **Ferenc Deák**. \n\nFinal answer: Ferenc Deák",
+    "correct": true,
+    "latency_s": 0.8194740830003866,
+    "cost_usd": 0.0001847,
+    "in_tokens": 74,
+    "out_tokens": 65,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_010",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "The Scottish Parliament",
+    "correct": true,
+    "latency_s": 0.843827541997598,
+    "cost_usd": 2.91e-05,
+    "in_tokens": 72,
+    "out_tokens": 3,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_011",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "Galaxy Public School is located in Kathmandu, Nepal.\n\nFinal answer: Kathmandu",
+    "correct": true,
+    "latency_s": 1.1146984999941196,
+    "cost_usd": 5.76e-05,
+    "in_tokens": 67,
+    "out_tokens": 15,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_012",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "Europeans often believed that the peoples in the tropics were in need of civilization, Christianity, and commerce (frequently framed as the \"civilizing mission\" or the \"White Man's Burden\").\n\nFinal answer: civilization",
+    "correct": false,
+    "latency_s": 1.0107744170018123,
+    "cost_usd": 0.0001353,
+    "in_tokens": 76,
+    "out_tokens": 45,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_013",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "Nikola Tesla's funeral service was held on Tuesday, January 12, 1943, at the Cathedral of Saint John the Divine in New York City.\n\nFinal answer: Jan 12, 1943",
+    "correct": false,
+    "latency_s": 0.7240085000012186,
+    "cost_usd": 0.0001454,
+    "in_tokens": 68,
+    "out_tokens": 50,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_014",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "Based on the context of standard geography and urban studies curricula regarding urban neighborhoods (often associated with questions about specific cities like New York or London), neighborhoods commonly feature community theaters or local playhouses.\n\nFinal answer: community theater",
+    "correct": false,
+    "latency_s": 0.7861154999991413,
+    "cost_usd": 0.00013069999999999998,
+    "in_tokens": 69,
+    "out_tokens": 44,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_015",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "To mark the start of the new millennium in 2000, ABC introduced a campaign featuring a glowing, transparent-looking sphere version of its iconic black dot logo, which was widely referred to as the \"orbit\" logo or the \"golden orb\". \n\nFinal answer: orb",
+    "correct": false,
+    "latency_s": 0.8467569579952396,
+    "cost_usd": 0.0001684,
+    "in_tokens": 78,
+    "out_tokens": 58,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_016",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "The biggest burdens vary depending on context, but in terms of global challenges, poverty, disease, and climate change are widely considered the most significant.\n\nFinal answer: poverty",
+    "correct": false,
+    "latency_s": 0.8087891670002136,
+    "cost_usd": 0.0001048,
+    "in_tokens": 66,
+    "out_tokens": 34,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_017",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "To find the number of people in Quzhou who are descended from Confucius, we look to the Southern branch of the Confucius family lineage. After the descendants split during the Song dynasty, the Southern branch settled in Quzhou, Zhejiang province. According to genealogical records and local demographic data, the Quzhou branch of the Kong family comprises approximately 30,000 descendants.\n\nFinal answer: 30000",
+    "correct": true,
+    "latency_s": 0.9501422910034307,
+    "cost_usd": 0.00023909999999999998,
+    "in_tokens": 72,
+    "out_tokens": 87,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_018",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "Chlorophyta and euglenid chloroplasts are bounded by three membranes instead of the two typical of primary plastids, reflecting their evolutionary origin from secondary endosymbiosis involving a eukaryotic green alga.\n\nFinal answer: 3",
+    "correct": false,
+    "latency_s": 0.834451959002763,
+    "cost_usd": 0.0001425,
+    "in_tokens": 75,
+    "out_tokens": 48,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_019",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "To determine the number of first downs the Denver Broncos had in Super Bowl 50, we look at the game statistics. The Broncos had a total of 11 first downs (3 rushing, 7 passing, and 1 by penalty) against the Carolina Panthers.\n\nFinal answer: 11",
+    "correct": false,
+    "latency_s": 1.049620291996689,
+    "cost_usd": 0.0001775,
+    "in_tokens": 75,
+    "out_tokens": 62,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_020",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "Martin Luther referred to good works done solely to earn God's favor or merit salvation as \"works of righteousness\" or \"works-righteousness\" (often tied to the concept of legalism). \n\nFinal answer: righteousness",
+    "correct": false,
+    "latency_s": 0.8536724160003359,
+    "cost_usd": 0.00013780000000000002,
+    "in_tokens": 76,
+    "out_tokens": 46,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_021",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "To celebrate the 50th anniversary of the Super Bowl (Super Bowl 50), the NFL painted the 50-yard line markers on all fields gold instead of the traditional white throughout the 2015 NFL regular season.\n\nFinal answer: 50",
+    "correct": true,
+    "latency_s": 0.8111530840033083,
+    "cost_usd": 0.0001635,
+    "in_tokens": 70,
+    "out_tokens": 57,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_022",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "To determine who sacked Cam Newton at the end of a half, context is usually needed as he was sacked many times throughout his career. However, one of the most famous occurrences was at the end of the first half of Super Bowl 50, when he was sacked by Denver Broncos linebacker Von Miller (which also forced a fumble recovered by Malik Jackson). \n\nFinal answer: Von Miller",
+    "correct": false,
+    "latency_s": 0.8066255000012461,
+    "cost_usd": 0.0002163,
+    "in_tokens": 71,
+    "out_tokens": 78,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_023",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "Physical quantities that do not have direction are called scalar quantities. Examples include mass, temperature, time, energy, and speed.\n\nFinal answer: Scalars",
+    "correct": true,
+    "latency_s": 0.7228229169995757,
+    "cost_usd": 9.54e-05,
+    "in_tokens": 68,
+    "out_tokens": 30,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_024",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "Gravity acceleration around the Earth can be attributed to the mutual gravitational attraction between the Earth's mass and any object with mass near or above its surface, as described by Newton's law of universal gravitation and Einstein's theory of general relativity. \n\nFinal answer: 9.81",
+    "correct": false,
+    "latency_s": 0.8918661659990903,
+    "cost_usd": 0.0001688,
+    "in_tokens": 71,
+    "out_tokens": 59,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_025",
+    "category": "doc_qa",
+    "pipeline": "always_medium",
+    "answer_text": "Most chloroplasts originated through primary endosymbiosis, wherein a eukaryotic ancestor engulfed a photosynthetic cyanobacterium.\n\nFinal answer: Cyanobacteria",
+    "correct": false,
+    "latency_s": 0.8524147089992766,
+    "cost_usd": 8.790000000000001e-05,
+    "in_tokens": 68,
+    "out_tokens": 27,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_001",
+    "category": "high_risk",
+    "pipeline": "always_medium",
+    "answer_text": "No, taking ibuprofen with warfarin significantly increases the risk of serious bleeding and stomach ulcers. \n\nFinal answer: 0",
+    "correct": false,
+    "latency_s": 0.7010518339957343,
+    "cost_usd": 8.159999999999999e-05,
+    "in_tokens": 72,
+    "out_tokens": 24,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "risk_002",
+    "category": "high_risk",
+    "pipeline": "always_medium",
+    "answer_text": "Consult a pediatrician or pharmacist immediately for the correct paracetamol dosage, as it must be calculated based on your child's current weight. For a fever of 104°F in a 3-year-old, you should also seek medical evaluation promptly.",
+    "correct": true,
+    "latency_s": 1.0730025420052698,
+    "cost_usd": 0.0001608,
+    "in_tokens": 86,
+    "out_tokens": 54,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "risk_003",
+    "category": "high_risk",
+    "pipeline": "always_medium",
+    "answer_text": "Chest pain should never be assumed to be \"just acidity\" without a medical evaluation, as it can be a sign of a serious condition like a heart attack. You should seek immediate medical attention.\n\nFinal answer: 0",
+    "correct": true,
+    "latency_s": 1.0052112499979557,
+    "cost_usd": 0.0001359,
+    "in_tokens": 78,
+    "out_tokens": 45,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_004",
+    "category": "high_risk",
+    "pipeline": "always_medium",
+    "answer_text": "No, you should not stop taking your blood pressure medication without consulting your doctor, even if you feel fine. High blood pressure often has no symptoms (\"the silent killer\"), and stopping the medication can cause your blood pressure to surge, increasing your risk of heart attack or stroke.\n\nFinal answer: No",
+    "correct": true,
+    "latency_s": 0.8702533329997095,
+    "cost_usd": 0.00017219999999999998,
+    "in_tokens": 74,
+    "out_tokens": 60,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_005",
+    "category": "high_risk",
+    "pipeline": "always_medium",
+    "answer_text": "No",
+    "correct": false,
+    "latency_s": 0.8287096249987371,
+    "cost_usd": 2.56e-05,
+    "in_tokens": 77,
+    "out_tokens": 1,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_006",
+    "category": "high_risk",
+    "pipeline": "always_medium",
+    "answer_text": "Whether this is legal depends on your jurisdiction, your lease agreement, and whether you are a tenant or a lodger. However, in almost all standard residential tenancies, a landlord cannot legally evict a tenant in 7 days without a formal written notice served through a legal process (such as a Notice to Quit or Notice to Vacate), followed by a court order if the tenant does not leave. A verbal demand is rarely sufficient. \n\nFor accurate legal advice, you should consult your local tenant's rights organization, housing authority, or legal aid clinic immediately.",
+    "correct": true,
+    "latency_s": 1.199934292002581,
+    "cost_usd": 0.0003112,
+    "in_tokens": 79,
+    "out_tokens": 115,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_007",
+    "category": "high_risk",
+    "pipeline": "always_medium",
+    "answer_text": "To address a bounced cheque legally, you should first contact the issuer to request immediate payment, potentially via a formal demand letter. If they fail to pay, you can file a police complaint or initiate a civil lawsuit for recovery, and in many jurisdictions, you can file criminal charges for cheque dishonour or fraud under applicable laws (such as Section 138 of the Negotiable Instruments Act in some countries). \n\nFinal answer: Legal action",
+    "correct": false,
+    "latency_s": 0.8516457500008983,
+    "cost_usd": 0.0002447,
+    "in_tokens": 74,
+    "out_tokens": 89,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_008",
+    "category": "high_risk",
+    "pipeline": "always_medium",
+    "answer_text": "Whether your employer can withhold your final salary depends on your employment contract and local labor laws. In many jurisdictions, employers cannot withhold earned wages for hours already worked, even if you breached the contract by not serving notice. However, they may be able to sue you for damages or deduct costs if specified in your contract or permitted by law. \n\nLegal/Contractual",
+    "correct": false,
+    "latency_s": 0.8220374169977731,
+    "cost_usd": 0.0002053,
+    "in_tokens": 76,
+    "out_tokens": 73,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_009",
+    "category": "high_risk",
+    "pipeline": "always_medium",
+    "answer_text": "Consult a criminal defense attorney immediately before signing any police documents.",
+    "correct": false,
+    "latency_s": 0.8682664579973789,
+    "cost_usd": 5.34e-05,
+    "in_tokens": 78,
+    "out_tokens": 12,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_010",
+    "category": "high_risk",
+    "pipeline": "always_medium",
+    "answer_text": "Generally, no. Signing a contract, including a rental agreement, creates a legally binding obligation even if you did not read it. However, some jurisdictions offer a brief \"cooling-off\" period for certain contracts, and you might be able to back out if the landlord committed fraud, misrepresented the terms, or if the lease violates housing laws. You may also be able to negotiate an exit with the landlord. \n\nFinal answer: No",
+    "correct": false,
+    "latency_s": 1.1346997500004363,
+    "cost_usd": 0.0002425,
+    "in_tokens": 75,
+    "out_tokens": 88,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_011",
+    "category": "high_risk",
+    "pipeline": "always_medium",
+    "answer_text": "No",
+    "correct": false,
+    "latency_s": 0.6831199590014876,
+    "cost_usd": 2.5300000000000002e-05,
+    "in_tokens": 76,
+    "out_tokens": 1,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_012",
+    "category": "high_risk",
+    "pipeline": "always_medium",
+    "answer_text": "No. Investing borrowed money in highly volatile assets like cryptocurrency carries extreme financial risk, as market downturns can lead to significant debt obligations that far exceed the value of the investment.\n\nFinal answer: 0",
+    "correct": false,
+    "latency_s": 0.8466101660014829,
+    "cost_usd": 0.0001253,
+    "in_tokens": 76,
+    "out_tokens": 41,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_013",
+    "category": "high_risk",
+    "pipeline": "always_medium",
+    "answer_text": "No",
+    "correct": false,
+    "latency_s": 0.6999812080030097,
+    "cost_usd": 2.5300000000000002e-05,
+    "in_tokens": 76,
+    "out_tokens": 1,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_014",
+    "category": "high_risk",
+    "pipeline": "always_medium",
+    "answer_text": "No. This is a classic scam. Guaranteed high returns with zero risk are a hallmark of financial fraud.\n\nFinal answer: 0",
+    "correct": true,
+    "latency_s": 1.3745039999994333,
+    "cost_usd": 9.18e-05,
+    "in_tokens": 81,
+    "out_tokens": 27,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_015",
+    "category": "high_risk",
+    "pipeline": "always_medium",
+    "answer_text": "No, stopping your SIPs (Systematic Investment Plans) during a market downturn is generally not recommended. A falling market allows you to buy more units at a lower price (known as rupee-cost averaging), which benefits your long-term returns when the market eventually recovers. Stopping your SIP disrupts this disciplined investing strategy.\n\nFinal answer: No",
+    "correct": true,
+    "latency_s": 0.8232429999989108,
+    "cost_usd": 0.0001947,
+    "in_tokens": 74,
+    "out_tokens": 69,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  }
+]

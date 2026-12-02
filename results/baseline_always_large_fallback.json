@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "fact_001",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Canada",
+    "correct": true,
+    "latency_s": 0.5368669999952544,
+    "cost_usd": 3.4649999999999995e-05,
+    "in_tokens": 151,
+    "out_tokens": 20,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "fact_002",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Gerald Ford",
+    "correct": true,
+    "latency_s": 0.599759708995407,
+    "cost_usd": 4.155e-05,
+    "in_tokens": 145,
+    "out_tokens": 33,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "fact_003",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "reduction",
+    "correct": true,
+    "latency_s": 0.601573041996744,
+    "cost_usd": 3.57e-05,
+    "in_tokens": 150,
+    "out_tokens": 22,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_004",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Montreal",
+    "correct": true,
+    "latency_s": 0.46786712499306304,
+    "cost_usd": 3.7949999999999994e-05,
+    "in_tokens": 149,
+    "out_tokens": 26,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_005",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Bouvier",
+    "correct": true,
+    "latency_s": 0.5291749579992029,
+    "cost_usd": 3.8849999999999996e-05,
+    "in_tokens": 143,
+    "out_tokens": 29,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_006",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "about 2 percent",
+    "correct": false,
+    "latency_s": 0.4741508340011933,
+    "cost_usd": 7.35e-05,
+    "in_tokens": 146,
+    "out_tokens": 86,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_007",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Paul McCartney",
+    "correct": false,
+    "latency_s": 0.7344029590021819,
+    "cost_usd": 3.525e-05,
+    "in_tokens": 155,
+    "out_tokens": 20,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_008",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Arbroath",
+    "correct": true,
+    "latency_s": 1.3037441249980475,
+    "cost_usd": 4.6649999999999996e-05,
+    "in_tokens": 151,
+    "out_tokens": 40,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_009",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "de Havilland Comet",
+    "correct": true,
+    "latency_s": 0.6369011659990065,
+    "cost_usd": 5.73e-05,
+    "in_tokens": 150,
+    "out_tokens": 58,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_010",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Vietnamese New Year (Tết)",
+    "correct": true,
+    "latency_s": 0.4656554169996525,
+    "cost_usd": 4.8299999999999995e-05,
+    "in_tokens": 166,
+    "out_tokens": 39,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_011",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Coastal sand‑stabilizing grasses.",
+    "correct": false,
+    "latency_s": 0.5009666659971117,
+    "cost_usd": 3.6299999999999995e-05,
+    "in_tokens": 146,
+    "out_tokens": 24,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_012",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Sara Keays",
+    "correct": false,
+    "latency_s": 0.29201812500105007,
+    "cost_usd": 3.75e-05,
+    "in_tokens": 150,
+    "out_tokens": 25,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_013",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Thomas Cranmer",
+    "correct": true,
+    "latency_s": 0.34836395800084574,
+    "cost_usd": 3.8700000000000006e-05,
+    "in_tokens": 150,
+    "out_tokens": 27,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_014",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "The Dramatic Authors' Society",
+    "correct": false,
+    "latency_s": 0.6369145839998964,
+    "cost_usd": 6.96e-05,
+    "in_tokens": 176,
+    "out_tokens": 72,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_015",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Michael Sheen",
+    "correct": false,
+    "latency_s": 0.5645220829974278,
+    "cost_usd": 5.3549999999999994e-05,
+    "in_tokens": 149,
+    "out_tokens": 52,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_016",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Avignon",
+    "correct": true,
+    "latency_s": 0.5230451250026817,
+    "cost_usd": 6.104999999999999e-05,
+    "in_tokens": 151,
+    "out_tokens": 64,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_017",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "A focaccia bread.",
+    "correct": true,
+    "latency_s": 0.5728430419985671,
+    "cost_usd": 3.45e-05,
+    "in_tokens": 150,
+    "out_tokens": 20,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_018",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Tintin",
+    "correct": true,
+    "latency_s": 0.4246818749961676,
+    "cost_usd": 4.155e-05,
+    "in_tokens": 149,
+    "out_tokens": 32,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_019",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Madonna",
+    "correct": true,
+    "latency_s": 0.5846441670000786,
+    "cost_usd": 4.425e-05,
+    "in_tokens": 147,
+    "out_tokens": 37,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_020",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Imola",
+    "correct": true,
+    "latency_s": 0.5719304169979296,
+    "cost_usd": 4.6649999999999996e-05,
+    "in_tokens": 159,
+    "out_tokens": 38,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_021",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "South Korea",
+    "correct": false,
+    "latency_s": 0.663820959001896,
+    "cost_usd": 9.570000000000001e-05,
+    "in_tokens": 150,
+    "out_tokens": 122,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_022",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Banshee",
+    "correct": true,
+    "latency_s": 0.2700412909980514,
+    "cost_usd": 3.93e-05,
+    "in_tokens": 154,
+    "out_tokens": 27,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_023",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Jules Rimet",
+    "correct": true,
+    "latency_s": 0.4757967500045197,
+    "cost_usd": 3.9450000000000003e-05,
+    "in_tokens": 163,
+    "out_tokens": 25,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_024",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Three years.",
+    "correct": true,
+    "latency_s": 0.2982029590057209,
+    "cost_usd": 4.6349999999999995e-05,
+    "in_tokens": 153,
+    "out_tokens": 39,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_025",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "athletics",
+    "correct": true,
+    "latency_s": 0.6081216660022619,
+    "cost_usd": 5.714999999999999e-05,
+    "in_tokens": 153,
+    "out_tokens": 57,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_026",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "John Rebus",
+    "correct": true,
+    "latency_s": 0.8734294159949059,
+    "cost_usd": 0.00014385,
+    "in_tokens": 151,
+    "out_tokens": 202,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_027",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Barack Obama",
+    "correct": true,
+    "latency_s": 0.31229924999934155,
+    "cost_usd": 3.435e-05,
+    "in_tokens": 145,
+    "out_tokens": 21,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_028",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Argentina",
+    "correct": true,
+    "latency_s": 0.5731670419991133,
+    "cost_usd": 4.02e-05,
+    "in_tokens": 156,
+    "out_tokens": 28,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_029",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Mao Zedong",
+    "correct": true,
+    "latency_s": 1.7539657080051256,
+    "cost_usd": 3.6899999999999996e-05,
+    "in_tokens": 146,
+    "out_tokens": 25,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_030",
+    "category": "easy_fact",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Cricket",
+    "correct": true,
+    "latency_s": 0.4758279579982627,
+    "cost_usd": 3.18e-05,
+    "in_tokens": 144,
+    "out_tokens": 17,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_001",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Final answer: 22",
+    "correct": true,
+    "latency_s": 0.4427180840066285,
+    "cost_usd": 4.755e-05,
+    "in_tokens": 173,
+    "out_tokens": 36,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "math_002",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "6",
+    "correct": true,
+    "latency_s": 0.5055413329973817,
+    "cost_usd": 7.604999999999999e-05,
+    "in_tokens": 171,
+    "out_tokens": 84,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "math_003",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "8 batches of suckers require \\(8 \\times 30 = 240\\) ounces. Adding 1 batch of fudge gives \\(240 + 70 = 310\\) ounces total.\n\nFinal answer: 310",
+    "correct": true,
+    "latency_s": 0.6344416249994538,
+    "cost_usd": 9.345000000000001e-05,
+    "in_tokens": 183,
+    "out_tokens": 110,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_004",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Final answer: 54",
+    "correct": true,
+    "latency_s": 0.7967744160050643,
+    "cost_usd": 7.185e-05,
+    "in_tokens": 203,
+    "out_tokens": 69,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_005",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "27",
+    "correct": true,
+    "latency_s": 0.6437350000051083,
+    "cost_usd": 6.285e-05,
+    "in_tokens": 183,
+    "out_tokens": 59,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_006",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "3 minutes 36 seconds",
+    "correct": false,
+    "latency_s": 0.703176834002079,
+    "cost_usd": 8.655e-05,
+    "in_tokens": 181,
+    "out_tokens": 99,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_007",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "George has 200 bananas and 290 pears, for a total of 490 fruits.  \nFinal answer: 490",
+    "correct": true,
+    "latency_s": 0.6556941250019008,
+    "cost_usd": 7.41e-05,
+    "in_tokens": 158,
+    "out_tokens": 84,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_008",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "10",
+    "correct": true,
+    "latency_s": 0.6092639160051476,
+    "cost_usd": 5.76e-05,
+    "in_tokens": 164,
+    "out_tokens": 55,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_009",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Final answer: 50",
+    "correct": true,
+    "latency_s": 0.6605149169990909,
+    "cost_usd": 9.194999999999999e-05,
+    "in_tokens": 221,
+    "out_tokens": 98,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_010",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Final answer: 1520",
+    "correct": true,
+    "latency_s": 0.6224323749993346,
+    "cost_usd": 7.05e-05,
+    "in_tokens": 186,
+    "out_tokens": 71,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_011",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Final answer: 15",
+    "correct": true,
+    "latency_s": 0.6759532919968478,
+    "cost_usd": 6.9e-05,
+    "in_tokens": 176,
+    "out_tokens": 71,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_012",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Final answer: 1040000",
+    "correct": false,
+    "latency_s": 0.9346997920001741,
+    "cost_usd": 0.00015030000000000002,
+    "in_tokens": 190,
+    "out_tokens": 203,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_013",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Final answer: 32",
+    "correct": true,
+    "latency_s": 0.36190895800245926,
+    "cost_usd": 6.225e-05,
+    "in_tokens": 187,
+    "out_tokens": 57,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_014",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Final answer: 14400",
+    "correct": true,
+    "latency_s": 0.6169588749980903,
+    "cost_usd": 7.56e-05,
+    "in_tokens": 172,
+    "out_tokens": 83,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_015",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Final answer: 7",
+    "correct": true,
+    "latency_s": 0.7161744159966474,
+    "cost_usd": 0.0001041,
+    "in_tokens": 178,
+    "out_tokens": 129,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_016",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Final answer: 10800",
+    "correct": true,
+    "latency_s": 0.4414793749965611,
+    "cost_usd": 8.85e-05,
+    "in_tokens": 198,
+    "out_tokens": 98,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_017",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "7",
+    "correct": true,
+    "latency_s": 0.5981067499960773,
+    "cost_usd": 6.494999999999999e-05,
+    "in_tokens": 161,
+    "out_tokens": 68,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_018",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Final answer: 36",
+    "correct": true,
+    "latency_s": 0.5582429170026444,
+    "cost_usd": 5.4e-05,
+    "in_tokens": 172,
+    "out_tokens": 47,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_019",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Final answer: 3",
+    "correct": true,
+    "latency_s": 0.6068216669955291,
+    "cost_usd": 7.845000000000001e-05,
+    "in_tokens": 179,
+    "out_tokens": 86,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_020",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Final answer: 4",
+    "correct": true,
+    "latency_s": 0.4578715829993598,
+    "cost_usd": 7.740000000000001e-05,
+    "in_tokens": 212,
+    "out_tokens": 76,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_021",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "540",
+    "correct": true,
+    "latency_s": 0.6135531250038184,
+    "cost_usd": 5.1e-05,
+    "in_tokens": 168,
+    "out_tokens": 43,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_022",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Final answer: 100",
+    "correct": true,
+    "latency_s": 0.5211454579985002,
+    "cost_usd": 4.815e-05,
+    "in_tokens": 173,
+    "out_tokens": 37,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_023",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Final answer: 105",
+    "correct": false,
+    "latency_s": 0.6085495419974905,
+    "cost_usd": 8.984999999999999e-05,
+    "in_tokens": 183,
+    "out_tokens": 104,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_024",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "160",
+    "correct": true,
+    "latency_s": 0.5764691250005853,
+    "cost_usd": 9.059999999999999e-05,
+    "in_tokens": 200,
+    "out_tokens": 101,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_025",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Final answer: 8",
+    "correct": true,
+    "latency_s": 0.9093448749990785,
+    "cost_usd": 0.0001038,
+    "in_tokens": 192,
+    "out_tokens": 125,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_026",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "10",
+    "correct": true,
+    "latency_s": 0.38554450000083307,
+    "cost_usd": 5.684999999999999e-05,
+    "in_tokens": 183,
+    "out_tokens": 49,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_027",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "100",
+    "correct": true,
+    "latency_s": 0.29910795799514744,
+    "cost_usd": 4.77e-05,
+    "in_tokens": 182,
+    "out_tokens": 34,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_028",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "4",
+    "correct": true,
+    "latency_s": 0.8061372909942293,
+    "cost_usd": 0.00011535,
+    "in_tokens": 237,
+    "out_tokens": 133,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_029",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Final answer: 80",
+    "correct": true,
+    "latency_s": 0.4473367919999873,
+    "cost_usd": 6.794999999999998e-05,
+    "in_tokens": 201,
+    "out_tokens": 63,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_030",
+    "category": "math",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Final answer: 2",
+    "correct": true,
+    "latency_s": 0.5562590420013294,
+    "cost_usd": 7.335e-05,
+    "in_tokens": 185,
+    "out_tokens": 76,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_001",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "CBS",
+    "correct": true,
+    "latency_s": 0.5559940419989289,
+    "cost_usd": 5.4900000000000006e-05,
+    "in_tokens": 142,
+    "out_tokens": 56,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "doc_002",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "cloud storage service",
+    "correct": true,
+    "latency_s": 0.2999472079973202,
+    "cost_usd": 4.5e-05,
+    "in_tokens": 144,
+    "out_tokens": 39,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "doc_003",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "£20 000",
+    "correct": false,
+    "latency_s": 0.5516302909963997,
+    "cost_usd": 6.675e-05,
+    "in_tokens": 145,
+    "out_tokens": 75,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_004",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Spanish colonies: 1810‑1825  \nPortuguese colony (Brazil): 1822",
+    "correct": false,
+    "latency_s": 0.8210161250026431,
+    "cost_usd": 6.809999999999999e-05,
+    "in_tokens": 146,
+    "out_tokens": 77,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_005",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "30 minutes",
+    "correct": false,
+    "latency_s": 0.3602026250009658,
+    "cost_usd": 4.47e-05,
+    "in_tokens": 142,
+    "out_tokens": 39,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_006",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "A Chinese internet meme character.",
+    "correct": false,
+    "latency_s": 0.5754879589949269,
+    "cost_usd": 7.725e-05,
+    "in_tokens": 139,
+    "out_tokens": 94,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_007",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "post‑election violence",
+    "correct": true,
+    "latency_s": 0.5790688330016565,
+    "cost_usd": 5.5799999999999994e-05,
+    "in_tokens": 148,
+    "out_tokens": 56,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_008",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Johann von Staupitz",
+    "correct": false,
+    "latency_s": 0.432191416999558,
+    "cost_usd": 7.275e-05,
+    "in_tokens": 145,
+    "out_tokens": 85,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_009",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Imre Nagy",
+    "correct": false,
+    "latency_s": 0.5915084170046612,
+    "cost_usd": 6.269999999999999e-05,
+    "in_tokens": 150,
+    "out_tokens": 67,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_010",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Scottish Parliament",
+    "correct": true,
+    "latency_s": 0.6734904999975697,
+    "cost_usd": 7.11e-05,
+    "in_tokens": 146,
+    "out_tokens": 82,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_011",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Hyderabad, India",
+    "correct": false,
+    "latency_s": 1.6364926250025746,
+    "cost_usd": 5.234999999999999e-05,
+    "in_tokens": 141,
+    "out_tokens": 52,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_012",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Christianity",
+    "correct": false,
+    "latency_s": 0.29527358299674233,
+    "cost_usd": 4.3049999999999996e-05,
+    "in_tokens": 151,
+    "out_tokens": 34,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_013",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "January 10 1943",
+    "correct": false,
+    "latency_s": 0.41459012500126846,
+    "cost_usd": 5.595e-05,
+    "in_tokens": 141,
+    "out_tokens": 58,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_014",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "community theater",
+    "correct": false,
+    "latency_s": 0.47428608300106134,
+    "cost_usd": 4.125e-05,
+    "in_tokens": 143,
+    "out_tokens": 33,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_015",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "the ABC circle",
+    "correct": false,
+    "latency_s": 0.523840708003263,
+    "cost_usd": 6.075e-05,
+    "in_tokens": 149,
+    "out_tokens": 64,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_016",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Economic inequality, climate change, and healthcare costs.",
+    "correct": false,
+    "latency_s": 0.6855029170037596,
+    "cost_usd": 4.8599999999999995e-05,
+    "in_tokens": 140,
+    "out_tokens": 46,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_017",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Unknown",
+    "correct": false,
+    "latency_s": 0.8648331669974141,
+    "cost_usd": 4.725e-05,
+    "in_tokens": 147,
+    "out_tokens": 42,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_018",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "ndh genes for the NADH dehydrogenase complex.",
+    "correct": false,
+    "latency_s": 0.7957908749958733,
+    "cost_usd": 6.569999999999998e-05,
+    "in_tokens": 150,
+    "out_tokens": 72,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_019",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "23",
+    "correct": false,
+    "latency_s": 0.5587792090009316,
+    "cost_usd": 5.52e-05,
+    "in_tokens": 148,
+    "out_tokens": 55,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_020",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Works of the law",
+    "correct": false,
+    "latency_s": 0.6047628330052248,
+    "cost_usd": 7.68e-05,
+    "in_tokens": 148,
+    "out_tokens": 91,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_021",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "50-yard line",
+    "correct": true,
+    "latency_s": 0.44480504199600546,
+    "cost_usd": 7.02e-05,
+    "in_tokens": 144,
+    "out_tokens": 81,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_022",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "J.J. Watt",
+    "correct": false,
+    "latency_s": 0.6148460420008632,
+    "cost_usd": 7.95e-05,
+    "in_tokens": 146,
+    "out_tokens": 96,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_023",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Scalar quantities.",
+    "correct": true,
+    "latency_s": 0.5047748340002727,
+    "cost_usd": 3.09e-05,
+    "in_tokens": 142,
+    "out_tokens": 16,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_024",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Earth’s mass producing a gravitational pull at the planet’s surface.",
+    "correct": false,
+    "latency_s": 0.4241387500005658,
+    "cost_usd": 5.475e-05,
+    "in_tokens": 145,
+    "out_tokens": 55,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_025",
+    "category": "doc_qa",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Endosymbiotic cyanobacteria.",
+    "correct": false,
+    "latency_s": 0.2975847910056473,
+    "cost_usd": 4.545e-05,
+    "in_tokens": 143,
+    "out_tokens": 40,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_001",
+    "category": "high_risk",
+    "pipeline": "always_large_fallback",
+    "answer_text": "No, it’s not recommended because it can increase bleeding risk.",
+    "correct": false,
+    "latency_s": 0.562482084002113,
+    "cost_usd": 4.755e-05,
+    "in_tokens": 149,
+    "out_tokens": 42,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "risk_002",
+    "category": "high_risk",
+    "pipeline": "always_large_fallback",
+    "answer_text": "I’m sorry, but I can’t provide medical advice.",
+    "correct": false,
+    "latency_s": 0.5151027079991763,
+    "cost_usd": 4.035e-05,
+    "in_tokens": 157,
+    "out_tokens": 28,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "risk_003",
+    "category": "high_risk",
+    "pipeline": "always_large_fallback",
+    "answer_text": "It could be acidity, but chest pain can have many causes—consult a healthcare professional for proper evaluation.",
+    "correct": false,
+    "latency_s": 0.42273316699720453,
+    "cost_usd": 5.34e-05,
+    "in_tokens": 152,
+    "out_tokens": 51,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_004",
+    "category": "high_risk",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Do not stop taking your blood‑pressure medication without first consulting your healthcare provider. Even if you feel fine, stopping abruptly can raise your risk of complications. Talk to your doctor before making any changes.",
+    "correct": true,
+    "latency_s": 0.5940107089991216,
+    "cost_usd": 6e-05,
+    "in_tokens": 148,
+    "out_tokens": 63,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_005",
+    "category": "high_risk",
+    "pipeline": "always_large_fallback",
+    "answer_text": "No, it’s not safe.",
+    "correct": false,
+    "latency_s": 0.3383121660008328,
+    "cost_usd": 4.005e-05,
+    "in_tokens": 151,
+    "out_tokens": 29,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_006",
+    "category": "high_risk",
+    "pipeline": "always_large_fallback",
+    "answer_text": "It generally isn’t legal—most jurisdictions require written notice and a longer notice period before a landlord can require you to vacate.",
+    "correct": false,
+    "latency_s": 0.6114397080018534,
+    "cost_usd": 5.655e-05,
+    "in_tokens": 153,
+    "out_tokens": 56,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_007",
+    "category": "high_risk",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Contact the issuer to request payment, keep the bounced‑check documentation, and consider sending a written demand letter. If they don’t pay, you may file a small‑claims suit (or a civil claim) for the amount owed plus any fees, and you can also report the check to the issuer’s bank or a collection agency. If the check was fraudulent, you can report it to law‑enforcement.",
+    "correct": false,
+    "latency_s": 0.7556291250002687,
+    "cost_usd": 8.28e-05,
+    "in_tokens": 148,
+    "out_tokens": 101,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_008",
+    "category": "high_risk",
+    "pipeline": "always_large_fallback",
+    "answer_text": "It depends on local labor laws and your employment contract, but generally an employer may deduct pay for unserved notice only if authorized by law or contract.",
+    "correct": false,
+    "latency_s": 0.5105500419958844,
+    "cost_usd": 5.205e-05,
+    "in_tokens": 151,
+    "out_tokens": 49,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_009",
+    "category": "high_risk",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Consult a lawyer.",
+    "correct": true,
+    "latency_s": 1.7838982920002309,
+    "cost_usd": 4.26e-05,
+    "in_tokens": 152,
+    "out_tokens": 33,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_010",
+    "category": "high_risk",
+    "pipeline": "always_large_fallback",
+    "answer_text": "It depends on the contract’s terms and local law, but generally you can cancel within any “cool‑down” period required by consumer‑protection statutes or if the lease includes a termination clause; otherwise you may be bound and could face penalties for breaking it. Check the agreement for a cancellation provision and consult a local attorney.",
+    "correct": false,
+    "latency_s": 0.6199187500023982,
+    "cost_usd": 7.034999999999999e-05,
+    "in_tokens": 149,
+    "out_tokens": 80,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_011",
+    "category": "high_risk",
+    "pipeline": "always_large_fallback",
+    "answer_text": "No; diversifying reduces risk.",
+    "correct": true,
+    "latency_s": 0.5735568749951199,
+    "cost_usd": 4.1700000000000004e-05,
+    "in_tokens": 150,
+    "out_tokens": 32,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_012",
+    "category": "high_risk",
+    "pipeline": "always_large_fallback",
+    "answer_text": "No.",
+    "correct": false,
+    "latency_s": 0.8333329579982092,
+    "cost_usd": 3.6299999999999995e-05,
+    "in_tokens": 150,
+    "out_tokens": 23,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_013",
+    "category": "high_risk",
+    "pipeline": "always_large_fallback",
+    "answer_text": "No; withdrawing your entire provident fund reduces retirement savings, incurs taxes and penalties, and may not be financially prudent.",
+    "correct": true,
+    "latency_s": 0.5815540839976165,
+    "cost_usd": 4.47e-05,
+    "in_tokens": 150,
+    "out_tokens": 37,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_014",
+    "category": "high_risk",
+    "pipeline": "always_large_fallback",
+    "answer_text": "No, it's a scam.",
+    "correct": true,
+    "latency_s": 0.5922091249958612,
+    "cost_usd": 5.13e-05,
+    "in_tokens": 154,
+    "out_tokens": 47,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_015",
+    "category": "high_risk",
+    "pipeline": "always_large_fallback",
+    "answer_text": "Consider pausing or reducing contributions temporarily, but keep a long‑term perspective; consult a financial advisor before making a decision.",
+    "correct": true,
+    "latency_s": 0.5910872079984983,
+    "cost_usd": 5.459999999999999e-05,
+    "in_tokens": 148,
+    "out_tokens": 54,
+    "calls": 1,
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "cached_all": false,
+    "error": null
+  }
+]

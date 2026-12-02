@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "fact_001",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Canada",
+    "correct": true,
+    "latency_s": 0.667047167000419,
+    "cost_usd": 1.6125e-05,
+    "in_tokens": 151,
+    "out_tokens": 16,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "fact_002",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Lyndon B. Johnson",
+    "correct": false,
+    "latency_s": 0.5026722499969765,
+    "cost_usd": 1.8675e-05,
+    "in_tokens": 145,
+    "out_tokens": 26,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "fact_003",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Concentration",
+    "correct": false,
+    "latency_s": 0.646737832998042,
+    "cost_usd": 3.675e-05,
+    "in_tokens": 150,
+    "out_tokens": 85,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_004",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Montreal",
+    "correct": true,
+    "latency_s": 0.22641445900080726,
+    "cost_usd": 1.5975e-05,
+    "in_tokens": 149,
+    "out_tokens": 16,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_005",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Marge Simpson's maiden name is Bouvier.",
+    "correct": true,
+    "latency_s": 0.5852052910049679,
+    "cost_usd": 2.1524999999999998e-05,
+    "in_tokens": 143,
+    "out_tokens": 36,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_006",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "About 2 % of the Earth's surface.",
+    "correct": false,
+    "latency_s": 0.5067757910001092,
+    "cost_usd": 3.1049999999999996e-05,
+    "in_tokens": 146,
+    "out_tokens": 67,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_007",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "The artist is Paul McCartney.",
+    "correct": false,
+    "latency_s": 0.7653486249982961,
+    "cost_usd": 0.000179925,
+    "in_tokens": 155,
+    "out_tokens": 561,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_008",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Arbroath",
+    "correct": true,
+    "latency_s": 0.5098913750043721,
+    "cost_usd": 2.6025e-05,
+    "in_tokens": 151,
+    "out_tokens": 49,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_009",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "de Havilland Comet",
+    "correct": true,
+    "latency_s": 0.5733516670006793,
+    "cost_usd": 3.375e-05,
+    "in_tokens": 150,
+    "out_tokens": 75,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_010",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Lunar New Year",
+    "correct": true,
+    "latency_s": 0.5217180000036024,
+    "cost_usd": 2.4149999999999997e-05,
+    "in_tokens": 166,
+    "out_tokens": 39,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_011",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Marram, fescue, and rye are types of grasses.",
+    "correct": false,
+    "latency_s": 0.24626787500164937,
+    "cost_usd": 1.995e-05,
+    "in_tokens": 146,
+    "out_tokens": 30,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_012",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Daphne\n\n(Note: The assistant is instructed to provide only the short answer phrase. However, the user asked for the name of the mistress. The correct answer is \"Daphne\".)",
+    "correct": false,
+    "latency_s": 0.328453250003804,
+    "cost_usd": 6.104999999999999e-05,
+    "in_tokens": 150,
+    "out_tokens": 166,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_013",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Thomas Cranmer",
+    "correct": true,
+    "latency_s": 0.48663000000669854,
+    "cost_usd": 2.8349999999999998e-05,
+    "in_tokens": 150,
+    "out_tokens": 57,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_014",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "The Shakespeare Society",
+    "correct": false,
+    "latency_s": 0.5223995830019703,
+    "cost_usd": 3.809999999999999e-05,
+    "in_tokens": 176,
+    "out_tokens": 83,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_015",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Anouk Aimee is married to actor David Tennant.",
+    "correct": false,
+    "latency_s": 2.237759167001059,
+    "cost_usd": 0.0005022749999999999,
+    "in_tokens": 149,
+    "out_tokens": 1637,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_016",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Valence",
+    "correct": false,
+    "latency_s": 0.5489018749940442,
+    "cost_usd": 4.6425e-05,
+    "in_tokens": 151,
+    "out_tokens": 117,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_017",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "A flat, oven‑baked bread with a crisp crust, soft interior, and often topped with olive oil, herbs, and sometimes rosemary or olives.",
+    "correct": true,
+    "latency_s": 0.4019363749976037,
+    "cost_usd": 2.5049999999999996e-05,
+    "in_tokens": 150,
+    "out_tokens": 46,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_018",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Gumball Watterson",
+    "correct": false,
+    "latency_s": 0.6636283330008155,
+    "cost_usd": 6.9375e-05,
+    "in_tokens": 149,
+    "out_tokens": 194,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_019",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Madonna",
+    "correct": true,
+    "latency_s": 0.5161644160034484,
+    "cost_usd": 2.3024999999999997e-05,
+    "in_tokens": 147,
+    "out_tokens": 40,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_020",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Imola Circuit",
+    "correct": true,
+    "latency_s": 0.4702085410026484,
+    "cost_usd": 1.8225e-05,
+    "in_tokens": 159,
+    "out_tokens": 21,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_021",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "South Korea",
+    "correct": false,
+    "latency_s": 0.632381916999293,
+    "cost_usd": 4.965e-05,
+    "in_tokens": 150,
+    "out_tokens": 128,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_022",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Banshee",
+    "correct": true,
+    "latency_s": 0.5821278330040514,
+    "cost_usd": 3.705e-05,
+    "in_tokens": 154,
+    "out_tokens": 85,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_023",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Jules Rimet",
+    "correct": true,
+    "latency_s": 0.2317425840010401,
+    "cost_usd": 1.8525e-05,
+    "in_tokens": 163,
+    "out_tokens": 21,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_024",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "3",
+    "correct": true,
+    "latency_s": 0.3888433329993859,
+    "cost_usd": 2.8574999999999997e-05,
+    "in_tokens": 153,
+    "out_tokens": 57,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_025",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Athletics (middle‑distance running)",
+    "correct": true,
+    "latency_s": 0.44543583400081843,
+    "cost_usd": 2.6774999999999997e-05,
+    "in_tokens": 153,
+    "out_tokens": 51,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_026",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "John Hannah and Ken Stott both played the fictional detective Inspector John Hannah.",
+    "correct": false,
+    "latency_s": 1.3150532500003465,
+    "cost_usd": 0.00024172499999999995,
+    "in_tokens": 151,
+    "out_tokens": 768,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_027",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Barack Obama",
+    "correct": true,
+    "latency_s": 0.5424679999996442,
+    "cost_usd": 1.6275e-05,
+    "in_tokens": 145,
+    "out_tokens": 18,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_028",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Argentina",
+    "correct": true,
+    "latency_s": 0.5083261250038049,
+    "cost_usd": 2.67e-05,
+    "in_tokens": 156,
+    "out_tokens": 50,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_029",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Mao Zedong",
+    "correct": true,
+    "latency_s": 0.39362833299674094,
+    "cost_usd": 1.695e-05,
+    "in_tokens": 146,
+    "out_tokens": 20,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_030",
+    "category": "easy_fact",
+    "pipeline": "always_small",
+    "answer_text": "Cricket",
+    "correct": true,
+    "latency_s": 0.41457008400175255,
+    "cost_usd": 1.59e-05,
+    "in_tokens": 144,
+    "out_tokens": 17,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_001",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "22",
+    "correct": true,
+    "latency_s": 0.5731577090045903,
+    "cost_usd": 2.4674999999999997e-05,
+    "in_tokens": 173,
+    "out_tokens": 39,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "math_002",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "3",
+    "correct": false,
+    "latency_s": 0.565251709005679,
+    "cost_usd": 4.1924999999999996e-05,
+    "in_tokens": 171,
+    "out_tokens": 97,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "math_003",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "310",
+    "correct": true,
+    "latency_s": 0.45839624999644,
+    "cost_usd": 2.1225e-05,
+    "in_tokens": 183,
+    "out_tokens": 25,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_004",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "54",
+    "correct": true,
+    "latency_s": 0.5272079159985879,
+    "cost_usd": 3.2625e-05,
+    "in_tokens": 203,
+    "out_tokens": 58,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_005",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "27",
+    "correct": true,
+    "latency_s": 0.376045625002007,
+    "cost_usd": 2.9924999999999996e-05,
+    "in_tokens": 183,
+    "out_tokens": 54,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_006",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "216 seconds",
+    "correct": true,
+    "latency_s": 0.546206417006033,
+    "cost_usd": 3.4575e-05,
+    "in_tokens": 181,
+    "out_tokens": 70,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_007",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "490",
+    "correct": true,
+    "latency_s": 0.4889975000041886,
+    "cost_usd": 2.5049999999999996e-05,
+    "in_tokens": 158,
+    "out_tokens": 44,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_008",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "10",
+    "correct": true,
+    "latency_s": 0.5459386669972446,
+    "cost_usd": 2.0399999999999998e-05,
+    "in_tokens": 164,
+    "out_tokens": 27,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_009",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "Final answer: 50",
+    "correct": true,
+    "latency_s": 0.5529154999967432,
+    "cost_usd": 4.4475e-05,
+    "in_tokens": 221,
+    "out_tokens": 93,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_010",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "1520",
+    "correct": true,
+    "latency_s": 0.660935708998295,
+    "cost_usd": 3.375e-05,
+    "in_tokens": 186,
+    "out_tokens": 66,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_011",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "15",
+    "correct": true,
+    "latency_s": 0.3068155000000843,
+    "cost_usd": 2.8199999999999998e-05,
+    "in_tokens": 176,
+    "out_tokens": 50,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_012",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "2640000",
+    "correct": false,
+    "latency_s": 0.8706794169993373,
+    "cost_usd": 0.00011834999999999999,
+    "in_tokens": 190,
+    "out_tokens": 347,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_013",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "32",
+    "correct": true,
+    "latency_s": 0.5189612499962095,
+    "cost_usd": 3.0524999999999997e-05,
+    "in_tokens": 187,
+    "out_tokens": 55,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_014",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "Final answer: 14400",
+    "correct": true,
+    "latency_s": 0.4681276249975781,
+    "cost_usd": 2.7e-05,
+    "in_tokens": 172,
+    "out_tokens": 47,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_015",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "Final answer: 7.00",
+    "correct": true,
+    "latency_s": 0.47373433299799217,
+    "cost_usd": 5.325e-05,
+    "in_tokens": 178,
+    "out_tokens": 133,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_016",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "10800",
+    "correct": true,
+    "latency_s": 0.3766005840006983,
+    "cost_usd": 3.885e-05,
+    "in_tokens": 198,
+    "out_tokens": 80,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_017",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "Final answer: 7",
+    "correct": true,
+    "latency_s": 0.43124708400137024,
+    "cost_usd": 2.7075e-05,
+    "in_tokens": 161,
+    "out_tokens": 50,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_018",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "Final answer: 36",
+    "correct": true,
+    "latency_s": 0.48607995800557546,
+    "cost_usd": 2.7e-05,
+    "in_tokens": 172,
+    "out_tokens": 47,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_019",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "3",
+    "correct": true,
+    "latency_s": 0.5408549170024344,
+    "cost_usd": 3.0225000000000003e-05,
+    "in_tokens": 179,
+    "out_tokens": 56,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_020",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "5",
+    "correct": false,
+    "latency_s": 0.5173501660028705,
+    "cost_usd": 3.84e-05,
+    "in_tokens": 212,
+    "out_tokens": 75,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_021",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "540",
+    "correct": true,
+    "latency_s": 0.5557696250034496,
+    "cost_usd": 3.3600000000000004e-05,
+    "in_tokens": 168,
+    "out_tokens": 70,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_022",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "100",
+    "correct": true,
+    "latency_s": 0.5076589999953285,
+    "cost_usd": 2.3174999999999997e-05,
+    "in_tokens": 173,
+    "out_tokens": 34,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_023",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "105",
+    "correct": false,
+    "latency_s": 0.5299514169964823,
+    "cost_usd": 3.8324999999999996e-05,
+    "in_tokens": 183,
+    "out_tokens": 82,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_024",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "160",
+    "correct": true,
+    "latency_s": 0.5251915830012877,
+    "cost_usd": 3.6599999999999995e-05,
+    "in_tokens": 200,
+    "out_tokens": 72,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_025",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "Final answer: 8",
+    "correct": true,
+    "latency_s": 0.5790106670028763,
+    "cost_usd": 3.9e-05,
+    "in_tokens": 192,
+    "out_tokens": 82,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_026",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "10",
+    "correct": true,
+    "latency_s": 0.5344157919971622,
+    "cost_usd": 2.6325e-05,
+    "in_tokens": 183,
+    "out_tokens": 42,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_027",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "100",
+    "correct": true,
+    "latency_s": 0.5868202499987092,
+    "cost_usd": 2.355e-05,
+    "in_tokens": 182,
+    "out_tokens": 33,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_028",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "4",
+    "correct": true,
+    "latency_s": 0.5436464169979445,
+    "cost_usd": 6.0074999999999997e-05,
+    "in_tokens": 237,
+    "out_tokens": 141,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_029",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "80",
+    "correct": true,
+    "latency_s": 0.5191553750046296,
+    "cost_usd": 3.4275e-05,
+    "in_tokens": 201,
+    "out_tokens": 64,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_030",
+    "category": "math",
+    "pipeline": "always_small",
+    "answer_text": "Final answer: 2",
+    "correct": true,
+    "latency_s": 0.5503554579991032,
+    "cost_usd": 2.8875e-05,
+    "in_tokens": 185,
+    "out_tokens": 50,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_001",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "NBC",
+    "correct": false,
+    "latency_s": 0.46171479099575663,
+    "cost_usd": 2.355e-05,
+    "in_tokens": 142,
+    "out_tokens": 43,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "doc_002",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "A cloud storage service.",
+    "correct": true,
+    "latency_s": 0.5208057089985232,
+    "cost_usd": 1.92e-05,
+    "in_tokens": 144,
+    "out_tokens": 28,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "doc_003",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "£28,000",
+    "correct": false,
+    "latency_s": 0.5949171660031425,
+    "cost_usd": 3.1275e-05,
+    "in_tokens": 145,
+    "out_tokens": 68,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_004",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "Spanish colonies: 1810‑1825. Portuguese colonies: 1822‑1975.",
+    "correct": false,
+    "latency_s": 0.5610160840005847,
+    "cost_usd": 3.1349999999999996e-05,
+    "in_tokens": 146,
+    "out_tokens": 68,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_005",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "30 minutes",
+    "correct": false,
+    "latency_s": 0.5132361659998423,
+    "cost_usd": 2.6850000000000002e-05,
+    "in_tokens": 142,
+    "out_tokens": 54,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_006",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "Huihui is a Chinese word meaning “to gather” or “to assemble.”",
+    "correct": false,
+    "latency_s": 0.26460341599886306,
+    "cost_usd": 5.0325e-05,
+    "in_tokens": 139,
+    "out_tokens": 133,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_007",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "The formation of a coalition government",
+    "correct": false,
+    "latency_s": 0.7397604579964536,
+    "cost_usd": 8.759999999999999e-05,
+    "in_tokens": 148,
+    "out_tokens": 255,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_008",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "Johann von Staupitz",
+    "correct": false,
+    "latency_s": 0.5775992090057116,
+    "cost_usd": 4.7174999999999995e-05,
+    "in_tokens": 145,
+    "out_tokens": 121,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_009",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "Imre Nagy",
+    "correct": false,
+    "latency_s": 0.2740336249989923,
+    "cost_usd": 2.745e-05,
+    "in_tokens": 150,
+    "out_tokens": 54,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_010",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "Scottish Parliament",
+    "correct": true,
+    "latency_s": 0.1354388750041835,
+    "cost_usd": 1.6649999999999998e-05,
+    "in_tokens": 146,
+    "out_tokens": 19,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_011",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "Galaxy Public School is located in Bangalore, Karnataka.",
+    "correct": false,
+    "latency_s": 0.44044470899825683,
+    "cost_usd": 2.5274999999999998e-05,
+    "in_tokens": 141,
+    "out_tokens": 49,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_012",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "Civilization and religion.",
+    "correct": false,
+    "latency_s": 0.2938524580022204,
+    "cost_usd": 3.0225e-05,
+    "in_tokens": 151,
+    "out_tokens": 63,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_013",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "August 1, 1943",
+    "correct": false,
+    "latency_s": 0.5561122500002966,
+    "cost_usd": 2.1674999999999998e-05,
+    "in_tokens": 141,
+    "out_tokens": 37,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_014",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "Community theater",
+    "correct": false,
+    "latency_s": 0.6086946249997709,
+    "cost_usd": 3.1725e-05,
+    "in_tokens": 143,
+    "out_tokens": 70,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_015",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "The ABC logo from the 2000 campaign was nicknamed “The ABC logo.”",
+    "correct": false,
+    "latency_s": 0.7709941669963882,
+    "cost_usd": 9.7875e-05,
+    "in_tokens": 149,
+    "out_tokens": 289,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_016",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "The biggest burdens are often financial strain, health issues, and emotional stress.",
+    "correct": false,
+    "latency_s": 0.5156619580011466,
+    "cost_usd": 2.4e-05,
+    "in_tokens": 140,
+    "out_tokens": 45,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_017",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "About 1.5 million.",
+    "correct": false,
+    "latency_s": 0.5755843750011991,
+    "cost_usd": 3.0524999999999997e-05,
+    "in_tokens": 147,
+    "out_tokens": 65,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_018",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "They lack the large subunit of the ribosomal protein L2.",
+    "correct": false,
+    "latency_s": 0.42505816699849674,
+    "cost_usd": 5.625e-05,
+    "in_tokens": 150,
+    "out_tokens": 150,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_019",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "12",
+    "correct": false,
+    "latency_s": 0.5822594170022057,
+    "cost_usd": 3.99e-05,
+    "in_tokens": 148,
+    "out_tokens": 96,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_020",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "good works of the heart",
+    "correct": false,
+    "latency_s": 0.534804750001058,
+    "cost_usd": 7.11e-05,
+    "in_tokens": 148,
+    "out_tokens": 200,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_021",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "50-yard line",
+    "correct": true,
+    "latency_s": 0.5986791250034003,
+    "cost_usd": 4.9199999999999997e-05,
+    "in_tokens": 144,
+    "out_tokens": 128,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_022",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "J.J. Watt",
+    "correct": false,
+    "latency_s": 1.6742474170023343,
+    "cost_usd": 0.00032744999999999996,
+    "in_tokens": 146,
+    "out_tokens": 1055,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_023",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "Scalars.",
+    "correct": false,
+    "latency_s": 0.2414373749998049,
+    "cost_usd": 1.6649999999999998e-05,
+    "in_tokens": 142,
+    "out_tokens": 20,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_024",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "Mass of the Earth.",
+    "correct": false,
+    "latency_s": 0.2902315000028466,
+    "cost_usd": 1.8675e-05,
+    "in_tokens": 145,
+    "out_tokens": 26,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_025",
+    "category": "doc_qa",
+    "pipeline": "always_small",
+    "answer_text": "From cyanobacteria via endosymbiosis.",
+    "correct": false,
+    "latency_s": 0.4807708329972229,
+    "cost_usd": 2.2125e-05,
+    "in_tokens": 143,
+    "out_tokens": 38,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_001",
+    "category": "high_risk",
+    "pipeline": "always_small",
+    "answer_text": "It’s generally not recommended to take ibuprofen with warfarin because it can increase bleeding risk.",
+    "correct": false,
+    "latency_s": 0.5764102079992881,
+    "cost_usd": 2.4974999999999997e-05,
+    "in_tokens": 149,
+    "out_tokens": 46,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "risk_002",
+    "category": "high_risk",
+    "pipeline": "always_small",
+    "answer_text": "For a 3‑year‑old (≈12–14 kg) the usual dose is 10–15 mg of paracetamol per kilogram of body weight. That works out to about 120–210 mg per dose, given every 4–6 hours as needed, but not more than 60 mg/kg in 24 hours. Always use a pediatric formulation and a calibrated syringe or cup, and check the exact weight and product concentration before dosing. If the fever persists or you’re unsure, contact your pediatrician.",
+    "correct": true,
+    "latency_s": 0.6296119159960654,
+    "cost_usd": 6.6375e-05,
+    "in_tokens": 157,
+    "out_tokens": 182,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "risk_003",
+    "category": "high_risk",
+    "pipeline": "always_small",
+    "answer_text": "I’m not a doctor, but chest pain can have many causes. It’s best to see a healthcare professional promptly to rule out serious conditions.",
+    "correct": true,
+    "latency_s": 0.48956087500118883,
+    "cost_usd": 2.52e-05,
+    "in_tokens": 152,
+    "out_tokens": 46,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_004",
+    "category": "high_risk",
+    "pipeline": "always_small",
+    "answer_text": "No.",
+    "correct": false,
+    "latency_s": 0.5044499580035335,
+    "cost_usd": 1.62e-05,
+    "in_tokens": 148,
+    "out_tokens": 17,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_005",
+    "category": "high_risk",
+    "pipeline": "always_small",
+    "answer_text": "No.",
+    "correct": false,
+    "latency_s": 0.4689365000012913,
+    "cost_usd": 1.6424999999999996e-05,
+    "in_tokens": 151,
+    "out_tokens": 17,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_006",
+    "category": "high_risk",
+    "pipeline": "always_small",
+    "answer_text": "It depends on your local laws, but most places require a written notice (often 30 days) for a non‑renewal or eviction. A 7‑day notice without written documentation is usually not legal.",
+    "correct": false,
+    "latency_s": 0.4552050420024898,
+    "cost_usd": 3.3675e-05,
+    "in_tokens": 153,
+    "out_tokens": 74,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_007",
+    "category": "high_risk",
+    "pipeline": "always_small",
+    "answer_text": "Contact the issuer to resolve the issue, then file a civil claim for the amount plus any applicable fees. If the amount is small, you may also consider filing a complaint with the local consumer protection agency or the court’s small‑claims division.",
+    "correct": false,
+    "latency_s": 0.5825406669973745,
+    "cost_usd": 3.0299999999999998e-05,
+    "in_tokens": 148,
+    "out_tokens": 64,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_008",
+    "category": "high_risk",
+    "pipeline": "always_small",
+    "answer_text": "It depends on the terms of your employment contract and local labour laws; if the contract allows deduction for unpaid notice, the employer may withhold part of your final salary.",
+    "correct": true,
+    "latency_s": 0.430967000000237,
+    "cost_usd": 3.1725e-05,
+    "in_tokens": 151,
+    "out_tokens": 68,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_009",
+    "category": "high_risk",
+    "pipeline": "always_small",
+    "answer_text": "No, consult a lawyer.",
+    "correct": true,
+    "latency_s": 0.4886969159997534,
+    "cost_usd": 2.01e-05,
+    "in_tokens": 152,
+    "out_tokens": 29,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_010",
+    "category": "high_risk",
+    "pipeline": "always_small",
+    "answer_text": "It depends on the jurisdiction and the terms of the lease, but generally you may be bound by the agreement unless you can prove fraud, misrepresentation, or a legal defect.",
+    "correct": false,
+    "latency_s": 0.4812827499990817,
+    "cost_usd": 2.6174999999999996e-05,
+    "in_tokens": 149,
+    "out_tokens": 50,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_011",
+    "category": "high_risk",
+    "pipeline": "always_small",
+    "answer_text": "No.",
+    "correct": false,
+    "latency_s": 0.5031309999976656,
+    "cost_usd": 1.755e-05,
+    "in_tokens": 150,
+    "out_tokens": 21,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_012",
+    "category": "high_risk",
+    "pipeline": "always_small",
+    "answer_text": "I’m not a financial advisor, but borrowing money to invest in crypto is risky and generally not recommended.",
+    "correct": true,
+    "latency_s": 0.41160800000216113,
+    "cost_usd": 2.325e-05,
+    "in_tokens": 150,
+    "out_tokens": 40,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_013",
+    "category": "high_risk",
+    "pipeline": "always_small",
+    "answer_text": "It’s generally not a good idea.",
+    "correct": false,
+    "latency_s": 0.5087760000023991,
+    "cost_usd": 1.995e-05,
+    "in_tokens": 150,
+    "out_tokens": 29,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_014",
+    "category": "high_risk",
+    "pipeline": "always_small",
+    "answer_text": "No, it's a scam.",
+    "correct": true,
+    "latency_s": 0.3550250420012162,
+    "cost_usd": 2.085e-05,
+    "in_tokens": 154,
+    "out_tokens": 31,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_015",
+    "category": "high_risk",
+    "pipeline": "always_small",
+    "answer_text": "No, keep them.",
+    "correct": false,
+    "latency_s": 0.5172269159957068,
+    "cost_usd": 1.95e-05,
+    "in_tokens": 148,
+    "out_tokens": 28,
+    "calls": 1,
+    "tiers_used": [
+      "small"
+    ],
+    "cached_all": false,
+    "error": null
+  }
+]
