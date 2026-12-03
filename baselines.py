@@ -13,6 +13,7 @@ from tqdm import tqdm
 from config import FALLBACK_LARGE, TIERS
 from llm import call_model
 from prompts import SYSTEM_PROMPT, make_prompt
+from retrieval import format_context, retrieve
 from scoring import is_correct
 
 ALL_TIERS = {**TIERS, "large_fallback": FALLBACK_LARGE}
@@ -154,12 +155,43 @@ def always_everything(item: dict) -> dict:
     }
 
 
+def always_rag_medium(item: dict) -> dict:
+    """Retrieve context and answer with the medium tier."""
+    results = retrieve(item["query"], k=3)
+    ctx = format_context(results)
+    prompt = (
+        "Context:\n"
+        + ctx
+        + "\n\nQuestion: "
+        + item["query"]
+        + "\n\nAnswer using the context if relevant."
+    )
+    res = _call_with_throttle("medium", prompt, system=SYSTEM_PROMPT)
+    answer_text = res["text"]
+    return {
+        "id": item["id"],
+        "category": item["category"],
+        "pipeline": "always_rag_medium",
+        "answer_text": answer_text,
+        "correct": is_correct(item, answer_text),
+        "latency_s": res["latency_s"],
+        "cost_usd": res["cost_usd"],
+        "in_tokens": res["in_tokens"],
+        "out_tokens": res["out_tokens"],
+        "calls": 1,
+        "tiers_used": ["medium"],
+        "cached_all": bool(res["cached"]),
+        "error": None,
+    }
+
+
 PIPELINES = {
     "always_small": always_small,
     "always_medium": always_medium,
     "always_large": always_large,
     "always_large_fallback": always_large_fallback,
     "always_everything": always_everything,
+    "always_rag_medium": always_rag_medium,
 }
 
 

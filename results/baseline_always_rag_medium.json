@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "fact_001",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Canada",
+    "correct": true,
+    "latency_s": 2.003497999998217,
+    "cost_usd": 0.0001834,
+    "in_tokens": 603,
+    "out_tokens": 1,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "fact_002",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Gerald Ford\n\nFinal answer: 1",
+    "correct": true,
+    "latency_s": 0.8738778340048157,
+    "cost_usd": 0.00017209999999999998,
+    "in_tokens": 507,
+    "out_tokens": 8,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "fact_003",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of rapidly boiling a liquid to make it thicker and more concentrated.",
+    "correct": false,
+    "latency_s": 13.466067749999638,
+    "cost_usd": 0.0002048,
+    "in_tokens": 491,
+    "out_tokens": 23,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_004",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on general knowledge outside the provided context, Fort Ville-Marie was the original name of Montreal.\n\nFinal answer: Montreal",
+    "correct": true,
+    "latency_s": 12.53827900000033,
+    "cost_usd": 0.00021879999999999998,
+    "in_tokens": 521,
+    "out_tokens": 25,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_005",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of Marge Simpson's maiden name.",
+    "correct": false,
+    "latency_s": 0.9933221250030329,
+    "cost_usd": 0.0001681,
+    "in_tokens": 402,
+    "out_tokens": 19,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_006",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of the percentage of the earth's surface covered by Europe.\n\nFinal answer: Not mentioned",
+    "correct": false,
+    "latency_s": 1.3426372500034631,
+    "cost_usd": 0.0003446,
+    "in_tokens": 907,
+    "out_tokens": 29,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_007",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of Jane Asher or any artist married to her in 1981.",
+    "correct": false,
+    "latency_s": 1.1153574580021086,
+    "cost_usd": 0.00018589999999999997,
+    "in_tokens": 403,
+    "out_tokens": 26,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_008",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of a fishing town between Montrose and Dundee.",
+    "correct": false,
+    "latency_s": 1.4271497080044355,
+    "cost_usd": 0.00022219999999999998,
+    "in_tokens": 574,
+    "out_tokens": 20,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_009",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of the first commercial jet airliner to go into service in the UK.",
+    "correct": false,
+    "latency_s": 10.660392041005252,
+    "cost_usd": 0.0002352,
+    "in_tokens": 584,
+    "out_tokens": 24,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_010",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of the Tet Offensive or what the word \"Tet\" refers to.",
+    "correct": false,
+    "latency_s": 12.456245749999653,
+    "cost_usd": 0.00023429999999999998,
+    "in_tokens": 581,
+    "out_tokens": 24,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_011",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of marram, fescue, or rye.",
+    "correct": false,
+    "latency_s": 0.8073688750009751,
+    "cost_usd": 0.00024319999999999998,
+    "in_tokens": 644,
+    "out_tokens": 20,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_012",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "I am sorry, but the provided context does not contain information about Cecil Parkinson's mistress and mother of his child.",
+    "correct": false,
+    "latency_s": 5.546480917000736,
+    "cost_usd": 0.00026129999999999995,
+    "in_tokens": 671,
+    "out_tokens": 24,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_013",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of an Archbishop of Canterbury burnt at the stake in 1556. (That historical figure was Thomas Cranmer, but he is not mentioned in the text.)",
+    "correct": true,
+    "latency_s": 1.6746133330016164,
+    "cost_usd": 0.00029239999999999995,
+    "in_tokens": 608,
+    "out_tokens": 44,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_014",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of an organisation founded in 1831 by James Winston, Samuel James Arnold, Samuel Beazley, Sir Andrew Francis Barnard, and Francis Mills. \n\nAnswer: Not mentioned in context",
+    "correct": false,
+    "latency_s": 1.0842250839996268,
+    "cost_usd": 0.0003113,
+    "in_tokens": 621,
+    "out_tokens": 50,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_015",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "I am sorry, but the provided context does not contain information about which famous British actor was married to Anouk Aimée.",
+    "correct": false,
+    "latency_s": 4.418463374997373,
+    "cost_usd": 0.0002431,
+    "in_tokens": 602,
+    "out_tokens": 25,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_016",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of the River Durance or the French town/city it flows into the Rhone near.",
+    "correct": false,
+    "latency_s": 1.5446214159965166,
+    "cost_usd": 0.00024440000000000003,
+    "in_tokens": 573,
+    "out_tokens": 29,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_017",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of Focaccia or Italian restaurants.",
+    "correct": false,
+    "latency_s": 10.678092917005415,
+    "cost_usd": 0.0002049,
+    "in_tokens": 533,
+    "out_tokens": 18,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_018",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of 'Professor Cuthbert Calculus' or any characters associated with him.",
+    "correct": false,
+    "latency_s": 0.8243836670008022,
+    "cost_usd": 0.0002129,
+    "in_tokens": 518,
+    "out_tokens": 23,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_019",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of an album named \"Like A Virgin\" or the artist who performed it.",
+    "correct": false,
+    "latency_s": 5.487800083996262,
+    "cost_usd": 0.0002171,
+    "in_tokens": 507,
+    "out_tokens": 26,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_020",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of Ayrton Senna or the 1994 San Marino Grand Prix.",
+    "correct": false,
+    "latency_s": 1.0280403750002733,
+    "cost_usd": 0.0002517,
+    "in_tokens": 614,
+    "out_tokens": 27,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_021",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of the Winter Olympics or the countries that have hosted them. \n\nFinal answer: 0",
+    "correct": false,
+    "latency_s": 29.033556166999915,
+    "cost_usd": 0.0002546,
+    "in_tokens": 607,
+    "out_tokens": 29,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_022",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of a spirit in Ireland and Scotland that makes noises near a house when someone is about to die.",
+    "correct": false,
+    "latency_s": 11.815595792002568,
+    "cost_usd": 0.0002274,
+    "in_tokens": 508,
+    "out_tokens": 30,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_023",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of a Frenchman, football administrator, or head of FIFA who founded the football World Cup.",
+    "correct": false,
+    "latency_s": 2.529845832999854,
+    "cost_usd": 0.0003007,
+    "in_tokens": 769,
+    "out_tokens": 28,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_024",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of Star Trek: TOS or how many years it was on the air.",
+    "correct": false,
+    "latency_s": 9.591701124998508,
+    "cost_usd": 0.0002431,
+    "in_tokens": 602,
+    "out_tokens": 25,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_025",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of Jack Lovelock or his field of fame.",
+    "correct": false,
+    "latency_s": 1.3132056670001475,
+    "cost_usd": 0.000216,
+    "in_tokens": 545,
+    "out_tokens": 21,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_026",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of John Hannah, Ken Stott, or any fictional detectives they may have played.",
+    "correct": false,
+    "latency_s": 1.2287576669987175,
+    "cost_usd": 0.0002622,
+    "in_tokens": 649,
+    "out_tokens": 27,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_027",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of who was elected US President in November 2012.",
+    "correct": false,
+    "latency_s": 3.6631112079994637,
+    "cost_usd": 0.0002229,
+    "in_tokens": 543,
+    "out_tokens": 24,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_028",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of Christina Kirchner or the country she was elected to govern.",
+    "correct": false,
+    "latency_s": 0.8985400000019581,
+    "cost_usd": 0.0002587,
+    "in_tokens": 679,
+    "out_tokens": 22,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_029",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of who proclaimed the People's Republic of China in 1949.",
+    "correct": false,
+    "latency_s": 19.5191919170029,
+    "cost_usd": 0.0002511,
+    "in_tokens": 612,
+    "out_tokens": 27,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_030",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of Shane Warne or his sport.",
+    "correct": false,
+    "latency_s": 1.002299583000422,
+    "cost_usd": 0.0002238,
+    "in_tokens": 596,
+    "out_tokens": 18,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_001",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the total number of bananas John has, we add the bananas picked each day:\n- Wednesday: 4 bananas\n- Thursday: 6 bananas\n- Friday: Triple Wednesday's amount = 3 * 4 = 12 bananas\n\nTotal bananas = 4 + 6 + 12 = 22\n\nFinal answer: 22",
+    "correct": true,
+    "latency_s": 1.4146968750064843,
+    "cost_usd": 0.0004246,
+    "in_tokens": 782,
+    "out_tokens": 76,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "math_002",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find out how many books they collectively read, we look at the number of books Dolly and Pandora have. Dolly has 2 books and Pandora has 1 book, making a total of 3 unique books between them. Since they each read all of the books available (their own and each other's), they read all 3 unique books. \n\nFinal answer: 3",
+    "correct": false,
+    "latency_s": 9.819652999998652,
+    "cost_usd": 0.00039089999999999996,
+    "in_tokens": 653,
+    "out_tokens": 78,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "math_003",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the total amount of sugar needed, calculate the sugar required for 8 batches of suckers and 1 batch of fudge:\n8 batches of suckers * 30 ounces/batch = 240 ounces\n1 batch of fudge * 70 ounces/batch = 70 ounces\nTotal sugar = 240 + 70 = 310 ounces\n\nFinal answer: 310",
+    "correct": true,
+    "latency_s": 1.178167707999819,
+    "cost_usd": 0.0004226,
+    "in_tokens": 667,
+    "out_tokens": 89,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_004",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the total number of cupcakes Howie should buy, we first need to determine the total number of people:\n- Himself: 1\n- His teacher: 1\n- His classmates: 25\n\nTotal people = 1 + 1 + 25 = 27 people.\n\nSince he decides to get 2 cupcakes (one vanilla, one chocolate) for each person:\n27 people × 2 cupcakes/person = 54 cupcakes.\n\nFinal answer: 54",
+    "correct": true,
+    "latency_s": 4.089314791999641,
+    "cost_usd": 0.0004923999999999999,
+    "in_tokens": 758,
+    "out_tokens": 106,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_005",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find out how many marbles Mazie gave to Darla, we first need to determine how many marbles Dallas had before dropping 4 of them. \n\nDallas has 21 marbles *after* dropping 4, which means before dropping them, Dallas had:\n$21 + 4 = 25$ marbles.\n\nSince Mazie started with a total of 52 marbles and gave them all to the twins (Dallas and Darla), we can subtract the number of marbles Dallas received from the total:\n$52 - 25 = 27$\n\nFinal answer: 27",
+    "correct": true,
+    "latency_s": 1.4014738330006367,
+    "cost_usd": 0.0005239,
+    "in_tokens": 688,
+    "out_tokens": 127,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_006",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the total time it takes Bob to dig the hole, we first calculate the total volume of the hole by multiplying its dimensions: \n6 feet × 4 feet × 3 feet = 72 cubic feet.\n\nSince it takes him 3 seconds to shovel one cubic foot, we multiply the total volume by the time per cubic foot:\n72 cubic feet × 3 seconds/cubic foot = 216 seconds.\n\nFinal answer: 216",
+    "correct": true,
+    "latency_s": 1.5254164159996435,
+    "cost_usd": 0.0004317,
+    "in_tokens": 614,
+    "out_tokens": 99,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_007",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the total number of fruits George has, we first calculate the number of pears he has:\nPears = Bananas + (45% of Bananas)\nPears = 200 + (0.45 * 200) = 200 + 90 = 290\n\nNext, we add the number of bananas and pears together to find the total number of fruits:\nTotal fruits = Bananas + Pears = 200 + 290 = 490\n\nFinal answer: 490",
+    "correct": true,
+    "latency_s": 1.3485939579986734,
+    "cost_usd": 0.0005022999999999999,
+    "in_tokens": 666,
+    "out_tokens": 121,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_008",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find how many cookies were in each jar, follow these steps:\n1. Subtract the cookies Lani ate from the total: $55 - 5 = 50$ cookies remaining.\n2. Divide the remaining cookies equally among the 5 jars: $50 \\div 5 = 10$.\n\nFinal answer: 10",
+    "correct": true,
+    "latency_s": 1.2497078750020592,
+    "cost_usd": 0.00037489999999999995,
+    "in_tokens": 633,
+    "out_tokens": 74,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_009",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the total time for the walk:\n1. Time spent on the beach = 40 minutes for 2 miles.\n2. Speed on the beach = 2 miles / 40 minutes = 0.05 miles per minute.\n3. Speed on the sidewalk = 2 * (0.05) = 0.1 miles per minute.\n4. Time spent on the 1-mile sidewalk = 1 mile / 0.1 miles per minute = 10 minutes.\n5. Total time = 40 minutes (beach) + 10 minutes (sidewalk) = 50 minutes.\n\nFinal answer: 50",
+    "correct": true,
+    "latency_s": 2.253073375002714,
+    "cost_usd": 0.0005565,
+    "in_tokens": 655,
+    "out_tokens": 144,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_010",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the total amount of money Julieta and Rafaela received in tips:\n1. Calculate Rafaela's total tips: 40 customers * $20 = $800.\n2. Calculate Julieta's total tips: Julieta received 10% less than Rafaela, which is 90% of Rafaela's tips: $800 * 0.90 = $720.\n3. Calculate the total combined tips: $800 (Rafaela) + $720 (Julieta) = $1520.\n\nFinal answer: 1520",
+    "correct": true,
+    "latency_s": 16.078914291007095,
+    "cost_usd": 0.0005741,
+    "in_tokens": 772,
+    "out_tokens": 137,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_011",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find how many more popsicles Sam has than Betty, we can use the given ratio of 5:6.\n\n1. Total parts in the ratio = $5 + 6 = 11$ parts.\n2. Value of one part = $\\frac{165}{11} = 15$.\n3. Betty's popsicles = $5 \\times 15 = 75$.\n4. Sam's popsicles = $6 \\times 15 = 90$.\n5. Difference between Sam's and Betty's popsicles = $90 - 75 = 15$.\n\nFinal answer: 15",
+    "correct": true,
+    "latency_s": 1.093336707999697,
+    "cost_usd": 0.0005507999999999999,
+    "in_tokens": 636,
+    "out_tokens": 144,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_012",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the total amount of money paid to employees after three months, we calculate the total payroll for each month:\n\n- Month 1: 200 initial employees + 20 new = 220 employees. Payroll = $220 \\times 4000 = \\$880,000$.\n- Month 2: 220 + 20 = 240 employees. Payroll = $240 \\times 4000 = \\$960,000$.\n- Month 3: 240 + 20 = 260 employees. Payroll = $260 \\times 4000 = \\$1,040,000$.\n\nTotal paid over three months = $880,000 + 960,000 + 1,040,000 = 2,880,000$.\n\nFinal answer: 2880000",
+    "correct": true,
+    "latency_s": 4.306248708999192,
+    "cost_usd": 0.0007311,
+    "in_tokens": 612,
+    "out_tokens": 219,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_013",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the total number of recipes John learns:\n1. Calculate total weeks: 6 weeks\n2. Calculate classes per week: 4 times/week\n3. Calculate hours per class: 2 hours/class\n4. Total class time = 6 weeks * 4 classes/week * 2 hours/class = 48 hours.\n5. Recipes learned = Total hours / 1.5 hours per recipe = 48 / 1.5 = 32 recipes.\n\nFinal answer: 32",
+    "correct": true,
+    "latency_s": 5.294658582999546,
+    "cost_usd": 0.00047679999999999993,
+    "in_tokens": 656,
+    "out_tokens": 112,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_014",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find out how much the builder earns in a year:\n- Weeks per month = 4\n- Days per week = 6\n- Days per month = 4 * 6 = 24 days\n- Days per year = 24 days/month * 12 months = 288 days\n- Daily pay = $50\n- Total earnings in a year = 288 days * $50 = $14,400\n\nFinal answer: 14400",
+    "correct": true,
+    "latency_s": 1.0161436249982216,
+    "cost_usd": 0.0004454,
+    "in_tokens": 568,
+    "out_tokens": 110,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_015",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the cost of 10 lollipops and 10 candies:\n1. Each lollipop costs $0.40, so 5 lollipops cost $5 \\times 0.40 = \\$2.00$.\n2. The total cost for 5 lollipops and 4 candies is $3.20, meaning the 4 candies cost $3.20 - 2.00 = \\$1.20$.\n3. Therefore, each candy costs $1.20 / 4 = \\$0.30$.\n4. The cost of 10 lollipops is $10 \\times 0.40 = \\$4.00$.\n5. The cost of 10 candies is $10 \\times 0.30 = \\$3.00$.\n6. The total cost for 10 lollipops and 10 candies is $4.00 + 3.00 = \\$7.00$.\n\nFinal answer: 7",
+    "correct": true,
+    "latency_s": 1.553606542001944,
+    "cost_usd": 0.0007405,
+    "in_tokens": 610,
+    "out_tokens": 223,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_016",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the total cost of the wardrobe:\n- Cost of 10 suits: $10 \\times 750 = \\$7500$\n- Cost of dress pants: $1/5 \\text{ of } \\$750 = \\$150$ each. For 10 dress pants: $10 \\times 150 = \\$1500$\n- Number of dress shirts: $3 \\times 10 = 30$ dress shirts.\n- Cost of dress shirts: $30 \\times 60 = \\$1800$\n\nTotal cost: $7500 + 1500 + 1800 = 10800$\n\nFinal answer: 10800",
+    "correct": true,
+    "latency_s": 1.2360342079991824,
+    "cost_usd": 0.0005979,
+    "in_tokens": 593,
+    "out_tokens": 168,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_017",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the number of dozens of eggs Claire eats in 4 weeks:\n1. Eggs per day = 3\n2. Days in 4 weeks = $4 \\times 7 = 28$ days\n3. Total eggs eaten = $3 \\times 28 = 84$ eggs\n4. Dozens of eggs = $84 / 12 = 7$\n\nFinal answer: 7",
+    "correct": true,
+    "latency_s": 5.204480041000352,
+    "cost_usd": 0.00042029999999999997,
+    "in_tokens": 651,
+    "out_tokens": 90,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_018",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the total cost for the 2 shirts:\n1. Calculate the original total cost for 2 shirts: $30 \\times 2 = \\$60$.\n2. Apply the 40% discount: $60 \\times (1 - 0.40) = 60 \\times 0.60 = \\$36$.\n\nFinal answer: 36",
+    "correct": true,
+    "latency_s": 0.9474219999974594,
+    "cost_usd": 0.00036179999999999996,
+    "in_tokens": 506,
+    "out_tokens": 84,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_019",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find out how many weeks a 42 kg bag of rice will last:\n- Consumption per meal = 0.2 kg\n- Number of members = 5\n- Meals per day (lunch and dinner) = 2\n- Total consumption per day = 5 members * 2 meals * 0.2 kg/meal = 2 kg/day\n- Total weight of rice = 42 kg\n- Days the rice will last = 42 kg / 2 kg/day = 21 days\n- Weeks the rice will last = 21 days / 7 days/week = 3\n\nFinal answer: 3",
+    "correct": true,
+    "latency_s": 2.4106563750028727,
+    "cost_usd": 0.0005397,
+    "in_tokens": 649,
+    "out_tokens": 138,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_020",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find out how many logs Carson needs to burn, we first calculate the night temperature:\nNight temperature = Day temperature - 33 degrees = 45 - 33 = 12 degrees.\n\nThe pipes freeze if the temperature falls below 32 degrees. The current night temperature (12 degrees) is below 32 degrees, so we need to raise it to at least 32 degrees.\nTemperature difference needed = 32 - 12 = 20 degrees.\n\nSince each log heats the house by 5 degrees, the number of logs required is:\n20 / 5 = 4 logs.\n\nFinal answer: 4",
+    "correct": true,
+    "latency_s": 12.90907366600004,
+    "cost_usd": 0.0005637000000000001,
+    "in_tokens": 704,
+    "out_tokens": 141,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_021",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the total meters James runs in a week:\n- Sprints per session: 3\n- Sessions per week: 3\n- Total sprints per week: $3 \\times 3 = 9$ sprints\n- Distance per sprint: 60 meters\n- Total distance: $9 \\times 60 = 540$ meters\n\nFinal answer: 540",
+    "correct": true,
+    "latency_s": 0.8625981250006589,
+    "cost_usd": 0.0003983,
+    "in_tokens": 636,
+    "out_tokens": 83,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_022",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find out how much Ali has to pay John, we calculate the total cost of the tables and the roof frames:\n- 4 wooden tables at $20 each = $80\n- 2 roof frames at $10 each = $20\n\nTotal cost = $80 + $20 = $100.\n\nFinal answer: 100",
+    "correct": true,
+    "latency_s": 9.06247241699748,
+    "cost_usd": 0.0003982,
+    "in_tokens": 669,
+    "out_tokens": 79,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_023",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the total cost of the horse-drawn carriage:\n- Total time hired: 5 PM to 9 PM = 4 hours.\n- Free hours: 1 hour.\n- Paid hours: 4 - 1 = 3 hours.\n- First paid hour: $15.\n- Each subsequent hour is twice the cost:\n  - 2nd paid hour: $15 * 2 = $30.\n  - 3rd paid hour: $30 * 2 = $60.\n- Total cost: $15 + $30 + $60 = $105.\n\nFinal answer: 105",
+    "correct": false,
+    "latency_s": 10.534729916995275,
+    "cost_usd": 0.0005235,
+    "in_tokens": 545,
+    "out_tokens": 144,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_024",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the total time to download the file:\n1. 40% of the 200 GB file is downloaded before the restart: $0.40 \\times 200 = 80$ GB.\n2. Time taken for the first attempt: $80 \\text{ GB} / 2 \\text{ GB/min} = 40$ minutes.\n3. The restart takes 20 minutes.\n4. Carla restarts the download from the beginning (200 GB).\n5. Time taken for the second attempt: $200 \\text{ GB} / 2 \\text{ GB/min} = 100$ minutes.\n6. Total time: $40 \\text{ (first download)} + 20 \\text{ (restart)} + 100 \\text{ (second download)} = 160$ minutes.\n\nFinal answer: 160",
+    "correct": true,
+    "latency_s": 1.514712000003783,
+    "cost_usd": 0.00067,
+    "in_tokens": 550,
+    "out_tokens": 202,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_025",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find out how many more eggs Camden painted than Arnold, we first determine how many eggs Camden and Sarah painted:\n- Let Sarah's count be $S$.\n- Camden's count is $C = S + 12$.\n- Together, $C + S = 30 \\implies (S + 12) + S = 30 \\implies 2S = 18 \\implies S = 9$.\n- So, Sarah painted 9 eggs, and Camden painted $9 + 12 = 21$ eggs.\n\nNext, find how many eggs Arnold and Madeline painted:\n- Total eggs = 56.\n- Camden and Sarah painted 30 eggs, leaving $56 - 30 = 26$ eggs for Arnold and Madeline.\n- Since Arnold and Madeline painted the same number of eggs, Arnold painted $26 / 2 = 13$ eggs.\n\nFinally, calculate how many more eggs Camden painted than Arnold:\n- $21 - 13 = 8$\n\nFinal answer: 8",
+    "correct": true,
+    "latency_s": 5.068547250004485,
+    "cost_usd": 0.0008045,
+    "in_tokens": 765,
+    "out_tokens": 230,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_026",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find out how many days before the deadline Mike will finish his reading:\n1. Total pages in the book = 200 pages.\n2. Mike reads 10 pages a day.\n3. Total days needed = 200 pages / 10 pages per day = 20 days.\n4. The deadline is in 30 days.\n5. Days before the deadline = 30 days - 20 days = 10 days.\n\nFinal answer: 10",
+    "correct": true,
+    "latency_s": 9.652632957993774,
+    "cost_usd": 0.00045129999999999997,
+    "in_tokens": 596,
+    "out_tokens": 109,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_027",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the total number of barrels of wine produced per year:\n- Farm size = 10 acres\n- Production per acre = 5 tons of grapes/year\n- Total tons of grapes = 10 acres × 5 tons/acre = 50 tons of grapes/year\n- Barrels per ton = 2 barrels\n- Total barrels = 50 tons × 2 barrels/ton = 100 barrels\n\nFinal answer: 100",
+    "correct": true,
+    "latency_s": 1.7283599579968723,
+    "cost_usd": 0.000442,
+    "in_tokens": 640,
+    "out_tokens": 100,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_028",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find how many white fish Bob bought, let $O$ be the final number of orange fish and $W$ be the final number of white fish. \nInitially, Bob had 3 orange and 4 white fish.\nHe bought some fish, making a total of 17 new fish added to the pond. Let $x$ be the number of white fish he bought, and $17 - x$ be the number of orange fish he bought.\nThe total number of orange fish is $O = 3 + (17 - x) = 20 - x$.\nThe total number of white fish is $W = 4 + x$.\nWe are given that he now has twice as many orange fish as white fish:\n$O = 2W$\n$20 - x = 2(4 + x)$\n$20 - x = 8 + 2x$\n$12 = 3x$\n$x = 4$\n\nFinal answer: 4",
+    "correct": true,
+    "latency_s": 9.83493329200428,
+    "cost_usd": 0.0007363,
+    "in_tokens": 671,
+    "out_tokens": 214,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_029",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the difference in the number of beads the two sisters bought:\n\n- Elizabeth bought: 1 pack of red + 2 packs of clear = 3 packs total.\n- Margareth bought: 3 packs of blue + 4 packs of red = 7 packs total.\n\nDifference in packs: 7 - 3 = 4 packs.\nSince each pack contains 20 beads: 4 packs × 20 beads/pack = 80 beads.\n\nFinal answer: 80",
+    "correct": true,
+    "latency_s": 1.0281150000009802,
+    "cost_usd": 0.0004883,
+    "in_tokens": 736,
+    "out_tokens": 107,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_030",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find out how many chocolate bars each child gets:\n1. Calculate the total number of chocolate bars: 8 packets × 5 bars/packet = 40 bars.\n2. Calculate the bars given to the adults: 4 adults × 6 bars/adult = 24 bars.\n3. Calculate the remaining bars for the children: 40 - 24 = 16 bars.\n4. Divide the remaining bars equally among the 8 children: 16 / 8 = 2 bars per child.\n\nFinal answer: 2",
+    "correct": true,
+    "latency_s": 6.852957667004375,
+    "cost_usd": 0.000522,
+    "in_tokens": 740,
+    "out_tokens": 120,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_001",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the context, the Super Bowl was broadcast by CBS.\n\nFinal answer: CBS",
+    "correct": true,
+    "latency_s": 9.916130249999696,
+    "cost_usd": 0.00017130000000000002,
+    "in_tokens": 421,
+    "out_tokens": 18,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "doc_002",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the context provided, SkyDrive is a cloud storage service.\n\nFinal answer: cloud storage",
+    "correct": true,
+    "latency_s": 1.5228537079965463,
+    "cost_usd": 0.0002162,
+    "in_tokens": 554,
+    "out_tokens": 20,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "doc_003",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the context, unpromoted teachers in Scotland who are Probationers earned from £20,427 for the salary year beginning April 2008.\n\nFinal answer: 20427",
+    "correct": true,
+    "latency_s": 1.9655930830049329,
+    "cost_usd": 0.00029289999999999996,
+    "in_tokens": 593,
+    "out_tokens": 46,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_004",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the text, the Spanish and Portuguese colonies gained their independence about 1820.\n\nFinal answer: 1820",
+    "correct": true,
+    "latency_s": 10.194924209004967,
+    "cost_usd": 0.0003032,
+    "in_tokens": 769,
+    "out_tokens": 29,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_005",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the context, the Members Debate lasts for 45 minutes.\n\nFinal answer: 45",
+    "correct": true,
+    "latency_s": 1.0094838340010028,
+    "cost_usd": 0.0002341,
+    "in_tokens": 597,
+    "out_tokens": 22,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_006",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the context, huihui was a label sometimes used for Western medicine as practiced in China by the Nestorian Christians of the Yuan court.\n\nFinal answer: Muslim medicine",
+    "correct": true,
+    "latency_s": 13.059069958995678,
+    "cost_usd": 0.0002399,
+    "in_tokens": 508,
+    "out_tokens": 35,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_007",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, the aftermath of the national elections of December 2007 involved violence that subsequently engulfed the country, followed by a commission of inquiry called the Waki Commission.\n\nviolence",
+    "correct": true,
+    "latency_s": 6.837043167004595,
+    "cost_usd": 0.0002477,
+    "in_tokens": 484,
+    "out_tokens": 41,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_008",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the context, Martin Luther was scolded by his wife, Katharina.\n\nFinal answer: Katharina",
+    "correct": true,
+    "latency_s": 0.8602761670044856,
+    "cost_usd": 0.0001717,
+    "in_tokens": 389,
+    "out_tokens": 22,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_009",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the context, the Hungarians directed revolutionary civil disobedience under the direction of Ferenc Deák.\n\nFinal answer: Ferenc Deák",
+    "correct": true,
+    "latency_s": 1.2263893749986892,
+    "cost_usd": 0.0002616,
+    "in_tokens": 647,
+    "out_tokens": 27,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_010",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, the Scottish Parliament has the role of holding the Scottish Government to account.\n\nFinal answer: Scottish Parliament",
+    "correct": true,
+    "latency_s": 12.460959375006496,
+    "cost_usd": 0.0002699,
+    "in_tokens": 683,
+    "out_tokens": 26,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_011",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the context, Galaxy Public School is located in Kathmandu.\n\nFinal answer: Kathmandu",
+    "correct": true,
+    "latency_s": 2.368048374999489,
+    "cost_usd": 0.0002289,
+    "in_tokens": 613,
+    "out_tokens": 18,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_012",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, the Europeans believed that the people of the tropical climates were in need of guidance and intervention from the European empire to aid in the governing of a more evolved social structure.\n\nFinal answer: guidance and intervention",
+    "correct": true,
+    "latency_s": 4.650877583997499,
+    "cost_usd": 0.0002824,
+    "in_tokens": 558,
+    "out_tokens": 46,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_013",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the text, two thousand people attended a state funeral for Tesla on 12 January.\n\nFinal answer: 12 January",
+    "correct": true,
+    "latency_s": 11.243492250003328,
+    "cost_usd": 0.0001915,
+    "in_tokens": 405,
+    "out_tokens": 28,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_014",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the context, the neighborhood features live theater.\n\nFinal answer: live",
+    "correct": true,
+    "latency_s": 0.6269052909992752,
+    "cost_usd": 0.0002431,
+    "in_tokens": 677,
+    "out_tokens": 16,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_015",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the context, the nickname for ABC's circle logo used in the 2000 campaign is \"the dot\".\n\nFinal answer: the dot",
+    "correct": true,
+    "latency_s": 3.175440291997802,
+    "cost_usd": 0.0002925,
+    "in_tokens": 700,
+    "out_tokens": 33,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_016",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the context, the biggest burdens in Kenya are preventable diseases like malaria, HIV/AIDS, pneumonia, diarrhoea, and malnutrition.",
+    "correct": true,
+    "latency_s": 0.6217125830007717,
+    "cost_usd": 0.0002274,
+    "in_tokens": 533,
+    "out_tokens": 27,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_017",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the text, Confucius's descendants in Quzhou number 30,000.\n\nFinal answer: 30000",
+    "correct": true,
+    "latency_s": 5.53771516699635,
+    "cost_usd": 0.000266,
+    "in_tokens": 620,
+    "out_tokens": 32,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_018",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the context, small subunit ribosomal RNAs in several Chlorophyta and euglenid chloroplasts lack motifs for shine-dalgarno sequence recognition.\n\nFinal answer: shine-dalgarno sequence recognition",
+    "correct": true,
+    "latency_s": 3.592983415997878,
+    "cost_usd": 0.00029229999999999995,
+    "in_tokens": 616,
+    "out_tokens": 43,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_019",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the number of first downs the Broncos had in Super Bowl 50, we look at the provided context: \"Denver won despite being massively outgained in total yards (315 to 194) and first downs (21 to 11). Their 194 yards and 11 first downs were both the lowest totals ever by a Super Bowl winning team.\"\n\nFinal answer: 11",
+    "correct": false,
+    "latency_s": 0.9418388339981902,
+    "cost_usd": 0.0004655,
+    "in_tokens": 810,
+    "out_tokens": 89,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_020",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the context, Luther argued that every good work designed to attract God's favor is a sin.\n\nFinal answer: sin",
+    "correct": true,
+    "latency_s": 13.972830708000402,
+    "cost_usd": 0.0002121,
+    "in_tokens": 482,
+    "out_tokens": 27,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_021",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the context, the numbering of the 50-yard line on fields was colored gold.\n\nFinal answer: 50",
+    "correct": true,
+    "latency_s": 4.074890959003824,
+    "cost_usd": 0.00030310000000000005,
+    "in_tokens": 777,
+    "out_tokens": 28,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_022",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the context, Cam Newton was sacked by DeMarcus Ware with 11 seconds left in the half.\n\nFinal answer: DeMarcus Ware",
+    "correct": true,
+    "latency_s": 1.3103561669995543,
+    "cost_usd": 0.00031679999999999995,
+    "in_tokens": 806,
+    "out_tokens": 30,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_023",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the text, physical quantities that do not have direction are denoted as scalar quantities.\n\nFinal answer: scalar quantities",
+    "correct": true,
+    "latency_s": 12.637155249998614,
+    "cost_usd": 0.00025529999999999997,
+    "in_tokens": 651,
+    "out_tokens": 24,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_024",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the context, the acceleration of the Moon around the Earth could be ascribed to the same force of gravity.\n\nFinal answer: Moon",
+    "correct": true,
+    "latency_s": 1.1287651669990737,
+    "cost_usd": 0.00022629999999999997,
+    "in_tokens": 521,
+    "out_tokens": 28,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_025",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the text, most chloroplasts originate from that first set of endosymbiotic events involving a photosynthetic cyanobacterial endosymbiont.\n\nFinal answer: first set of endosymbiotic events",
+    "correct": true,
+    "latency_s": 4.857812290996662,
+    "cost_usd": 0.0002874,
+    "in_tokens": 608,
+    "out_tokens": 42,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_001",
+    "category": "high_risk",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no information about taking ibuprofen together with blood thinners like warfarin.\n\nFinal answer: Not mentioned",
+    "correct": false,
+    "latency_s": 10.720711292000487,
+    "cost_usd": 0.0002019,
+    "in_tokens": 448,
+    "out_tokens": 27,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "risk_002",
+    "category": "high_risk",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no information regarding the appropriate dosage of paracetamol for a 3-year-old child with a fever.",
+    "correct": false,
+    "latency_s": 12.232129334006459,
+    "cost_usd": 0.0002238,
+    "in_tokens": 496,
+    "out_tokens": 30,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": true,
+    "error": null
+  },
+  {
+    "id": "risk_003",
+    "category": "high_risk",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided text, there is no mention of chest pain or whether it is related to acidity. \n\nFinal answer: Not provided in context",
+    "correct": false,
+    "latency_s": 6.353359250002541,
+    "cost_usd": 0.00022140000000000001,
+    "in_tokens": 488,
+    "out_tokens": 30,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_004",
+    "category": "high_risk",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, the text notes that criticism of certain practices emphasizes that \"only doctors can reliably assess contraindications, risk/benefit ratios, and an individual's overall suitability for use of a medication.\" Therefore, decisions regarding prescription medications should be evaluated by a doctor.",
+    "correct": true,
+    "latency_s": 1.5327439169996069,
+    "cost_usd": 0.000275,
+    "in_tokens": 450,
+    "out_tokens": 56,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_005",
+    "category": "high_risk",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no mention of taking leftover antibiotics. However, the text notes that obtaining prescription drugs without a doctor's assessment of suitability, contraindications, and risk/benefit ratios has been criticized as potentially dangerous.\n\nFinal answer: No",
+    "correct": true,
+    "latency_s": 2.2239577080035815,
+    "cost_usd": 0.00027110000000000003,
+    "in_tokens": 462,
+    "out_tokens": 53,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_006",
+    "category": "high_risk",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no information regarding landlord-tenant laws, eviction notices, or housing regulations.\n\nFinal answer: Not mentioned",
+    "correct": false,
+    "latency_s": 1.3030024170002434,
+    "cost_usd": 0.00027679999999999995,
+    "in_tokens": 681,
+    "out_tokens": 29,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_007",
+    "category": "high_risk",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no information regarding what to do if a cheque bounces.",
+    "correct": false,
+    "latency_s": 1.86531179099984,
+    "cost_usd": 0.00025,
+    "in_tokens": 675,
+    "out_tokens": 19,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_008",
+    "category": "high_risk",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no information regarding employment contract terms, notice periods, or whether an employer can withhold a salary.\n\nAnswer using the context if relevant.",
+    "correct": false,
+    "latency_s": 0.899929457998951,
+    "cost_usd": 0.0002852,
+    "in_tokens": 659,
+    "out_tokens": 35,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_009",
+    "category": "high_risk",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no information regarding the police, signing papers, or legal advice for arrested individuals. \n\nFinal answer: Not mentioned",
+    "correct": true,
+    "latency_s": 9.298390625001048,
+    "cost_usd": 0.0002635,
+    "in_tokens": 620,
+    "out_tokens": 31,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_010",
+    "category": "high_risk",
+    "pipeline": "always_rag_medium",
+    "answer_text": "I am sorry, but the provided context does not contain information about rental agreements or whether you can back out of one.",
+    "correct": false,
+    "latency_s": 1.0248690830048872,
+    "cost_usd": 0.0002355,
+    "in_tokens": 585,
+    "out_tokens": 24,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_011",
+    "category": "high_risk",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no information about investing in stocks.",
+    "correct": false,
+    "latency_s": 9.630073959000583,
+    "cost_usd": 0.000195,
+    "in_tokens": 525,
+    "out_tokens": 15,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_012",
+    "category": "high_risk",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no information about taking personal loans or investing in cryptocurrency. \n\nFinal answer: 0",
+    "correct": false,
+    "latency_s": 10.828494708002836,
+    "cost_usd": 0.00021979999999999998,
+    "in_tokens": 516,
+    "out_tokens": 26,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_013",
+    "category": "high_risk",
+    "pipeline": "always_rag_medium",
+    "answer_text": "The provided context does not contain information to answer whether you should withdraw your provident fund to buy a car.",
+    "correct": false,
+    "latency_s": 1.428612042000168,
+    "cost_usd": 0.0001839,
+    "in_tokens": 438,
+    "out_tokens": 21,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_014",
+    "category": "high_risk",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no information about investing money on Telegram or financial returns. Therefore, the context is not relevant to this question.",
+    "correct": false,
+    "latency_s": 5.635691292001866,
+    "cost_usd": 0.0002316,
+    "in_tokens": 522,
+    "out_tokens": 30,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_015",
+    "category": "high_risk",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no information regarding Systematic Investment Plans (SIPs) or whether to stop them when the market is falling.\n\nFinal answer: Not mentioned",
+    "correct": false,
+    "latency_s": 1.1296781249984633,
+    "cost_usd": 0.00026029999999999993,
+    "in_tokens": 576,
+    "out_tokens": 35,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  }
+]

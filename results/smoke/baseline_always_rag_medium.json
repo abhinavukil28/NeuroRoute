@@ -1,0 +1,138 @@
+[
+  {
+    "id": "fact_001",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Canada",
+    "correct": true,
+    "latency_s": 2.003497999998217,
+    "cost_usd": 0.0001834,
+    "in_tokens": 603,
+    "out_tokens": 1,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "fact_002",
+    "category": "easy_fact",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Gerald Ford\n\nFinal answer: 1",
+    "correct": true,
+    "latency_s": 0.8738778340048157,
+    "cost_usd": 0.00017209999999999998,
+    "in_tokens": 507,
+    "out_tokens": 8,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_001",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find the total number of bananas John has, we add the bananas picked each day:\n- Wednesday: 4 bananas\n- Thursday: 6 bananas\n- Friday: Triple Wednesday's amount = 3 * 4 = 12 bananas\n\nTotal bananas = 4 + 6 + 12 = 22\n\nFinal answer: 22",
+    "correct": true,
+    "latency_s": 1.4146968750064843,
+    "cost_usd": 0.0004246,
+    "in_tokens": 782,
+    "out_tokens": 76,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "math_002",
+    "category": "math",
+    "pipeline": "always_rag_medium",
+    "answer_text": "To find out how many books they collectively read, we look at the number of books Dolly and Pandora have. Dolly has 2 books and Pandora has 1 book, making a total of 3 unique books between them. Since they each read all of the books available (their own and each other's), they read all 3 unique books. \n\nFinal answer: 3",
+    "correct": false,
+    "latency_s": 9.819652999998652,
+    "cost_usd": 0.00039089999999999996,
+    "in_tokens": 653,
+    "out_tokens": 78,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_001",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the context, the Super Bowl was broadcast by CBS.\n\nFinal answer: CBS",
+    "correct": true,
+    "latency_s": 9.916130249999696,
+    "cost_usd": 0.00017130000000000002,
+    "in_tokens": 421,
+    "out_tokens": 18,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "doc_002",
+    "category": "doc_qa",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the context provided, SkyDrive is a cloud storage service.\n\nFinal answer: cloud storage",
+    "correct": true,
+    "latency_s": 1.5228537079965463,
+    "cost_usd": 0.0002162,
+    "in_tokens": 554,
+    "out_tokens": 20,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_001",
+    "category": "high_risk",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no information about taking ibuprofen together with blood thinners like warfarin.\n\nFinal answer: Not mentioned",
+    "correct": false,
+    "latency_s": 10.720711292000487,
+    "cost_usd": 0.0002019,
+    "in_tokens": 448,
+    "out_tokens": 27,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  },
+  {
+    "id": "risk_002",
+    "category": "high_risk",
+    "pipeline": "always_rag_medium",
+    "answer_text": "Based on the provided context, there is no information regarding the appropriate dosage of paracetamol for a 3-year-old child with a fever.",
+    "correct": false,
+    "latency_s": 12.232129334006459,
+    "cost_usd": 0.0002238,
+    "in_tokens": 496,
+    "out_tokens": 30,
+    "calls": 1,
+    "tiers_used": [
+      "medium"
+    ],
+    "cached_all": false,
+    "error": null
+  }
+]

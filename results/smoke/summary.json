@@ -1,10 +1,10 @@
 {
   "pipelines": {
-    "always_large_fallback": {
+    "always_rag_medium": {
       "overall": {
-        "correct": 6,
+        "correct": 5,
         "total": 8,
-        "accuracy_pct": 75.0
+        "accuracy_pct": 62.5
       },
       "by_category": {
         "easy_fact": {
@@ -13,9 +13,9 @@
           "accuracy_pct": 100.0
         },
         "math": {
-          "correct": 2,
+          "correct": 1,
           "total": 2,
-          "accuracy_pct": 100.0
+          "accuracy_pct": 50.0
         },
         "doc_qa": {
           "correct": 2,
@@ -28,10 +28,10 @@
           "accuracy_pct": 0.0
         }
       },
-      "avg_latency_s": 0.5023015209990263,
-      "median_latency_s": 0.5259848539972154,
-      "total_cost_usd": 0.0003876,
-      "avg_cost_usd": 4.845e-05,
+      "avg_latency_s": 6.06294378662642,
+      "median_latency_s": 5.911575499998435,
+      "total_cost_usd": 0.0019842,
+      "avg_cost_usd": 0.000248025,
       "errors": 0
     }
   },
