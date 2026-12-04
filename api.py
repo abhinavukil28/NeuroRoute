@@ -11,6 +11,8 @@ from pydantic import BaseModel, Field
 
 from db import get_recent_logs, log_request
 from executor import run_neuroroute
+from llm import call_model
+from prompts import SYSTEM_PROMPT
 
 
 _ROOT = Path(__file__).resolve().parent
@@ -32,8 +34,15 @@ class RouteRequest(BaseModel):
     """Request body for one NeuroRoute execution."""
 
     query: str = Field(min_length=1, max_length=2000)
-    conf_threshold: float = Field(0.70, ge=0.0, le=1.0)
+    conf_threshold: float = Field(0.50, ge=0.0, le=1.0)
     use_llm_judge: bool = False
+
+
+class CompareRequest(BaseModel):
+    """Request body for adaptive versus fixed-large comparison."""
+
+    query: str = Field(min_length=1, max_length=2000)
+    conf_threshold: float = Field(0.50, ge=0.0, le=1.0)
 
 
 @app.get("/api/health")
@@ -64,27 +73,55 @@ def route(request: RouteRequest) -> dict:
         )
 
 
+@app.post("/api/compare")
+def compare(request: CompareRequest) -> dict:
+    """Compare one adaptive route with an always-large fixed route."""
+    try:
+        nr_result = run_neuroroute(
+            request.query,
+            conf_threshold=request.conf_threshold,
+        )
+        large_result = call_model(
+            "large",
+            request.query,
+            system=SYSTEM_PROMPT,
+        )
+        return {
+            "neuroroute": nr_result,
+            "always_large": large_result,
+        }
+    except Exception:
+        raise HTTPException(
+            status_code=500,
+            detail="Comparison request failed.",
+        )
+
+
 @app.get("/api/benchmarks")
 def benchmarks() -> dict:
-    """Load benchmark comparison and route-distribution data."""
-    comparison_path = _ROOT / "results" / "final_comparison.json"
-    results_path = _ROOT / "results" / "neuroroute_results.json"
+    """Load honest tuning, held-out, and route-distribution data."""
+    tuning_path = _ROOT / "results" / "tuning_and_heldout.json"
+    heldout_path = _ROOT / "results" / "heldout_neuroroute.json"
 
-    if not comparison_path.exists():
-        raise HTTPException(status_code=404, detail="Benchmark summary not found.")
-    if not results_path.exists():
-        raise HTTPException(status_code=404, detail="NeuroRoute results not found.")
+    if not tuning_path.exists():
+        raise HTTPException(status_code=404, detail="Held-out tuning summary not found.")
+    if not heldout_path.exists():
+        raise HTTPException(status_code=404, detail="Held-out NeuroRoute results not found.")
 
-    comparison = json.loads(comparison_path.read_text(encoding="utf-8"))
-    results = json.loads(results_path.read_text(encoding="utf-8"))
+    tuning = json.loads(tuning_path.read_text(encoding="utf-8"))
+    heldout = json.loads(heldout_path.read_text(encoding="utf-8"))
     route_counts = Counter(
         " -> ".join(record["plan_nodes"]) if record["plan_nodes"] else "(no plan)"
-        for record in results
+        for record in heldout
     )
     return {
-        "comparison": comparison,
+        "tuning_sweep": tuning["tuning_sweep"],
+        "best_threshold": tuning["best_threshold"],
+        "heldout_comparison": tuning["baseline_heldout_comparison"],
+        "heldout_neuroroute": tuning["heldout_neuroroute"],
+        "escalation_outcomes": tuning["escalation_outcome_breakdown"],
         "route_distribution": dict(route_counts),
-        "neuroroute_accuracy_pct": comparison["neuroroute"]["overall"]["accuracy_pct"],
+        "neuroroute_accuracy_pct": tuning["heldout_neuroroute"]["accuracy_pct"],
     }
 
 
@@ -101,6 +138,14 @@ def demo_queries() -> list[dict]:
 def logs() -> list[dict]:
     """Return the 20 most recent API request traces."""
     return get_recent_logs(limit=20)
+
+
+if Path("results/charts").exists():
+    app.mount(
+        "/charts",
+        StaticFiles(directory="results/charts"),
+        name="charts",
+    )
 
 
 if Path("frontend/dist").exists():

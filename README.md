@@ -7,19 +7,21 @@ Query -> Complexity Estimator -> Dynamic Graph Planner -> Tools/RAG/Models
       -> Confidence Check -> Bounded Escalation
 ```
 
-## 100-query benchmark
+## Honest 60/40 held-out benchmark
 
-| Pipeline | Accuracy | Easy Fact | Math | Doc QA | High Risk | Avg Latency | Total Cost |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| always_small | 53.0% | 60.0% | 86.7% | 12.0% | 40.0% | 0.537 s | $0.004402 |
-| always_large_fallback | 62.0% | 76.7% | 90.0% | 24.0% | 40.0% | 0.601 s | $0.006001 |
-| always_medium | 70.0% | 86.7% | 96.7% | 36.0% | 40.0% | 0.900 s | $0.020694 |
-| always_large | 65.0% | 63.3% | 93.3%  | 20.0% | 86.7% | 3.606 s | $0.045669 |
-| always_rag_medium | 59.0% | 13.3% | 93.3% | 96.0% | 20.0% | 5.089 s | $0.032762 |
-| always_everything | 82.0% | 63.3% | 93.3% | 88.0% | 86.7% | 6.822 s | $0.109425 |
-| **NeuroRoute** | **84.0%** | **86.7%** | **96.7%** | **80.0%** | **60.0%** | **3.350 s** | **$0.0290** |
+The 100-question dataset was split reproducibly with `seed=42`: 60 items were used for threshold tuning and 40 items were held out.
 
-Compared with `always_everything`, NeuroRoute delivers 84.0% accuracy at $0.0290 instead of $0.109425, which is 73.5% cheaper, with roughly 2.0x faster average latency.
+| Pipeline | Held-Out Accuracy | Easy Fact | Math | Doc QA | High Risk | Avg Latency | Total Cost | Escalation |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| always_small | 62.5% | 75.0% | 91.7% | 30.0% | 33.3% | 0.503 s | $0.001283 | 0.0% |
+| always_large_fallback | 72.5% | 91.7% | 83.3% | 40.0% | 66.7% | 0.630 s | $0.002402 | 0.0% |
+| always_medium | 72.5% | 100.0% | 91.7% | 40.0% | 33.3% | 0.887 s | $0.007971 | 0.0% |
+| always_large | 75.0% | 83.3% | 91.7% | 30.0% | 100.0% | 3.411 s | $0.017926 | 0.0% |
+| always_rag_medium | 60.0% | 16.7% | 91.7% | 90.0% | 33.3% | 5.582 s | $0.012932 | 0.0% |
+| always_everything (oracle) | 87.5% | 83.3% | 91.7% | 80.0% | 100.0% | 7.660 s | $0.043874 | 0.0% |
+| **NeuroRoute** | **87.5%** | **91.7%** | **91.7%** | **80.0%** | **83.3%** | **4.118 s** | **$0.011660** | **7.5%** |
+
+The 60-item tuning sweep selected threshold `0.50` at 81.7% accuracy and $0.0173 cost; threshold `0.90` over-escalated to 28.3% and dropped to 80.0%. On held-out data, NeuroRoute matched the oracle, reduced cost by 73.4%, and was 46% faster. It exceeded `always_large` by 12.5 percentage points.
 
 ## Quickstart
 

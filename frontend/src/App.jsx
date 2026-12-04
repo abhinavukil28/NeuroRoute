@@ -48,9 +48,9 @@ function Header({ healthy }) {
             <span className="text-xs font-medium text-slate-300">{healthy ? 'Backend Live' : 'Backend Offline'}</span>
           </div>
           {[
-            ['84.0%', 'Accuracy'],
-            ['73.5%', 'Cost Saved'],
-            ['2.0x', 'Faster'],
+            ['87.5%', 'Held-Out Accuracy'],
+            ['73.4%', 'Cost Saved vs Oracle'],
+            ['0.50', 'Optimal Threshold'],
           ].map(([value, label]) => (
             <div key={label} className="rounded-xl border border-white/10 bg-white/[0.03] px-4 py-2 text-right">
               <div className="text-sm font-semibold text-cyan-300">{value}</div>
@@ -158,10 +158,12 @@ function ExecutionPathway({ result }) {
 function LiveRouter() {
   const [demos, setDemos] = useState([])
   const [query, setQuery] = useState('')
-  const [threshold, setThreshold] = useState(0.70)
+  const [threshold, setThreshold] = useState(0.50)
   const [loading, setLoading] = useState(false)
+  const [comparing, setComparing] = useState(false)
   const [error, setError] = useState('')
   const [result, setResult] = useState(null)
+  const [comparison, setComparison] = useState(null)
 
   useEffect(() => {
     fetch('/api/demo-queries')
@@ -188,6 +190,26 @@ function LiveRouter() {
       setResult(null)
     } finally {
       setLoading(false)
+    }
+  }
+
+  async function compare() {
+    if (!query.trim()) return
+    setComparing(true)
+    setError('')
+    try {
+      const response = await fetch('/api/compare', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ query, conf_threshold: threshold }),
+      })
+      if (!response.ok) throw new Error(`Compare request failed (${response.status})`)
+      setComparison(await response.json())
+    } catch (caught) {
+      setError(caught.message)
+      setComparison(null)
+    } finally {
+      setComparing(false)
     }
   }
 
@@ -223,14 +245,25 @@ function LiveRouter() {
               className="w-full accent-cyan-400"
             />
           </div>
-          <button
-            type="submit"
-            disabled={loading || !query.trim()}
-            className="mt-5 flex w-full items-center justify-center gap-2 rounded-xl bg-cyan-400 px-4 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-300 disabled:cursor-not-allowed disabled:opacity-50"
-          >
-            {loading ? <RefreshCw size={16} className="animate-spin" /> : <Send size={16} />}
-            {loading ? 'Routing...' : 'Route Query'}
-          </button>
+          <div className="mt-5 grid grid-cols-2 gap-2">
+            <button
+              type="submit"
+              disabled={loading || !query.trim()}
+              className="flex items-center justify-center gap-2 rounded-xl bg-cyan-400 px-3 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-300 disabled:cursor-not-allowed disabled:opacity-50"
+            >
+              {loading ? <RefreshCw size={16} className="animate-spin" /> : <Send size={16} />}
+              Run Query
+            </button>
+            <button
+              type="button"
+              onClick={compare}
+              disabled={comparing || !query.trim()}
+              className="flex items-center justify-center gap-2 rounded-xl border border-violet-400/30 bg-violet-400/10 px-3 py-3 text-sm font-semibold text-violet-200 transition hover:bg-violet-400/15 disabled:cursor-not-allowed disabled:opacity-50"
+            >
+              {comparing ? <RefreshCw size={16} className="animate-spin" /> : <BarChart3 size={16} />}
+              Compare vs. Large
+            </button>
+          </div>
         </form>
         <div className="mt-5">
           <div className="mb-2 text-xs font-medium text-slate-500">Presets</div>
@@ -305,6 +338,34 @@ function LiveRouter() {
             </div>
           </>
         )}
+        {comparison && (
+          <section className="rounded-2xl border border-white/10 bg-[#0d1018] p-5">
+            <h3 className="mb-4 text-sm font-semibold text-white">Adaptive vs. Fixed-Large Comparison</h3>
+            <div className="grid gap-4 lg:grid-cols-2">
+              {[
+                ['NeuroRoute Adaptive', comparison.neuroroute],
+                ['Always-Large Fixed', {
+                  plan_nodes: ['llm:large'],
+                  answer_text: comparison.always_large.text,
+                  total_latency_s: comparison.always_large.latency_s,
+                  total_cost_usd: comparison.always_large.cost_usd,
+                }],
+              ].map(([title, value]) => (
+                <div key={title} className="rounded-xl border border-white/10 bg-black/10 p-4">
+                  <div className="mb-3 flex items-center justify-between">
+                    <span className="text-sm font-semibold text-cyan-300">{title}</span>
+                    <span className="text-xs text-slate-500">{(value.plan_nodes || []).join(' → ')}</span>
+                  </div>
+                  <p className="min-h-20 whitespace-pre-wrap text-sm leading-6 text-slate-200">{value.answer_text}</p>
+                  <div className="mt-4 flex gap-4 border-t border-white/10 pt-3 text-xs text-slate-500">
+                    <span>{Number(value.total_latency_s).toFixed(3)} s</span>
+                    <span>${Number(value.total_cost_usd).toFixed(6)}</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
       </main>
     </div>
   )
@@ -338,20 +399,19 @@ function BenchmarkAnalytics() {
     return <div className="rounded-2xl border border-white/10 bg-[#0d1018] p-8 text-sm text-slate-500">Loading benchmark analytics...</div>
   }
 
-  const baselines = data.comparison.baselines || {}
-  const neuro = data.comparison.neuroroute
-  const rows = pipelineNames.map((name) => ({ name, ...(name === 'neuroroute' ? neuro : baselines[name]) }))
-  const categoryCards = [
-    ['Easy Fact', neuro.by_category.easy_fact.accuracy_pct],
-    ['Math', neuro.by_category.math.accuracy_pct],
-    ['Doc QA', neuro.by_category.doc_qa.accuracy_pct],
-    ['High Risk', neuro.by_category.high_risk.accuracy_pct],
-  ]
+  const rows = data.heldout_comparison || []
+  const neuro = data.heldout_neuroroute
+  const sweep = data.tuning_sweep || []
 
   return (
     <div className="space-y-5">
       <div className="grid gap-4 md:grid-cols-4">
-        {categoryCards.map(([label, value]) => (
+        {[
+          ['Easy Fact', neuro.by_category.easy_fact.accuracy_pct],
+          ['Math', neuro.by_category.math.accuracy_pct],
+          ['Doc QA', neuro.by_category.doc_qa.accuracy_pct],
+          ['High Risk', neuro.by_category.high_risk.accuracy_pct],
+        ].map(([label, value]) => (
           <div key={label} className="rounded-2xl border border-white/10 bg-[#0d1018] p-5">
             <div className="text-xs uppercase tracking-[0.14em] text-slate-500">{label}</div>
             <div className="mt-2 text-2xl font-semibold text-white">{value.toFixed(1)}%</div>
@@ -360,7 +420,7 @@ function BenchmarkAnalytics() {
       </div>
       <section className="overflow-hidden rounded-2xl border border-white/10 bg-[#0d1018]">
         <div className="border-b border-white/10 px-5 py-4">
-          <h3 className="text-sm font-semibold text-white">100-Query Pipeline Comparison</h3>
+          <h3 className="text-sm font-semibold text-white">40-Question Held-Out Comparison</h3>
         </div>
         <div className="overflow-x-auto">
           <table className="w-full text-left text-sm">
@@ -374,38 +434,69 @@ function BenchmarkAnalytics() {
                 <th className="px-5 py-3">High Risk</th>
                 <th className="px-5 py-3">Avg Latency</th>
                 <th className="px-5 py-3">Total Cost</th>
+                <th className="px-5 py-3">Escalation</th>
               </tr>
             </thead>
             <tbody>
               {rows.map((row) => (
                 <tr key={row.name} className={cn('border-t border-white/5', row.name === 'neuroroute' && 'bg-cyan-400/[0.07]')}>
-                  <td className={cn('px-5 py-3 font-medium', row.name === 'neuroroute' ? 'text-cyan-300' : 'text-slate-300')}>{row.name}</td>
-                  <td className="px-5 py-3 text-white">{row.overall.accuracy_pct.toFixed(1)}%</td>
+                  <td className={cn('px-5 py-3 font-medium', row.name === 'neuroroute' ? 'text-cyan-300' : 'text-slate-300')}>
+                    {row.name === 'always_everything' ? 'always_everything (oracle)' : row.name}
+                  </td>
+                  <td className="px-5 py-3 text-white">{row.accuracy_pct.toFixed(1)}%</td>
                   <td className="px-5 py-3 text-slate-400">{row.by_category.easy_fact.accuracy_pct.toFixed(1)}%</td>
                   <td className="px-5 py-3 text-slate-400">{row.by_category.math.accuracy_pct.toFixed(1)}%</td>
                   <td className="px-5 py-3 text-slate-400">{row.by_category.doc_qa.accuracy_pct.toFixed(1)}%</td>
                   <td className="px-5 py-3 text-slate-400">{row.by_category.high_risk.accuracy_pct.toFixed(1)}%</td>
                   <td className="px-5 py-3 text-slate-400">{row.avg_latency_s.toFixed(3)}s</td>
                   <td className="px-5 py-3 text-slate-400">${row.total_cost_usd.toFixed(6)}</td>
+                  <td className="px-5 py-3 text-slate-400">{row.escalation_rate_pct.toFixed(1)}%</td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
       </section>
-      <div className="grid gap-5 lg:grid-cols-2">
-        <section className="rounded-2xl border border-white/10 bg-[#0d1018] p-5">
-          <h3 className="mb-5 text-sm font-semibold text-white">Overall Accuracy</h3>
-          <div className="space-y-4">
-            {rows.map((row) => <AccuracyBar key={row.name} label={row.name} value={row.overall.accuracy_pct} />)}
-          </div>
-        </section>
-        <section className="rounded-2xl border border-white/10 bg-[#0d1018] p-5">
-          <h3 className="mb-5 text-sm font-semibold text-white">Total Cost</h3>
-          <div className="space-y-4">
-            {rows.map((row) => <AccuracyBar key={row.name} label={row.name} value={row.total_cost_usd} cost />)}
-          </div>
-        </section>
+      <section className="rounded-2xl border border-white/10 bg-[#0d1018] p-5">
+        <h3 className="mb-4 text-sm font-semibold text-white">60-Question Tuning Sweep</h3>
+        <div className="overflow-x-auto">
+          <table className="w-full text-left text-sm">
+            <thead className="text-xs uppercase tracking-wider text-slate-500">
+              <tr>
+                <th className="px-4 py-2">Threshold</th>
+                <th className="px-4 py-2">Accuracy</th>
+                <th className="px-4 py-2">Cost</th>
+                <th className="px-4 py-2">Avg Latency</th>
+                <th className="px-4 py-2">Escalation</th>
+                <th className="px-4 py-2">Utility</th>
+              </tr>
+            </thead>
+            <tbody>
+              {sweep.map((row) => (
+                <tr key={row.conf_threshold} className={cn('border-t border-white/5', row.conf_threshold === data.best_threshold && 'bg-cyan-400/[0.07]')}>
+                  <td className="px-4 py-2 text-cyan-300">t = {row.conf_threshold.toFixed(2)}</td>
+                  <td className="px-4 py-2 text-white">{row.accuracy_pct.toFixed(1)}%</td>
+                  <td className="px-4 py-2 text-slate-400">${row.total_cost_usd.toFixed(6)}</td>
+                  <td className="px-4 py-2 text-slate-400">{row.avg_latency_s.toFixed(3)}s</td>
+                  <td className="px-4 py-2 text-slate-400">{row.escalation_rate_pct.toFixed(1)}%</td>
+                  <td className="px-4 py-2 text-slate-400">{row.utility.toFixed(3)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <div className="grid gap-5 md:grid-cols-2">
+        {[
+          ['cost_vs_accuracy.png', 'Cost vs Accuracy'],
+          ['path_distribution.png', 'Path Distribution'],
+          ['latency_by_path.png', 'Latency by Path'],
+          ['escalation_outcomes.png', 'Escalation Outcomes'],
+        ].map(([file, title]) => (
+          <figure key={file} className="overflow-hidden rounded-2xl border border-white/10 bg-white p-2">
+            <img src={`/charts/${file}`} alt={title} className="w-full rounded-lg" />
+          </figure>
+        ))}
       </div>
       <section className="rounded-2xl border border-white/10 bg-[#0d1018] p-5">
         <h3 className="mb-4 text-sm font-semibold text-white">Route Distribution</h3>

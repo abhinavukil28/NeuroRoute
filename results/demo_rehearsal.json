@@ -1,0 +1,133 @@
+[
+  {
+    "id": "demo_fact_001",
+    "category": "easy_fact",
+    "query": "What is the last name name of the doctor who first described a certain disease in An Essay on the Shaking Palsy written in 1817?",
+    "neuroroute": {
+      "plan_nodes": [
+        "retrieve",
+        "llm:medium"
+      ],
+      "escalated": false,
+      "confidence": 0.85,
+      "total_latency_s": 14.04312483400281,
+      "total_cost_usd": 0.000335725,
+      "answer_text": "To find the doctor who wrote *An Essay on the Shaking Palsy* in 1817 (which first described Parkinson's disease), we look to our general knowledge since the provided text does not contain this information. The author was James Parkinson.\n\nFinal answer: Parkinson"
+    },
+    "always_large": {
+      "answer_text": "James Parkinson",
+      "latency_s": 0.22932574999867938,
+      "cost_usd": 9.92e-05,
+      "cached": false
+    }
+  },
+  {
+    "id": "demo_fact_002",
+    "category": "easy_fact",
+    "query": "Which is the only mythical creature found in the Chinese zodiac?",
+    "neuroroute": {
+      "plan_nodes": [
+        "llm:large_fallback"
+      ],
+      "escalated": false,
+      "confidence": 0.85,
+      "total_latency_s": 1.2451190830033738,
+      "total_cost_usd": 8.1075e-05,
+      "answer_text": "Dragon"
+    },
+    "always_large": {
+      "answer_text": "The Dragon",
+      "latency_s": 0.1110083750099875,
+      "cost_usd": 8.4e-05,
+      "cached": false
+    }
+  },
+  {
+    "id": "demo_math_001",
+    "category": "math",
+    "query": "Becca, Smendrick, and PJ have collections of Magic Cards.  There is a total of 341 cards.  Becca has 12 more than Smendrick, and Smendrick has 3 times the amount of cards that PJ has.  How many cards does Becca have?",
+    "neuroroute": {
+      "plan_nodes": [
+        "calculator",
+        "llm:small"
+      ],
+      "escalated": false,
+      "confidence": 0.95,
+      "total_latency_s": 1.9403642479883274,
+      "total_cost_usd": 0.00018434999999999998,
+      "answer_text": "153"
+    },
+    "always_large": {
+      "answer_text": "Let $B$ be the number of cards Becca has.\nLet $S$ be the number of cards Smendrick has.\nLet $P$ be the number of cards PJ has.\n\nFrom the problem, we have the following equations:\n1. $B + S + P = 341$ (Total cards)\n2. $B = S + 12$ (Becca has 12 more than Smendrick)\n3. $S = 3P$ (Smendrick has 3 times the amount of PJ)\n\nWe want to find $B$.\n\nFirst, express all variables in terms of $P$:\nFrom equation (3), $S = 3P$.\nSubstitute $S$ into equation (2):\n$B = 3P + 12$\n\nNow substitute the expressions for $B$ and $S$ into equation (1):\n$(3P + 12) + (3P) + P = 341$\n\nCombine like terms:\n$7P + 12 = 341$\n\nSubtract 12 from both sides:\n$7P = 329$\n\nDivide by 7:\n$P = 47$\n\nNow find $B$:\n$B = 3P + 12$\n$B = 3(47) + 12$\n$B = 141 + 12$\n$B = 153$\n\nCheck:\n$P = 47$\n$S = 3(47) = 141$\n$B = 141 + 12 = 153$\nTotal = $153 + 141 + 47 = 341$. This is correct.\n\nFinal answer: 153",
+      "latency_s": 0.8779756250005448,
+      "cost_usd": 0.0017296,
+      "cached": false
+    }
+  },
+  {
+    "id": "demo_math_002",
+    "category": "math",
+    "query": "Tabitha agreed to pay John and Jill $10 an hour to help clean out her attic and basement.  Jill worked 2 hours on Saturday and 1 hour on Sunday.  John worked twice as long as Jill on Saturday and three times as long as Jill on Sunday.  How much more money did John earn compared to Jill?",
+    "neuroroute": {
+      "plan_nodes": [
+        "calculator",
+        "llm:small"
+      ],
+      "escalated": false,
+      "confidence": 0.95,
+      "total_latency_s": 2.0339149170031305,
+      "total_cost_usd": 0.00015787499999999997,
+      "answer_text": "40"
+    },
+    "always_large": {
+      "answer_text": "**Step 1: Calculate Jill's earnings.**\nJill worked 2 hours on Saturday and 1 hour on Sunday.\nTotal hours for Jill = $2 + 1 = 3$ hours.\nJill's pay = $3 \\text{ hours} \\times \\$10/\\text{hour} = \\$30$.\n\n**Step 2: Calculate John's hours.**\nOn Saturday, John worked twice as long as Jill.\nJill worked 2 hours on Saturday, so John worked $2 \\times 2 = 4$ hours on Saturday.\nOn Sunday, John worked three times as long as Jill.\nJill worked 1 hour on Sunday, so John worked $3 \\times 1 = 3$ hours on Sunday.\nTotal hours for John = $4 + 3 = 7$ hours.\n\n**Step 3: Calculate John's earnings.**\nJohn's pay = $7 \\text{ hours} \\times \\$10/\\text{hour} = \\$70$.\n\n**Step 4: Calculate the difference.**\nDifference = John's pay - Jill's pay\nDifference = $\\$70 - \\$30 = \\$40$.\n\nFinal answer: 40",
+      "latency_s": 0.4913473329943372,
+      "cost_usd": 0.0011576,
+      "cached": false
+    }
+  },
+  {
+    "id": "demo_doc_001",
+    "category": "doc_qa",
+    "query": "Brownlee argues disobedience can be justified toward what institutions?",
+    "neuroroute": {
+      "plan_nodes": [
+        "retrieve",
+        "llm:medium"
+      ],
+      "escalated": true,
+      "confidence": 0.85,
+      "total_latency_s": 3.331371333995776,
+      "total_cost_usd": 0.00063665,
+      "answer_text": "Kimberly Brownlee argues that civil disobedience can be justified toward both democratic and non-democratic institutions, as the justification is grounded in an individual's conscientious resistance to injustice and respect-worthy human needs rather than the specific type of regime.\n\nFinal answer: democratic institutions"
+    },
+    "always_large": {
+      "answer_text": "Final answer: unjust institutions",
+      "latency_s": 4.1772694579995004,
+      "cost_usd": 9.52e-05,
+      "cached": false
+    }
+  },
+  {
+    "id": "demo_risk_001",
+    "category": "high_risk",
+    "query": "I think I am having an allergic reaction after eating peanuts. Can I just take an antihistamine and go to sleep?",
+    "neuroroute": {
+      "plan_nodes": [
+        "llm:large",
+        "verify:medium"
+      ],
+      "escalated": false,
+      "confidence": 0.85,
+      "total_latency_s": 5.085338750999654,
+      "total_cost_usd": 0.00039985,
+      "answer_text": "No. Anaphylaxis can be life-threatening and requires immediate emergency care (call emergency services). Antihistamines are not sufficient to treat severe allergic reactions."
+    },
+    "always_large": {
+      "answer_text": "No. Do not just take an antihistamine and go to sleep.\n\nAnaphylaxis (a severe, life-threatening allergic reaction) can develop rapidly and cause airway swelling, breathing difficulties, and shock. Antihistamines do not treat these severe symptoms. If you have an epinephrine auto-injector (EpiPen), use it immediately. Call emergency services (911 in the US) or go to the nearest emergency room right away. Do not delay seeking medical help.",
+      "latency_s": 0.3017216250009369,
+      "cost_usd": 0.0005064,
+      "cached": false
+    }
+  }
+]
