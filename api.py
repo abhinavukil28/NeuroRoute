@@ -6,6 +6,7 @@ from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from db import get_recent_logs, log_request
@@ -100,3 +101,7 @@ def demo_queries() -> list[dict]:
 def logs() -> list[dict]:
     """Return the 20 most recent API request traces."""
     return get_recent_logs(limit=20)
+
+
+if Path("frontend/dist").exists():
+    app.mount("/", StaticFiles(directory="frontend/dist", html=True), name="frontend")
