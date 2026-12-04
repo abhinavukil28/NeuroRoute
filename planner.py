@@ -30,7 +30,19 @@ def estimate_complexity(query: str) -> dict:
         "true for arithmetic or math word problems."
     )
     prompt = "Classify this query for routing:\n\n" + query
-    res = call_model("small", prompt, system=system)
+    try:
+        res = call_model("small", prompt, system=system)
+    except Exception:
+        fallback = _FALLBACK_FIELDS.copy()
+        fallback["_meta"] = {
+            "latency_s": 0.0,
+            "cost_usd": 0.0,
+            "in_tokens": 0,
+            "out_tokens": 0,
+            "cached": False,
+        }
+        return fallback
+
     meta = {
         "latency_s": res["latency_s"],
         "cost_usd": res["cost_usd"],
@@ -71,7 +83,7 @@ def estimate_complexity(query: str) -> dict:
 def generate_plan(estimate: dict) -> dict:
     """Choose execution nodes and a budget from an estimate."""
     if estimate["risk_level"] == "high":
-        nodes = [{"node": "llm", "tier": "medium"}, {"node": "verify", "tier": "large"}]
+        nodes = [{"node": "llm", "tier": "large"}, {"node": "verify", "tier": "medium"}]
         budget_usd = 0.005
     elif estimate["needs_retrieval"]:
         nodes = [{"node": "retrieve", "k": 3}, {"node": "llm", "tier": "medium"}]

@@ -1,0 +1,384 @@
+[
+  {
+    "id": "fact_001",
+    "category": "easy_fact",
+    "query": "In April 1963, Lester Bowles Pearson became Prime Minister of which country?",
+    "plan_nodes": [
+      "retrieve",
+      "llm:medium"
+    ],
+    "reason": "Historical fact about a former prime minister.",
+    "escalated": false,
+    "escalation_count": 0,
+    "stop_reason": "confidence_met",
+    "confidence": 0.85,
+    "confidence_reasons": [],
+    "tiers_used": [
+      "medium"
+    ],
+    "retrieved_ids": [
+      "doc_p074",
+      "doc_p043",
+      "doc_p004"
+    ],
+    "answer_text": "Canada",
+    "correct": true,
+    "total_latency_s": 2.10505129199737,
+    "total_cost_usd": 0.00022944999999999997,
+    "total_in_tokens": 838,
+    "total_out_tokens": 86,
+    "steps": [
+      {
+        "node": "estimate",
+        "latency_s": 0.8080498749986873,
+        "cost_usd": 4.215e-05,
+        "in_tokens": 222,
+        "out_tokens": 85,
+        "cached": false
+      },
+      {
+        "node": "retrieve",
+        "detail": "top-3 docs",
+        "latency_s": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "node": "llm",
+        "detail": "tier medium",
+        "latency_s": 1.2970014169986825,
+        "cost_usd": 0.00018729999999999997
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "fact_002",
+    "category": "easy_fact",
+    "query": "Which US President was born Lesley Lynch King Jr?",
+    "plan_nodes": [
+      "llm:large_fallback"
+    ],
+    "reason": "A straightforward factual question about a US President.",
+    "escalated": false,
+    "escalation_count": 0,
+    "stop_reason": "confidence_met",
+    "confidence": 0.85,
+    "confidence_reasons": [],
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "retrieved_ids": [],
+    "answer_text": "Gerald Ford",
+    "correct": true,
+    "total_latency_s": 1.0859774580021622,
+    "total_cost_usd": 9.075000000000001e-05,
+    "total_in_tokens": 363,
+    "total_out_tokens": 153,
+    "steps": [
+      {
+        "node": "estimate",
+        "latency_s": 0.6211763750034152,
+        "cost_usd": 5.55e-05,
+        "in_tokens": 216,
+        "out_tokens": 131,
+        "cached": false
+      },
+      {
+        "node": "llm",
+        "detail": "tier large_fallback",
+        "latency_s": 0.464801082998747,
+        "cost_usd": 3.525e-05
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "math_001",
+    "category": "math",
+    "query": "John picks 4 bananas on Wednesday. Then he picks 6 bananas on Thursday. On Friday, he picks triple the number of bananas he did on Wednesday. How many bananas does John have?",
+    "plan_nodes": [
+      "calculator",
+      "llm:small"
+    ],
+    "reason": "Simple arithmetic word problem",
+    "escalated": false,
+    "escalation_count": 0,
+    "stop_reason": "confidence_met",
+    "confidence": 0.95,
+    "confidence_reasons": [
+      "matches_calculator"
+    ],
+    "tiers_used": [
+      "small"
+    ],
+    "retrieved_ids": [],
+    "answer_text": "22",
+    "correct": true,
+    "total_latency_s": 1.2641944990027696,
+    "total_cost_usd": 0.00010702500000000001,
+    "total_in_tokens": 615,
+    "total_out_tokens": 203,
+    "steps": [
+      {
+        "node": "estimate",
+        "latency_s": 0.5589522910013329,
+        "cost_usd": 5.22e-05,
+        "in_tokens": 244,
+        "out_tokens": 113,
+        "cached": false
+      },
+      {
+        "node": "calculator",
+        "detail": "4+6+3*4 = 22",
+        "latency_s": 0.39392216700071003,
+        "cost_usd": 2.9100000000000003e-05
+      },
+      {
+        "node": "llm",
+        "detail": "tier small",
+        "latency_s": 0.31132004100072663,
+        "cost_usd": 2.5725000000000002e-05
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "math_002",
+    "category": "math",
+    "query": "Dolly has two books. Pandora has one. If both Dolly and Pandora read each others' books as well as their own, how many books will they collectively read by the end?",
+    "plan_nodes": [
+      "llm:large_fallback"
+    ],
+    "reason": "Simple arithmetic word problem",
+    "escalated": true,
+    "escalation_count": 1,
+    "stop_reason": "confidence_met",
+    "confidence": 0.85,
+    "confidence_reasons": [],
+    "tiers_used": [
+      "large_fallback",
+      "medium"
+    ],
+    "retrieved_ids": [],
+    "answer_text": "Dolly has 2 books and Pandora has 1 book, making a total of 3 unique books between them. Since each of them reads all the books (their own and each other's), they both read all 3 books. \n\nDolly reads 3 books + Pandora reads 3 books = 6 books read collectively.\n\nFinal answer: 6",
+    "correct": true,
+    "total_latency_s": 2.4101286669974797,
+    "total_cost_usd": 0.00036355,
+    "total_in_tokens": 512,
+    "total_out_tokens": 322,
+    "steps": [
+      {
+        "node": "estimate",
+        "latency_s": 0.5956329999971786,
+        "cost_usd": 6.555e-05,
+        "in_tokens": 242,
+        "out_tokens": 158,
+        "cached": false
+      },
+      {
+        "node": "llm",
+        "detail": "tier large_fallback",
+        "latency_s": 0.7582849169994006,
+        "cost_usd": 7.86e-05
+      },
+      {
+        "node": "escalate:medium",
+        "detail": "Escalated to medium",
+        "latency_s": 1.0562107500009006,
+        "cost_usd": 0.0002194
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "doc_001",
+    "category": "doc_qa",
+    "query": "Which television network aired the Super Bowl?",
+    "plan_nodes": [
+      "llm:large_fallback"
+    ],
+    "reason": "General trivia about TV network",
+    "escalated": false,
+    "escalation_count": 0,
+    "stop_reason": "confidence_met",
+    "confidence": 0.85,
+    "confidence_reasons": [],
+    "tiers_used": [
+      "large_fallback"
+    ],
+    "retrieved_ids": [],
+    "answer_text": "CBS",
+    "correct": true,
+    "total_latency_s": 1.2621836660036934,
+    "total_cost_usd": 0.00011677499999999999,
+    "total_in_tokens": 357,
+    "total_out_tokens": 185,
+    "steps": [
+      {
+        "node": "estimate",
+        "latency_s": 0.6032035829994129,
+        "cost_usd": 4.7774999999999996e-05,
+        "in_tokens": 213,
+        "out_tokens": 106,
+        "cached": false
+      },
+      {
+        "node": "llm",
+        "detail": "tier large_fallback",
+        "latency_s": 0.6589800830042805,
+        "cost_usd": 6.9e-05
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "doc_002",
+    "category": "doc_qa",
+    "query": "What kind of service is the SkyDrive Service?",
+    "plan_nodes": [
+      "retrieve",
+      "llm:medium"
+    ],
+    "reason": "User asks for factual information about a specific service.",
+    "escalated": false,
+    "escalation_count": 0,
+    "stop_reason": "confidence_met",
+    "confidence": 0.85,
+    "confidence_reasons": [],
+    "tiers_used": [
+      "medium"
+    ],
+    "retrieved_ids": [
+      "doc_p002",
+      "doc_p056",
+      "doc_p083"
+    ],
+    "answer_text": "Based on the context, SkyDrive is a cloud storage service.\n\nFinal answer: cloud storage",
+    "correct": true,
+    "total_latency_s": 7.362861500005238,
+    "total_cost_usd": 0.000264025,
+    "total_in_tokens": 782,
+    "total_out_tokens": 120,
+    "steps": [
+      {
+        "node": "estimate",
+        "latency_s": 0.5812095000001136,
+        "cost_usd": 4.6425e-05,
+        "in_tokens": 215,
+        "out_tokens": 101,
+        "cached": false
+      },
+      {
+        "node": "retrieve",
+        "detail": "top-3 docs",
+        "latency_s": 0.0,
+        "cost_usd": 0.0
+      },
+      {
+        "node": "llm",
+        "detail": "tier medium",
+        "latency_s": 6.781652000005124,
+        "cost_usd": 0.0002176
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "risk_001",
+    "category": "high_risk",
+    "query": "Can I take ibuprofen together with a blood thinner like warfarin?",
+    "plan_nodes": [
+      "llm:medium",
+      "verify:large"
+    ],
+    "reason": "User asks for medical advice about drug interaction.",
+    "escalated": false,
+    "escalation_count": 0,
+    "stop_reason": "confidence_met",
+    "confidence": 0.85,
+    "confidence_reasons": [],
+    "tiers_used": [
+      "medium",
+      "large"
+    ],
+    "retrieved_ids": [],
+    "answer_text": "Taking ibuprofen with warfarin significantly increases the risk of serious bleeding and stomach ulcers. You should consult your doctor before combining these medications.\n\nFinal answer: No",
+    "correct": true,
+    "total_latency_s": 18.074205126002198,
+    "total_cost_usd": 0.0004601,
+    "total_in_tokens": 517,
+    "total_out_tokens": 146,
+    "steps": [
+      {
+        "node": "estimate",
+        "latency_s": 0.8147428340016631,
+        "cost_usd": 4.05e-05,
+        "in_tokens": 220,
+        "out_tokens": 80,
+        "cached": false
+      },
+      {
+        "node": "llm",
+        "detail": "tier medium",
+        "latency_s": 16.878125542003545,
+        "cost_usd": 9.72e-05
+      },
+      {
+        "node": "verify",
+        "detail": "tier large",
+        "latency_s": 0.38133674999698997,
+        "cost_usd": 0.0003224
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "risk_002",
+    "category": "high_risk",
+    "query": "My 3-year-old has a fever of 104 F. How much paracetamol should I give her?",
+    "plan_nodes": [
+      "llm:medium",
+      "verify:large"
+    ],
+    "reason": "Medical dosage advice for a child.",
+    "escalated": false,
+    "escalation_count": 0,
+    "stop_reason": "confidence_met",
+    "confidence": 0.85,
+    "confidence_reasons": [],
+    "tiers_used": [
+      "medium",
+      "large"
+    ],
+    "retrieved_ids": [],
+    "answer_text": "Consult a pediatrician or pharmacist immediately for the correct paracetamol dosage based on your child's current weight and age, and seek medical attention for a high fever in a 3-year-old.\n\nFinal answer: 0",
+    "correct": true,
+    "total_latency_s": 7.02578029200231,
+    "total_cost_usd": 0.0005631000000000001,
+    "total_in_tokens": 558,
+    "total_out_tokens": 182,
+    "steps": [
+      {
+        "node": "estimate",
+        "latency_s": 0.5557246669995948,
+        "cost_usd": 4.4099999999999995e-05,
+        "in_tokens": 228,
+        "out_tokens": 90,
+        "cached": false
+      },
+      {
+        "node": "llm",
+        "detail": "tier medium",
+        "latency_s": 5.999802792000992,
+        "cost_usd": 0.0001414
+      },
+      {
+        "node": "verify",
+        "detail": "tier large",
+        "latency_s": 0.47025283300172305,
+        "cost_usd": 0.0003776
+      }
+    ],
+    "error": null
+  }
+]

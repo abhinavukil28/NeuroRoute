@@ -46,6 +46,9 @@ def execute_plan(
     total_out = 0
     budget_stopped = False
     stop_reason = ""
+    escalated = False
+    escalation_count = 0
+
 
     plan_nodes = []
     for node in plan["nodes"]:
@@ -110,22 +113,39 @@ def execute_plan(
                     prompt_parts.append(calc_hint)
                 prompt_parts.append("Question: " + query)
                 prompt = "\n\n".join(prompt_parts)
-            res = call_model(node["tier"], prompt, system=SYSTEM_PROMPT)
+            try:
+                res = call_model(node["tier"], prompt, system=SYSTEM_PROMPT)
+            except RuntimeError:
+                if node["tier"] != "small":
+                    raise
+                res = call_model("medium", prompt, system=SYSTEM_PROMPT)
+                escalated = True
+                escalation_count += 1
             answer_text = res["text"]
-            current_tier = node["tier"]
-            tiers_used.append(node["tier"])
+            current_tier = "medium" if escalated and node["tier"] == "small" else node["tier"]
+            tiers_used.append(current_tier)
             total_latency += res["latency_s"]
             total_cost += res["cost_usd"]
             total_in += res["in_tokens"]
             total_out += res["out_tokens"]
-            steps.append(
-                {
-                    "node": "llm",
-                    "detail": f"tier {node['tier']}",
-                    "latency_s": res["latency_s"],
-                    "cost_usd": res["cost_usd"],
-                }
-            )
+            if escalated and node["tier"] == "small":
+                steps.append(
+                    {
+                        "node": "escalate:medium (small_token_limit)",
+                        "detail": "Small-tier token limit; escalated to medium",
+                        "latency_s": res["latency_s"],
+                        "cost_usd": res["cost_usd"],
+                    }
+                )
+            else:
+                steps.append(
+                    {
+                        "node": "llm",
+                        "detail": f"tier {node['tier']}",
+                        "latency_s": res["latency_s"],
+                        "cost_usd": res["cost_usd"],
+                    }
+                )
         elif node_type == "verify":
             verify_prompt = (
                 "Question: "
@@ -180,8 +200,6 @@ def execute_plan(
             }
         )
 
-    escalated = False
-    escalation_count = 0
     if budget_stopped:
         stop_reason = "budget_exhausted"
 
