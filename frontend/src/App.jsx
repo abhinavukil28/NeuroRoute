@@ -25,6 +25,35 @@ const pipelineNames = [
   'neuroroute',
 ]
 
+const presetLabels = {
+  demo_fact_001: 'Trivia: Shaking Palsy',
+  demo_fact_002: 'Trivia: Chinese Zodiac',
+  demo_math_001: 'Math: Magic Cards',
+  demo_math_002: 'Math: Attic Wages',
+  demo_doc_001: 'Doc QA: Brownlee',
+  demo_risk_001: 'High Risk: Peanut Allergy',
+}
+
+function formatTier(tier) {
+  const labels = {
+    small: 'GPT-OSS 20B',
+    large_fallback: 'GPT-OSS 120B',
+    medium: 'Gemini 2.5 Flash',
+    large: 'Qwen 3.8 27B',
+  }
+  return labels[tier] || tier
+}
+
+function formatStopReason(reason) {
+  const labels = {
+    confidence_met: 'Confidence Met',
+    budget_exhausted: 'Budget Cap Reached',
+    no_higher_tier: 'No Higher Tier',
+    max_escalations: 'Max Escalations',
+  }
+  return labels[reason] || reason
+}
+
 function cn(...classes) {
   return classes.filter(Boolean).join(' ')
 }
@@ -104,7 +133,7 @@ function ExecutionPathway({ result }) {
     const llmSteps = steps.filter((step) => step.node === 'llm' || step.node === 'verify')
     cards.push({
       label: 'Model Tier',
-      detail: result.tiers_used.join(' → '),
+      detail: result.tiers_used.map(formatTier).join(' → '),
       latency: llmSteps.reduce((sum, step) => sum + (step.latency_s || 0), 0),
       cost: llmSteps.reduce((sum, step) => sum + (step.cost_usd || 0), 0),
     })
@@ -129,20 +158,20 @@ function ExecutionPathway({ result }) {
     <div className="overflow-x-auto rounded-2xl border border-white/10 bg-[#0d1018] p-5">
       <div className="mb-4 flex items-center justify-between">
         <h3 className="text-sm font-semibold text-white">Visual Execution Pathway</h3>
-        <span className="text-xs text-slate-500">{(result.steps || []).length} recorded steps</span>
+        <span className="text-xs text-slate-500">{cards.length} pipeline stages</span>
       </div>
-      <div className="flex min-w-max items-center">
+      <div className="flex min-w-max items-stretch">
         {cards.map((card, index) => (
-          <div key={`${card.label}-${index}`} className="flex items-center">
-            <div className="w-36 rounded-xl border border-white/10 bg-white/[0.025] p-3">
+          <div key={`${card.label}-${index}`} className="flex items-stretch">
+            <div className="flex h-full w-36 flex-col rounded-xl border border-white/10 bg-white/[0.025] p-3">
               <div className="mb-2 flex items-center justify-between">
                 <span className="text-xs font-semibold text-slate-200">{card.label}</span>
                 {index === cards.length - 1
                   ? <CheckCircle2 size={14} className="text-emerald-400" />
                   : <Zap size={13} className="text-cyan-400" />}
               </div>
-              <div className="truncate text-[11px] text-slate-500">{card.detail}</div>
-              <div className="mt-2 flex gap-2 text-[10px] text-slate-500">
+              <div className="min-h-8 text-[11px] text-slate-500">{card.detail}</div>
+              <div className="mt-auto flex gap-2 pt-2 text-[10px] text-slate-500">
                 <span>{Math.round((card.latency || 0) * 1000)} ms</span>
                 <span>${(card.cost || 0).toFixed(6)}</span>
               </div>
@@ -276,7 +305,7 @@ function LiveRouter() {
                 className="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1.5 text-left text-[11px] text-slate-300 transition hover:border-cyan-400/40 hover:text-cyan-300"
                 title={item.category}
               >
-                {item.category.replace('_', ' ')}
+                {presetLabels[item.id] || item.category.replace('_', ' ')}
               </button>
             ))}
           </div>
@@ -320,7 +349,7 @@ function LiveRouter() {
                 </div>
                 <div className="mt-4">
                   <span className="rounded-full border border-violet-400/20 bg-violet-400/10 px-3 py-1 text-xs text-violet-200">
-                    {result.stop_reason}
+                    {formatStopReason(result.stop_reason)}
                   </span>
                 </div>
               </section>
