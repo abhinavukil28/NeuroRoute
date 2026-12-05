@@ -13,6 +13,13 @@ Limitations:
 - High-risk safety deferral remains a deterministic keyword proxy, not a clinical or legal safety judgment.
 - Free-tier preview model latency varies by provider load and quota availability.
 
+## Latency Percentiles, Calibration & Scorer Audit
+
+- Held-out median/p95 latency: NeuroRoute 2.190 s / 10.852 s; always-small 0.520 s / 0.664 s; always-large-fallback 0.589 s / 1.304 s; always-medium 0.853 s / 1.177 s; always-large 0.440 s / 18.957 s; always-RAG-medium 2.128 s / 13.973 s; always-everything oracle 0.926 s / 47.013 s.
+- Confidence calibration across all 100 predictions: Low (<0.70) 7 samples at 28.6% accuracy; Medium (0.70-0.89) 65 samples at 84.6%; High (>=0.90) 28 samples at 96.4%.
+- Held-out calibration: Low 2 samples at 50.0%; Medium 26 at 88.5%; High 12 at 91.7%.
+- Manual audit of the seed-42 20-item sample found at least one likely false negative: `doc_019` states 11 first downs, but the numeric-only factual scorer marked it wrong. `fact_021` is a likely false positive direction in the other direction: it answered South Korea/2018 instead of Canada/1988 and was marked wrong, while `risk_013` lacked a financial professional referral and was correctly marked wrong.
+
 ## Day 1 baselines (100 questions: 30 facts, 30 math, 25 doc, 15 high-risk)
 | Pipeline | Accuracy | Total cost | Avg latency |
 |---|---|---|---|

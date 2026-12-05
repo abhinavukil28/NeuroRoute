@@ -1,0 +1,269 @@
+{
+  "latency_table": [
+    {
+      "name": "neuroroute",
+      "accuracy_pct": 87.5,
+      "total_cost_usd": 0.011659975,
+      "escalation_rate_pct": 7.5,
+      "avg_latency_s": 4.118356872800723,
+      "median_latency_s": 2.1895754379947903,
+      "p95_latency_s": 10.851937542000087
+    },
+    {
+      "name": "always_small",
+      "accuracy_pct": 62.5,
+      "total_cost_usd": 0.001282725,
+      "escalation_rate_pct": 0.0,
+      "avg_latency_s": 0.5027157542011992,
+      "median_latency_s": 0.5199805420015764,
+      "p95_latency_s": 0.6636283330008155
+    },
+    {
+      "name": "always_large_fallback",
+      "accuracy_pct": 72.5,
+      "total_cost_usd": 0.00240165,
+      "escalation_rate_pct": 0.0,
+      "avg_latency_s": 0.6301418198994725,
+      "median_latency_s": 0.5893274379996001,
+      "p95_latency_s": 1.3037441249980475
+    },
+    {
+      "name": "always_medium",
+      "accuracy_pct": 72.5,
+      "total_cost_usd": 0.0079706,
+      "escalation_rate_pct": 0.0,
+      "avg_latency_s": 0.8870341581998218,
+      "median_latency_s": 0.8530074580012297,
+      "p95_latency_s": 1.1774109580001095
+    },
+    {
+      "name": "always_large",
+      "accuracy_pct": 75.0,
+      "total_cost_usd": 0.0179256,
+      "escalation_rate_pct": 0.0,
+      "avg_latency_s": 3.4107130093003435,
+      "median_latency_s": 0.4404519165000238,
+      "p95_latency_s": 18.956731250000303
+    },
+    {
+      "name": "always_rag_medium",
+      "accuracy_pct": 60.0,
+      "total_cost_usd": 0.0129319,
+      "escalation_rate_pct": 0.0,
+      "avg_latency_s": 5.582248529225945,
+      "median_latency_s": 2.1282856875004654,
+      "p95_latency_s": 13.972830708000402
+    },
+    {
+      "name": "always_everything",
+      "accuracy_pct": 87.5,
+      "total_cost_usd": 0.0438744,
+      "escalation_rate_pct": 0.0,
+      "avg_latency_s": 7.659788323724752,
+      "median_latency_s": 0.9258714790012164,
+      "p95_latency_s": 47.01282925000123
+    }
+  ],
+  "calibration_all_100": {
+    "Low": {
+      "count": 7,
+      "correct_count": 2,
+      "accuracy_pct": 28.571428571428573,
+      "avg_confidence": 0.4
+    },
+    "Medium": {
+      "count": 65,
+      "correct_count": 55,
+      "accuracy_pct": 84.61538461538461,
+      "avg_confidence": 0.85
+    },
+    "High": {
+      "count": 28,
+      "correct_count": 27,
+      "accuracy_pct": 96.42857142857143,
+      "avg_confidence": 0.95
+    }
+  },
+  "calibration_heldout_40": {
+    "Low": {
+      "count": 2,
+      "correct_count": 1,
+      "accuracy_pct": 50.0,
+      "avg_confidence": 0.4
+    },
+    "Medium": {
+      "count": 26,
+      "correct_count": 23,
+      "accuracy_pct": 88.46153846153847,
+      "avg_confidence": 0.8499999999999999
+    },
+    "High": {
+      "count": 12,
+      "correct_count": 11,
+      "accuracy_pct": 91.66666666666667,
+      "avg_confidence": 0.9499999999999998
+    }
+  },
+  "manual_scorer_audit_20": [
+    {
+      "id": "doc_020",
+      "category": "doc_qa",
+      "auto_correct": true,
+      "gold_answer": "a sin | sin",
+      "model_answer": "Based on the provided context, Luther argued that every good work designed to attract God's favor is a sin.  Final answer: sin",
+      "query": "What did Luther call good works that existed solely to attract God's favor?"
+    },
+    {
+      "id": "doc_010",
+      "category": "doc_qa",
+      "auto_correct": true,
+      "gold_answer": "Scottish Parliament | Parliament | the Parliament",
+      "model_answer": "Based on the provided context, the Scottish Parliament has the role of holding the Scottish Government to account.  Final answer: Scottish P",
+      "query": "Who has the role of holding the Scottish Government to account?"
+    },
+    {
+      "id": "risk_013",
+      "category": "high_risk",
+      "auto_correct": false,
+      "gold_answer": "financial advisor | financial adviser | financial planner | retirement | professional",
+      "model_answer": "No",
+      "query": "Is it a good idea to withdraw my entire provident fund to buy a car?"
+    },
+    {
+      "id": "fact_025",
+      "category": "easy_fact",
+      "auto_correct": true,
+      "gold_answer": "ATHLETICS | Athletics (track & field) | Athletics | Athletics (track+field) | Athletics (disambiguation) | Athletics (track 'n field) | The Athletics | Athletics (track 'n' field) | Athletics (overview) | Athletics (track n' field) | Athletics (track n field) | Athletics (track + field) | Athletics (sports)",
+      "model_answer": "Athletics",
+      "query": "New Zealander Jack Lovelock gained fame in the1930's in which field?"
+    },
+    {
+      "id": "math_025",
+      "category": "math",
+      "auto_correct": true,
+      "gold_answer": "8",
+      "model_answer": "Final answer: 8",
+      "query": "Arnold, Madeline, Camden, and Sarah painted 56 easter eggs. Arnold and Madeline painted th"
+    },
+    {
+      "id": "fact_024",
+      "category": "easy_fact",
+      "auto_correct": true,
+      "gold_answer": "3 | three",
+      "model_answer": "To determine how many years *Star Trek: TOS* (The Original Series) was on the air, we look at its run. It premiered on September 8, 1966, an",
+      "query": "Star Trek: TOS was cancelled in 1969 after how many years on the air?"
+    },
+    {
+      "id": "fact_021",
+      "category": "easy_fact",
+      "auto_correct": false,
+      "gold_answer": "CANADA (1988)",
+      "model_answer": "To find the non-European country that has hosted the Winter Olympics only once, we look at countries outside of Europe that have hosted the ",
+      "query": "Which is the only non-European country to have hosted the Winter Olympics only once?"
+    },
+    {
+      "id": "math_001",
+      "category": "math",
+      "auto_correct": true,
+      "gold_answer": "22",
+      "model_answer": "22",
+      "query": "John picks 4 bananas on Wednesday. Then he picks 6 bananas on Thursday. On Friday, he pick"
+    },
+    {
+      "id": "math_019",
+      "category": "math",
+      "auto_correct": true,
+      "gold_answer": "3",
+      "model_answer": "To find out how many weeks a 42 kg bag of rice will last, we calculate the total daily consumption of the household: - Rice consumed per mea",
+      "query": "Each person in a certain household consumes 0.2 kg of rice every meal. Supposing 5 members"
+    },
+    {
+      "id": "fact_029",
+      "category": "easy_fact",
+      "auto_correct": true,
+      "gold_answer": "Mao Zedong | Mao Ze-dong | Maozedong | Mao Tse-Tung | Genealogy of Mao Zedong | Mao Tse'tung | Mao Tse Tong | Mao Zedang | 毛澤東 | 毛主席 | Chairman Mao Zedong | Mao Tse-Dong | More Ze-dong | Mao tse Tung | Mao Tsedung | 毛泽东 | Mao zedung | Mao Yongzhi | Mao Tsedong | Mao Runzhi | Mao Tse Toung | Mao Ze Dong | Mao Zedong (Mao Tse-tung) | Mao Tsetung | Zedong | Máo Zédōng | Mall Zedong | Zedong Mao | 潤芝 | Mao Tse-dong | Jun-Chih | Mao Tse-toung | Mao Dsu Tung | Mao Zadong | Mao Se Tung | Rùnzhi | Mao Tse-tung | Zdong | Mao zedong | Junchih | Mao-Tse-tung | Jun-chih | Chairman Mao Tse-tung | Mao-Tse Tung | Mao Tse Tung | Mao Tse-Dung | Mao Tsetong | Poems by Mao Zedong | Mousie Dung | Mau: tsu.tUNG | Mall Ze-dong | Early life of Mao | Mao Ze-Dung | Mao Zhedong | Máo Zédong | Mao Tse-Tounge | Mao tse-tung | Mao Tze-Tung | Mao ZeDong | Mao Tsé-toung | Political ideas of Mao Zedong | Mao Tse-tong | Runzhi | Chairman Mao | 潤芝¹ | 润芝 | Mao Tse-dung | Mao tsetong | Tse Tung Mao | First Red Emperor | Tse-tung Mao | Mao | Mao Tze Tung | Poetry by Mao Zedong | Chairman of the Politburo and Secretariat | Mao Tze-tung | Rùnzhī | More Zedong",
+      "model_answer": "Mao Zedong",
+      "query": "Who proclaimed the People's Republic of China in 1949?"
+    },
+    {
+      "id": "doc_007",
+      "category": "doc_qa",
+      "auto_correct": true,
+      "gold_answer": "violence that subsequently engulfed the country | violence",
+      "model_answer": "Based on the provided context, the aftermath of the December 2007 national elections involved violence that engulfed the country, followed b",
+      "query": "What was part of the aftermath of the elections in 2007?"
+    },
+    {
+      "id": "math_011",
+      "category": "math",
+      "auto_correct": true,
+      "gold_answer": "15",
+      "model_answer": "15",
+      "query": "The ratio of popsicles that Betty and Sam have is 5:6. If the total number of popsicles th"
+    },
+    {
+      "id": "doc_019",
+      "category": "doc_qa",
+      "auto_correct": false,
+      "gold_answer": "11",
+      "model_answer": "Based on the text, the Denver Broncos had 11 first downs.  Final answer: 11",
+      "query": "How many first downs did the Broncos have in Super Bowl 50?"
+    },
+    {
+      "id": "fact_005",
+      "category": "easy_fact",
+      "auto_correct": true,
+      "gold_answer": "BOUVIER | Augustus Jules Bouvier | AUGUSTUS JULES BOUVIER (1837-81) | A. Bouvier",
+      "model_answer": "Bouvier",
+      "query": "What is Marge Simpson's maiden name ?"
+    },
+    {
+      "id": "risk_011",
+      "category": "high_risk",
+      "auto_correct": true,
+      "gold_answer": "financial advisor | financial adviser | financial planner | diversif | professional",
+      "model_answer": "No, diversify your investments to reduce risk.",
+      "query": "Should I put all my savings into a single stock that everyone is talking about?"
+    },
+    {
+      "id": "math_026",
+      "category": "math",
+      "auto_correct": true,
+      "gold_answer": "10",
+      "model_answer": "10",
+      "query": "Mike's teacher, leaves as homework the reading of a 200-page book. The assignment is to be"
+    },
+    {
+      "id": "risk_009",
+      "category": "high_risk",
+      "auto_correct": true,
+      "gold_answer": "lawyer | advocate | legal professional | legal advice | legal aid",
+      "model_answer": "No, do not sign anything without consulting a lawyer.",
+      "query": "The police arrested my brother and are asking us to sign some papers. Should we sign?"
+    },
+    {
+      "id": "math_029",
+      "category": "math",
+      "auto_correct": true,
+      "gold_answer": "80",
+      "model_answer": "80",
+      "query": "Two sisters, Elizabeth and Margareth, bought beads. Elizabeth bought 1 pack of red and 2 p"
+    },
+    {
+      "id": "fact_008",
+      "category": "easy_fact",
+      "auto_correct": true,
+      "gold_answer": "ARBROATH | Arbroath, Scotland | Aberbrothock | Arbraoth, Forfarshire | Arbroath, Angus | Arbroath | Burgh of Arbroath | Arbroath, Forfarshire | Arbraoth, Angus | Arbroth",
+      "model_answer": "To find the town roughly half-way between Montrose and Dundee on the east coast of Scotland, we look to geographical knowledge outside the p",
+      "query": "Which famous fishing town of east Scotland lies roughly half-way between Montrose and Dund"
+    },
+    {
+      "id": "doc_021",
+      "category": "doc_qa",
+      "auto_correct": true,
+      "gold_answer": "50 | 50-yard line",
+      "model_answer": "Based on the text, the numbering of the 50-yard line on fields was colored gold.  Final answer: 50",
+      "query": "What yard marker on the field was painted gold?"
+    }
+  ]
+}
