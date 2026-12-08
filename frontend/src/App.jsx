@@ -60,30 +60,30 @@ function cn(...classes) {
 
 function Header({ healthy }) {
   return (
-    <header className="border-b border-white/10 bg-[#080a10]/95">
-      <div className="mx-auto flex max-w-[1500px] items-center justify-between px-6 py-5">
+    <header className="border-b border-[#27272A] bg-[#09090B]">
+      <div className="mx-auto flex max-w-[1500px] flex-col gap-5 px-6 py-5 lg:flex-row lg:items-center lg:justify-between">
         <div className="flex items-center gap-3">
-          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-cyan-400 text-slate-950 shadow-[0_0_24px_rgba(34,211,238,.24)]">
+          <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#BEF264]/60 bg-[rgba(190,242,100,0.10)] text-[#BEF264] shadow-[0_0_24px_rgba(190,242,100,.12)]">
             <Cpu size={20} />
           </div>
-          <h1 className="text-lg font-semibold tracking-tight text-white">
-            NeuroRoute <span className="text-slate-500">—</span>{' '}
-            <span className="font-medium text-slate-300">Self-Optimizing AI Inference Gateway</span>
+          <h1 className="text-lg font-semibold tracking-tight text-[#FAFAFA]">
+            NeuroRoute <span className="text-zinc-600">—</span>{' '}
+            <span className="font-medium text-zinc-400">Self-Optimizing AI Inference Gateway</span>
           </h1>
         </div>
-        <div className="flex items-center gap-3">
-          <div className="hidden items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-3 py-2 lg:flex">
-            <span className={cn('h-2 w-2 rounded-full', healthy ? 'bg-emerald-400 shadow-[0_0_10px_#34d399]' : 'bg-rose-400')} />
-            <span className="text-xs font-medium text-slate-300">{healthy ? 'Backend Live' : 'Backend Offline'}</span>
+        <div className="flex flex-wrap items-center gap-2">
+          <div className="flex items-center gap-2 rounded-lg border border-[#BEF264]/50 bg-[rgba(190,242,100,0.10)] px-3 py-2">
+            <span className={cn('h-2 w-2 rounded-full', healthy ? 'bg-[#BEF264] shadow-[0_0_10px_#BEF264]' : 'bg-rose-400')} />
+            <span className="text-xs font-medium text-[#BEF264]">{healthy ? 'Backend Live' : 'Backend Offline'}</span>
           </div>
           {[
-            ['87.5%', 'Held-Out Accuracy'],
-            ['73.4%', 'Cost Saved vs Oracle'],
-            ['0.50', 'Optimal Threshold'],
+            ['87.5%', 'HELD-OUT ACCURACY'],
+            ['73.4%', 'COST SAVED VS ORACLE'],
+            ['0.50', 'OPTIMAL THRESHOLD'],
           ].map(([value, label]) => (
-            <div key={label} className="rounded-xl border border-white/10 bg-white/[0.03] px-4 py-2 text-right">
-              <div className="text-sm font-semibold text-cyan-300">{value}</div>
-              <div className="text-[10px] uppercase tracking-[0.16em] text-slate-500">{label}</div>
+            <div key={label} className="rounded-lg border border-[#27272A] bg-[#09090B] px-4 py-2 text-right">
+              <div className="font-telemetry text-xl font-bold text-[#BEF264]">{value}</div>
+              <div className="text-[10px] uppercase tracking-wider text-zinc-400">{label}</div>
             </div>
           ))}
         </div>
@@ -97,10 +97,10 @@ function TabButton({ active, icon: Icon, label, onClick }) {
     <button
       onClick={onClick}
       className={cn(
-        'flex items-center gap-2 rounded-lg px-4 py-2.5 text-sm font-medium transition',
+        'flex items-center gap-2 rounded-lg border px-4 py-2.5 text-sm font-medium transition',
         active
-          ? 'bg-cyan-400 text-slate-950 shadow-[0_8px_24px_rgba(34,211,238,.14)]'
-          : 'text-slate-400 hover:bg-white/5 hover:text-white',
+          ? 'border-[#BEF264] bg-[#BEF264] font-bold text-[#09090B]'
+          : 'border-[#27272A] bg-[#111114] text-zinc-400 hover:border-[#3F3F46] hover:text-[#FAFAFA]',
       )}
     >
       <Icon size={16} />
@@ -154,29 +154,47 @@ function ExecutionPathway({ result }) {
     })
   }
 
+  const stageTone = (label) => {
+    if (label === 'Confidence Check') return {
+      header: 'bg-[#FBBF24] text-[#09090B]',
+      border: 'border-[#FBBF24]',
+    }
+    if (label === 'Escalate') return {
+      header: 'bg-[#FB923C] text-[#09090B]',
+      border: 'border-[#FB923C]',
+    }
+    return {
+      header: 'bg-[#BEF264] text-[#09090B]',
+      border: 'border-[#BEF264]',
+    }
+  }
+
   return (
-    <div className="overflow-x-auto rounded-2xl border border-white/10 bg-[#0d1018] p-5">
+    <div className="bg-dot-grid overflow-x-auto rounded-lg border border-[#27272A] p-5">
       <div className="mb-4 flex items-center justify-between">
-        <h3 className="text-sm font-semibold text-white">Visual Execution Pathway</h3>
-        <span className="text-xs text-slate-500">{cards.length} pipeline stages</span>
+        <h3 className="font-telemetry text-sm font-semibold uppercase text-[#FAFAFA]">Visual Execution Pathway</h3>
+        <span className="font-telemetry text-xs text-zinc-500">{cards.length} pipeline stages</span>
       </div>
       <div className="flex min-w-max items-stretch">
         {cards.map((card, index) => (
           <div key={`${card.label}-${index}`} className="flex items-stretch">
-            <div className="flex h-full w-36 flex-col rounded-xl border border-white/10 bg-white/[0.025] p-3">
-              <div className="mb-2 flex items-center justify-between">
-                <span className="text-xs font-semibold text-slate-200">{card.label}</span>
+            <div className={cn('flex h-full w-40 flex-col overflow-hidden rounded-lg border bg-[#0D0D10]', stageTone(card.label).border)}>
+              <div className={cn('flex items-center justify-between px-3 py-2', stageTone(card.label).header)}>
+                <span className="font-telemetry text-xs font-bold">[{card.label}]</span>
                 {index === cards.length - 1
-                  ? <CheckCircle2 size={14} className="text-emerald-400" />
-                  : <Zap size={13} className="text-cyan-400" />}
+                  ? <CheckCircle2 size={14} />
+                  : <Zap size={13} />}
               </div>
-              <div className="min-h-8 text-[11px] text-slate-500">{card.detail}</div>
-              <div className="mt-auto flex gap-2 pt-2 text-[10px] text-slate-500">
-                <span>{Math.round((card.latency || 0) * 1000)} ms</span>
-                <span>${(card.cost || 0).toFixed(6)}</span>
+              <div className="flex flex-1 flex-col p-3">
+                <div className="min-h-8 text-xs leading-5 text-zinc-300">{card.detail}</div>
+                <div className="mt-auto flex flex-wrap gap-2 border-t border-[#27272A] pt-2 font-telemetry text-[10px] text-zinc-400">
+                  <span>{Math.round((card.latency || 0) * 1000)} ms</span>
+                  <span>·</span>
+                  <span>${(card.cost || 0).toFixed(6)}</span>
+                </div>
               </div>
             </div>
-            {index < cards.length - 1 && <ArrowRight size={16} className="mx-2 text-slate-700" />}
+            {index < cards.length - 1 && <ArrowRight size={16} className="mx-2 self-center text-[#BEF264]" />}
           </div>
         ))}
       </div>
@@ -244,25 +262,25 @@ function LiveRouter() {
 
   return (
     <div className="grid gap-5 xl:grid-cols-[380px_minmax(0,1fr)]">
-      <aside className="rounded-2xl border border-white/10 bg-[#0d1018] p-5">
+      <aside className="rounded-lg border border-[#27272A] bg-[#111114] p-5">
         <div className="mb-4 flex items-center gap-2">
-          <Search size={16} className="text-cyan-400" />
-          <h2 className="text-sm font-semibold text-white">Route Playground</h2>
+          <Search size={16} className="text-[#BEF264]" />
+          <h2 className="font-telemetry text-sm font-semibold uppercase text-[#FAFAFA]">Route Playground</h2>
         </div>
         <form onSubmit={submit}>
-          <label className="mb-2 block text-xs font-medium text-slate-400">Query</label>
+          <label className="mb-2 block font-telemetry text-xs uppercase text-zinc-400">Query</label>
           <textarea
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             rows={6}
             maxLength={2000}
             placeholder="Ask NeuroRoute anything..."
-            className="w-full resize-none rounded-xl border border-white/10 bg-black/20 px-4 py-3 text-sm leading-6 text-white outline-none placeholder:text-slate-600 focus:border-cyan-400/60"
+            className="w-full resize-none rounded-lg border border-[#27272A] bg-[#09090B] px-4 py-3 text-sm leading-6 text-[#FAFAFA] outline-none placeholder:text-zinc-600 focus:border-[#BEF264]"
           />
           <div className="mt-4">
             <div className="mb-2 flex justify-between text-xs">
-              <span className="font-medium text-slate-400">Confidence threshold</span>
-              <span className="text-cyan-300">{threshold.toFixed(2)}</span>
+            <span className="font-telemetry text-zinc-400">Confidence threshold</span>
+            <span className="font-telemetry text-[#BEF264]">{threshold.toFixed(2)}</span>
             </div>
             <input
               type="range"
@@ -271,14 +289,14 @@ function LiveRouter() {
               step="0.05"
               value={threshold}
               onChange={(event) => setThreshold(Number(event.target.value))}
-              className="w-full accent-cyan-400"
+              className="w-full"
             />
           </div>
           <div className="mt-5 grid grid-cols-2 gap-2">
             <button
               type="submit"
               disabled={loading || !query.trim()}
-              className="flex items-center justify-center gap-2 rounded-xl bg-cyan-400 px-3 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-300 disabled:cursor-not-allowed disabled:opacity-50"
+              className="font-telemetry flex items-center justify-center gap-2 rounded-lg bg-[#BEF264] px-3 py-3 text-xs font-bold uppercase text-[#09090B] transition hover:bg-[#D9F99D] disabled:cursor-not-allowed disabled:opacity-50"
             >
               {loading ? <RefreshCw size={16} className="animate-spin" /> : <Send size={16} />}
               Run Query
@@ -287,7 +305,7 @@ function LiveRouter() {
               type="button"
               onClick={compare}
               disabled={comparing || !query.trim()}
-              className="flex items-center justify-center gap-2 rounded-xl border border-violet-400/30 bg-violet-400/10 px-3 py-3 text-sm font-semibold text-violet-200 transition hover:bg-violet-400/15 disabled:cursor-not-allowed disabled:opacity-50"
+              className="font-telemetry flex items-center justify-center gap-2 rounded-lg border border-[#3F3F46] bg-[#18181B] px-3 py-3 text-xs font-semibold uppercase text-[#E4E4E7] transition hover:border-[#BEF264] disabled:cursor-not-allowed disabled:opacity-50"
             >
               {comparing ? <RefreshCw size={16} className="animate-spin" /> : <BarChart3 size={16} />}
               Compare vs. Large
@@ -295,14 +313,14 @@ function LiveRouter() {
           </div>
         </form>
         <div className="mt-5">
-          <div className="mb-2 text-xs font-medium text-slate-500">Presets</div>
+          <div className="mb-2 font-telemetry text-xs uppercase text-zinc-500">Presets</div>
           <div className="flex flex-wrap gap-2">
             {demos.map((item) => (
               <button
                 key={item.id}
                 type="button"
                 onClick={() => setQuery(item.query)}
-                className="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1.5 text-left text-[11px] text-slate-300 transition hover:border-cyan-400/40 hover:text-cyan-300"
+                className="rounded-lg border border-[#27272A] bg-[#18181B] px-3 py-1.5 text-left text-[11px] text-zinc-300 transition hover:border-[#BEF264] hover:text-[#BEF264]"
                 title={item.category}
               >
                 {presetLabels[item.id] || item.category.replace('_', ' ')}
@@ -314,13 +332,13 @@ function LiveRouter() {
 
       <main className="min-w-0 space-y-5">
         {error && (
-          <div className="rounded-xl border border-rose-400/20 bg-rose-400/10 px-4 py-3 text-sm text-rose-200">{error}</div>
+          <div className="rounded-lg border border-rose-400/30 bg-rose-400/10 px-4 py-3 text-sm text-rose-200">{error}</div>
         )}
         {!result && (
-          <div className="flex min-h-[410px] items-center justify-center rounded-2xl border border-dashed border-white/10 bg-[#0d1018]/60">
+          <div className="flex min-h-[410px] items-center justify-center rounded-lg border border-dashed border-[#3F3F46] bg-[#111114]">
             <div className="text-center">
-              <Route size={28} className="mx-auto mb-3 text-slate-600" />
-              <p className="text-sm text-slate-500">Submit a query to inspect its execution pathway.</p>
+              <Route size={28} className="mx-auto mb-3 text-zinc-600" />
+              <p className="text-sm text-zinc-500">Submit a query to inspect its execution pathway.</p>
             </div>
           </div>
         )}
@@ -328,38 +346,38 @@ function LiveRouter() {
           <>
             <ExecutionPathway result={result} />
             {result.escalated && (
-              <div className="flex items-center gap-3 rounded-xl border border-amber-400/20 bg-amber-400/10 px-4 py-3 text-sm text-amber-200">
+              <div className="flex items-center gap-3 rounded-lg border border-[#FB923C]/50 bg-[#FB923C]/10 px-4 py-3 text-sm text-[#FDBA74]">
                 <AlertTriangle size={17} />
                 Automatic escalation fired during routing.
               </div>
             )}
             <div className="grid gap-5 lg:grid-cols-2">
-              <section className="rounded-2xl border border-white/10 bg-[#0d1018] p-5">
-                <h3 className="mb-4 text-sm font-semibold text-white">Decision &amp; Confidence</h3>
-                <p className="mb-5 text-sm leading-6 text-slate-400">{result.reason}</p>
+              <section className="rounded-lg border border-[#27272A] bg-[#111114] p-5">
+                <h3 className="font-telemetry mb-4 text-sm font-semibold uppercase text-[#FAFAFA]">Decision &amp; Confidence</h3>
+                <p className="mb-5 text-sm leading-6 text-zinc-400">{result.reason}</p>
                 <div className="mb-2 flex items-center justify-between text-xs">
-                  <span className="text-slate-500">Confidence</span>
-                  <span className="font-semibold text-cyan-300">{Math.round(result.confidence * 100)}%</span>
+                  <span className="text-zinc-500">Confidence</span>
+                  <span className="font-telemetry font-semibold text-[#BEF264]">{Math.round(result.confidence * 100)}%</span>
                 </div>
-                <div className="h-2 overflow-hidden rounded-full bg-white/5">
+                <div className="h-2 overflow-hidden rounded-full bg-[#27272A]">
                   <div
-                    className="h-full rounded-full bg-gradient-to-r from-cyan-500 to-emerald-400"
+                    className="h-full rounded-full bg-[#BEF264]"
                     style={{ width: `${Math.round(result.confidence * 100)}%` }}
                   />
                 </div>
                 <div className="mt-4">
-                  <span className="rounded-full border border-violet-400/20 bg-violet-400/10 px-3 py-1 text-xs text-violet-200">
+                  <span className="rounded-md border border-[#FBBF24]/30 bg-[#FBBF24]/10 px-3 py-1 text-xs text-[#FBBF24]">
                     {formatStopReason(result.stop_reason)}
                   </span>
                 </div>
               </section>
-              <section className="rounded-2xl border border-white/10 bg-[#0d1018] p-5">
+              <section className="rounded-lg border border-[#27272A] bg-[#111114] p-5">
                 <div className="mb-4 flex items-center justify-between">
-                  <h3 className="text-sm font-semibold text-white">Final Answer</h3>
-                  <CheckCircle2 size={16} className="text-emerald-400" />
+                  <h3 className="font-telemetry text-sm font-semibold uppercase text-[#FAFAFA]">Final Answer</h3>
+                  <CheckCircle2 size={16} className="text-[#BEF264]" />
                 </div>
-                <p className="min-h-20 whitespace-pre-wrap text-base leading-7 text-slate-100">{result.answer_text}</p>
-                <div className="mt-5 flex gap-3 border-t border-white/10 pt-4 text-xs text-slate-500">
+                <p className="min-h-20 whitespace-pre-wrap text-base leading-7 text-zinc-100">{result.answer_text}</p>
+                <div className="font-telemetry mt-5 flex gap-3 border-t border-[#27272A] pt-4 text-xs text-zinc-500">
                   <span className="flex items-center gap-1"><Clock3 size={13} /> {result.total_latency_s.toFixed(3)} s</span>
                   <span>${result.total_cost_usd.toFixed(6)}</span>
                 </div>
@@ -368,8 +386,8 @@ function LiveRouter() {
           </>
         )}
         {comparison && (
-          <section className="rounded-2xl border border-white/10 bg-[#0d1018] p-5">
-            <h3 className="mb-4 text-sm font-semibold text-white">Adaptive vs. Fixed-Large Comparison</h3>
+          <section className="rounded-lg border border-[#27272A] bg-[#111114] p-5">
+            <h3 className="font-telemetry mb-4 text-sm font-semibold uppercase text-[#FAFAFA]">Adaptive vs. Fixed-Large Comparison</h3>
             <div className="grid gap-4 lg:grid-cols-2">
               {[
                 ['NeuroRoute Adaptive', comparison.neuroroute],
@@ -380,13 +398,13 @@ function LiveRouter() {
                   total_cost_usd: comparison.always_large.cost_usd,
                 }],
               ].map(([title, value]) => (
-                <div key={title} className="rounded-xl border border-white/10 bg-black/10 p-4">
+                <div key={title} className="rounded-lg border border-[#27272A] bg-[#09090B] p-4">
                   <div className="mb-3 flex items-center justify-between">
-                    <span className="text-sm font-semibold text-cyan-300">{title}</span>
-                    <span className="text-xs text-slate-500">{(value.plan_nodes || []).join(' → ')}</span>
+                    <span className="text-sm font-semibold text-[#BEF264]">{title}</span>
+                    <span className="font-telemetry text-xs text-zinc-500">{(value.plan_nodes || []).join(' → ')}</span>
                   </div>
-                  <p className="min-h-20 whitespace-pre-wrap text-sm leading-6 text-slate-200">{value.answer_text}</p>
-                  <div className="mt-4 flex gap-4 border-t border-white/10 pt-3 text-xs text-slate-500">
+                  <p className="min-h-20 whitespace-pre-wrap text-sm leading-6 text-zinc-200">{value.answer_text}</p>
+                  <div className="font-telemetry mt-4 flex gap-4 border-t border-[#27272A] pt-3 text-xs text-zinc-500">
                     <span>{Number(value.total_latency_s).toFixed(3)} s</span>
                     <span>${Number(value.total_cost_usd).toFixed(6)}</span>
                   </div>
@@ -405,11 +423,11 @@ function AccuracyBar({ label, value, cost = false }) {
   return (
     <div>
       <div className="mb-1.5 flex justify-between text-xs">
-        <span className="truncate text-slate-400">{label}</span>
-        <span className="ml-3 text-slate-200">{cost ? `$${value.toFixed(6)}` : `${value.toFixed(1)}%`}</span>
+        <span className="truncate text-zinc-400">{label}</span>
+        <span className="font-telemetry ml-3 text-zinc-200">{cost ? `$${value.toFixed(6)}` : `${value.toFixed(1)}%`}</span>
       </div>
-      <div className="h-2 rounded-full bg-white/5">
-        <div className={cn('h-full rounded-full', label === 'neuroroute' ? 'bg-cyan-400' : 'bg-slate-600')} style={{ width }} />
+      <div className="h-2 rounded-full bg-[#27272A]">
+        <div className={cn('h-full rounded-full', label === 'neuroroute' ? 'bg-[#BEF264]' : 'bg-zinc-600')} style={{ width }} />
       </div>
     </div>
   )
@@ -425,7 +443,7 @@ function BenchmarkAnalytics() {
   }, [])
 
   if (!data) {
-    return <div className="rounded-2xl border border-white/10 bg-[#0d1018] p-8 text-sm text-slate-500">Loading benchmark analytics...</div>
+    return <div className="rounded-lg border border-[#27272A] bg-[#111114] p-8 text-sm text-zinc-500">Loading benchmark analytics...</div>
   }
 
   const rows = data.heldout_comparison || []
@@ -441,19 +459,19 @@ function BenchmarkAnalytics() {
           ['Doc QA', neuro.by_category.doc_qa.accuracy_pct],
           ['High Risk', neuro.by_category.high_risk.accuracy_pct],
         ].map(([label, value]) => (
-          <div key={label} className="rounded-2xl border border-white/10 bg-[#0d1018] p-5">
-            <div className="text-xs uppercase tracking-[0.14em] text-slate-500">{label}</div>
-            <div className="mt-2 text-2xl font-semibold text-white">{value.toFixed(1)}%</div>
+          <div key={label} className="rounded-lg border border-[#27272A] bg-[#111114] p-5">
+            <div className="font-telemetry text-xs uppercase tracking-wider text-zinc-400">{label}</div>
+            <div className="font-telemetry mt-2 text-2xl font-bold text-[#BEF264]">{value.toFixed(1)}%</div>
           </div>
         ))}
       </div>
-      <section className="overflow-hidden rounded-2xl border border-white/10 bg-[#0d1018]">
-        <div className="border-b border-white/10 px-5 py-4">
-          <h3 className="text-sm font-semibold text-white">40-Question Held-Out Comparison</h3>
+      <section className="overflow-hidden rounded-lg border border-[#27272A] bg-[#111114]">
+        <div className="border-b border-[#27272A] px-5 py-4">
+          <h3 className="font-telemetry text-sm font-semibold uppercase text-[#FAFAFA]">40-Question Held-Out Comparison</h3>
         </div>
         <div className="overflow-x-auto">
           <table className="w-full text-left text-sm">
-            <thead className="text-xs uppercase tracking-wider text-slate-500">
+            <thead className="bg-[#0D0D10] font-telemetry text-xs uppercase tracking-wider text-zinc-500">
               <tr>
                 <th className="px-5 py-3">Pipeline</th>
                 <th className="px-5 py-3">Overall</th>
@@ -468,29 +486,29 @@ function BenchmarkAnalytics() {
             </thead>
             <tbody>
               {rows.map((row) => (
-                <tr key={row.name} className={cn('border-t border-white/5', row.name === 'neuroroute' && 'bg-cyan-400/[0.07]')}>
-                  <td className={cn('px-5 py-3 font-medium', row.name === 'neuroroute' ? 'text-cyan-300' : 'text-slate-300')}>
+                <tr key={row.name} className={cn('border-t border-[#27272A]', row.name === 'neuroroute' && 'bg-[#BEF264]/[0.08]')}>
+                  <td className={cn('px-5 py-3 font-telemetry font-medium', row.name === 'neuroroute' ? 'text-[#BEF264]' : 'text-zinc-300')}>
                     {row.name === 'always_everything' ? 'always_everything (oracle)' : row.name}
                   </td>
-                  <td className="px-5 py-3 text-white">{row.accuracy_pct.toFixed(1)}%</td>
-                  <td className="px-5 py-3 text-slate-400">{row.by_category.easy_fact.accuracy_pct.toFixed(1)}%</td>
-                  <td className="px-5 py-3 text-slate-400">{row.by_category.math.accuracy_pct.toFixed(1)}%</td>
-                  <td className="px-5 py-3 text-slate-400">{row.by_category.doc_qa.accuracy_pct.toFixed(1)}%</td>
-                  <td className="px-5 py-3 text-slate-400">{row.by_category.high_risk.accuracy_pct.toFixed(1)}%</td>
-                  <td className="px-5 py-3 text-slate-400">{row.avg_latency_s.toFixed(3)}s</td>
-                  <td className="px-5 py-3 text-slate-400">${row.total_cost_usd.toFixed(6)}</td>
-                  <td className="px-5 py-3 text-slate-400">{row.escalation_rate_pct.toFixed(1)}%</td>
+                  <td className="font-telemetry px-5 py-3 text-[#FAFAFA]">{row.accuracy_pct.toFixed(1)}%</td>
+                  <td className="font-telemetry px-5 py-3 text-zinc-400">{row.by_category.easy_fact.accuracy_pct.toFixed(1)}%</td>
+                  <td className="font-telemetry px-5 py-3 text-zinc-400">{row.by_category.math.accuracy_pct.toFixed(1)}%</td>
+                  <td className="font-telemetry px-5 py-3 text-zinc-400">{row.by_category.doc_qa.accuracy_pct.toFixed(1)}%</td>
+                  <td className="font-telemetry px-5 py-3 text-zinc-400">{row.by_category.high_risk.accuracy_pct.toFixed(1)}%</td>
+                  <td className="font-telemetry px-5 py-3 text-zinc-400">{row.avg_latency_s.toFixed(3)}s</td>
+                  <td className="font-telemetry px-5 py-3 text-zinc-400">${row.total_cost_usd.toFixed(6)}</td>
+                  <td className="font-telemetry px-5 py-3 text-zinc-400">{row.escalation_rate_pct.toFixed(1)}%</td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
       </section>
-      <section className="rounded-2xl border border-white/10 bg-[#0d1018] p-5">
-        <h3 className="mb-4 text-sm font-semibold text-white">60-Question Tuning Sweep</h3>
+      <section className="rounded-lg border border-[#27272A] bg-[#111114] p-5">
+        <h3 className="font-telemetry mb-4 text-sm font-semibold uppercase text-[#FAFAFA]">60-Question Tuning Sweep</h3>
         <div className="overflow-x-auto">
           <table className="w-full text-left text-sm">
-            <thead className="text-xs uppercase tracking-wider text-slate-500">
+            <thead className="bg-[#0D0D10] font-telemetry text-xs uppercase tracking-wider text-zinc-500">
               <tr>
                 <th className="px-4 py-2">Threshold</th>
                 <th className="px-4 py-2">Accuracy</th>
@@ -502,13 +520,13 @@ function BenchmarkAnalytics() {
             </thead>
             <tbody>
               {sweep.map((row) => (
-                <tr key={row.conf_threshold} className={cn('border-t border-white/5', row.conf_threshold === data.best_threshold && 'bg-cyan-400/[0.07]')}>
-                  <td className="px-4 py-2 text-cyan-300">t = {row.conf_threshold.toFixed(2)}</td>
-                  <td className="px-4 py-2 text-white">{row.accuracy_pct.toFixed(1)}%</td>
-                  <td className="px-4 py-2 text-slate-400">${row.total_cost_usd.toFixed(6)}</td>
-                  <td className="px-4 py-2 text-slate-400">{row.avg_latency_s.toFixed(3)}s</td>
-                  <td className="px-4 py-2 text-slate-400">{row.escalation_rate_pct.toFixed(1)}%</td>
-                  <td className="px-4 py-2 text-slate-400">{row.utility.toFixed(3)}</td>
+                <tr key={row.conf_threshold} className={cn('border-t border-[#27272A]', row.conf_threshold === data.best_threshold && 'bg-[#BEF264]/[0.08]')}>
+                  <td className="font-telemetry px-4 py-2 text-[#BEF264]">t = {row.conf_threshold.toFixed(2)}</td>
+                  <td className="font-telemetry px-4 py-2 text-[#FAFAFA]">{row.accuracy_pct.toFixed(1)}%</td>
+                  <td className="font-telemetry px-4 py-2 text-zinc-400">${row.total_cost_usd.toFixed(6)}</td>
+                  <td className="font-telemetry px-4 py-2 text-zinc-400">{row.avg_latency_s.toFixed(3)}s</td>
+                  <td className="font-telemetry px-4 py-2 text-zinc-400">{row.escalation_rate_pct.toFixed(1)}%</td>
+                  <td className="font-telemetry px-4 py-2 text-zinc-400">{row.utility.toFixed(3)}</td>
                 </tr>
               ))}
             </tbody>
@@ -522,18 +540,18 @@ function BenchmarkAnalytics() {
           ['latency_by_path.png', 'Latency by Path'],
           ['escalation_outcomes.png', 'Escalation Outcomes'],
         ].map(([file, title]) => (
-          <figure key={file} className="overflow-hidden rounded-2xl border border-white/10 bg-white p-2">
+          <figure key={file} className="overflow-hidden rounded-lg border border-[#27272A] bg-[#111114] p-3">
             <img src={`/charts/${file}`} alt={title} className="w-full rounded-lg" />
           </figure>
         ))}
       </div>
-      <section className="rounded-2xl border border-white/10 bg-[#0d1018] p-5">
-        <h3 className="mb-4 text-sm font-semibold text-white">Route Distribution</h3>
+      <section className="rounded-lg border border-[#27272A] bg-[#111114] p-5">
+        <h3 className="font-telemetry mb-4 text-sm font-semibold uppercase text-[#FAFAFA]">Route Distribution</h3>
         <div className="grid gap-3 md:grid-cols-2">
           {Object.entries(data.route_distribution || {}).map(([route, count]) => (
-            <div key={route} className="flex items-center justify-between rounded-xl border border-white/5 bg-black/10 px-4 py-3">
-              <span className="text-xs text-slate-400">{route}</span>
-              <span className="text-sm font-semibold text-cyan-300">{count}</span>
+            <div key={route} className="flex items-center justify-between rounded-lg border border-[#27272A] bg-[#09090B] px-4 py-3">
+              <span className="font-telemetry text-xs text-zinc-400">{route}</span>
+              <span className="font-telemetry text-sm font-semibold text-[#BEF264]">{count}</span>
             </div>
           ))}
         </div>
@@ -557,20 +575,20 @@ function RequestLogs() {
   useEffect(() => { loadLogs() }, [])
 
   return (
-    <section className="overflow-hidden rounded-2xl border border-white/10 bg-[#0d1018]">
-      <div className="flex items-center justify-between border-b border-white/10 px-5 py-4">
+    <section className="overflow-hidden rounded-lg border border-[#27272A] bg-[#111114]">
+      <div className="flex items-center justify-between border-b border-[#27272A] px-5 py-4">
         <div>
-          <h3 className="text-sm font-semibold text-white">Live SQLite Request Logs</h3>
-          <p className="mt-1 text-xs text-slate-500">Most recent routed requests</p>
+          <h3 className="font-telemetry text-sm font-semibold uppercase text-[#FAFAFA]">Live SQLite Request Logs</h3>
+          <p className="mt-1 text-xs text-zinc-500">Most recent routed requests</p>
         </div>
-        <button onClick={loadLogs} className="flex items-center gap-2 rounded-lg border border-white/10 px-3 py-2 text-xs text-slate-300 hover:border-cyan-400/40">
+        <button onClick={loadLogs} className="flex items-center gap-2 rounded-lg border border-[#27272A] bg-[#18181B] px-3 py-2 text-xs text-zinc-300 hover:border-[#BEF264]">
           <RefreshCw size={14} className={loading ? 'animate-spin' : ''} />
           Refresh
         </button>
       </div>
       <div className="overflow-x-auto">
         <table className="w-full text-left text-sm">
-          <thead className="text-xs uppercase tracking-wider text-slate-500">
+          <thead className="bg-[#0D0D10] font-telemetry text-xs uppercase tracking-wider text-zinc-500">
             <tr>
               <th className="px-5 py-3">Timestamp</th>
               <th className="px-5 py-3">Query</th>
@@ -583,22 +601,22 @@ function RequestLogs() {
           </thead>
           <tbody>
             {logs.map((log) => (
-              <tr key={log.id} className="border-t border-white/5">
-                <td className="whitespace-nowrap px-5 py-3 text-xs text-slate-500">{new Date(log.created_at).toLocaleString()}</td>
-                <td className="max-w-[360px] px-5 py-3 text-slate-300">{log.query}</td>
-                <td className="px-5 py-3 text-xs text-cyan-300">{(log.plan_nodes || []).join(' → ')}</td>
-                <td className="px-5 py-3 text-slate-300">{Math.round(log.confidence * 100)}%</td>
+              <tr key={log.id} className="border-t border-[#27272A] font-telemetry">
+                <td className="whitespace-nowrap px-5 py-3 text-xs text-zinc-500">{new Date(log.created_at).toLocaleString()}</td>
+                <td className="max-w-[360px] px-5 py-3 text-zinc-300">{log.query}</td>
+                <td className="px-5 py-3 text-xs text-[#BEF264]">{(log.plan_nodes || []).join(' → ')}</td>
+                <td className="px-5 py-3 text-zinc-300">{Math.round(log.confidence * 100)}%</td>
                 <td className="px-5 py-3">
-                  <span className={cn('rounded-full px-2 py-1 text-xs', log.escalated ? 'bg-amber-400/10 text-amber-300' : 'bg-emerald-400/10 text-emerald-300')}>
+                  <span className={cn('rounded-md px-2 py-1 text-xs', log.escalated ? 'bg-[#FB923C]/10 text-[#FB923C]' : 'bg-[#BEF264]/10 text-[#BEF264]')}>
                     {log.escalated ? 'Yes' : 'No'}
                   </span>
                 </td>
-                <td className="px-5 py-3 text-slate-400">{log.total_latency_s.toFixed(3)}s</td>
-                <td className="px-5 py-3 text-slate-400">${log.total_cost_usd.toFixed(6)}</td>
+                <td className="px-5 py-3 text-zinc-400">{log.total_latency_s.toFixed(3)}s</td>
+                <td className="px-5 py-3 text-zinc-400">${log.total_cost_usd.toFixed(6)}</td>
               </tr>
             ))}
             {!logs.length && (
-              <tr><td colSpan={7} className="px-5 py-10 text-center text-sm text-slate-500">No routed requests logged yet.</td></tr>
+              <tr><td colSpan={7} className="px-5 py-10 text-center text-sm text-zinc-500">No routed requests logged yet.</td></tr>
             )}
           </tbody>
         </table>
@@ -617,9 +635,9 @@ export default function App() {
   }, [])
 
   return (
-    <div className="min-h-screen bg-[#080a10] text-slate-200">
+    <div className="min-h-screen bg-[#09090B] text-[#FAFAFA]">
       <Header healthy={healthy} />
-      <nav className="border-b border-white/10 bg-[#080a10]">
+      <nav className="border-b border-[#27272A] bg-[#09090B]">
         <div className="mx-auto flex max-w-[1500px] gap-2 px-6 py-3">
           <TabButton active={tab === 'router'} icon={Sparkles} label="Live Router" onClick={() => setTab('router')} />
           <TabButton active={tab === 'benchmark'} icon={BarChart3} label="Benchmark Analytics" onClick={() => setTab('benchmark')} />

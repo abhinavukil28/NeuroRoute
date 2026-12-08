@@ -1,1 +1,69 @@
 @import "tailwindcss";
+
+:root {
+  font-family: "Inter", sans-serif;
+  color: #FAFAFA;
+  background: #09090B;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: #09090B;
+  color: #FAFAFA;
+}
+
+.font-telemetry {
+  font-family: "JetBrains Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.bg-dot-grid {
+  background-color: #0B0B0E;
+  background-image: radial-gradient(#27272A 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+input[type="range"] {
+  height: 6px;
+  border-radius: 9999px;
+  background: #27272A;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: #27272A;
+}
+
+input[type="range"]::-moz-range-track {
+  height: 6px;
+  border-radius: 9999px;
+  background: #27272A;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  width: 18px;
+  height: 18px;
+  margin-top: -6px;
+  border: 2px solid #09090B;
+  border-radius: 50%;
+  background: #BEF264;
+  box-shadow: 0 0 12px rgba(190, 242, 100, 0.55);
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border: 2px solid #09090B;
+  border-radius: 50%;
+  background: #BEF264;
+  box-shadow: 0 0 12px rgba(190, 242, 100, 0.55);
+}
